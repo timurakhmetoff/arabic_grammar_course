@@ -1,0 +1,35 @@
+{
+  "id": "c2-01-balagha-intro",
+  "level": "c2",
+  "sources": [],
+  "sections": [
+    {
+      "id": "situation",
+      "examples": [
+        { "id": "e1", "ar": "أَخُوكَ قَادِمٌ", "tl": "ʾakhūka qādimun" },
+        { "id": "e2", "ar": "إِنَّ أَخَاكَ قَادِمٌ", "tl": "ʾinna ʾakhāka qādimun" },
+        { "id": "e3", "ar": "وَاللّٰهِ إِنَّ أَخَاكَ لَقَادِمٌ", "tl": "wa-llāhi ʾinna ʾakhāka la-qādimun" },
+        { "id": "e4", "ar": "نَجَحَ زَيْدٌ فِي الِامْتِحَانِ", "tl": "najaḥa zaydun fi l-imtiḥāni" },
+        { "id": "e5", "ar": "لَقَدْ نَجَحَ زَيْدٌ فِي الِامْتِحَانِ", "tl": "laqad najaḥa zaydun fi l-imtiḥāni" }
+      ]
+    },
+    {
+      "id": "bayan",
+      "examples": [
+        { "id": "e1", "ar": "زَيْدٌ كَرِيمٌ", "tl": "zaydun karīmun" },
+        { "id": "e2", "ar": "زَيْدٌ كَالْبَحْرِ فِي الْعَطَاءِ", "tl": "zaydun ka-l-baḥri fi l-ʿaṭāʾi" },
+        { "id": "e3", "ar": "رَأَيْتُ بَحْرًا يُعْطِي النَّاسَ", "tl": "raʾaytu baḥran yuʿṭi n-nāsa" },
+        { "id": "e4", "ar": "زَيْدٌ كَثِيرُ الرَّمَادِ", "tl": "zaydun kathīru r-ramādi" }
+      ]
+    },
+    {
+      "id": "badi",
+      "examples": [
+        { "id": "e1", "ar": "الْعِلْمُ فِي الصِّغَرِ كَالنَّقْشِ عَلَى الْحَجَرِ", "tl": "al-ʿilmu fi ṣ-ṣighari ka-n-naqshi ʿala l-ḥajari" },
+        { "id": "e2", "ar": "الصَّدِيقُ وَقْتَ الضِّيقِ", "tl": "aṣ-ṣadīqu waqta ḍ-ḍīqi" },
+        { "id": "e3", "ar": "سَكَتَ أَلْفًا وَنَطَقَ خَلْفًا", "tl": "sakata ʾalfan wa-naṭaqa khalfan" },
+        { "id": "e4", "ar": "الْعِلْمُ يَرْفَعُ بَيْتًا لَا عِمَادَ لَهُ، وَالْجَهْلُ يَهْدِمُ بَيْتَ الْعِزِّ وَالشَّرَفِ", "tl": "al-ʿilmu yarfaʿu baytan lā ʿimāda lahu, wa-l-jahlu yahdimu bayta l-ʿizzi wa-sh-sharafi" }
+      ]
+    }
+  ]
+}

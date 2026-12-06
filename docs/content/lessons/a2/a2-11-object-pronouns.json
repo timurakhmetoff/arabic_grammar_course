@@ -1,0 +1,60 @@
+{
+  "id": "a2-11-object-pronouns",
+  "level": "a2",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 12 §2" },
+    { "ref": "abuchacra", "loc": "ch. 15" },
+    { "ref": "samy", "loc": "unit 7" }
+  ],
+  "sections": [
+    {
+      "id": "on-verbs",
+      "tables": [
+        {
+          "id": "suffixes",
+          "columns": [
+            { "key": "ar", "type": "ar" },
+            { "key": "tl", "type": "tl" },
+            { "key": "en", "type": "text" }
+          ],
+          "rows": [
+            { "ar": "سَأَلَنِي", "tl": "saʾalanī" },
+            { "ar": "سَأَلَكَ", "tl": "saʾalaka" },
+            { "ar": "سَأَلَكِ", "tl": "saʾalaki" },
+            { "ar": "سَأَلَهُ", "tl": "saʾalahu" },
+            { "ar": "سَأَلَهَا", "tl": "saʾalahā" },
+            { "ar": "سَأَلَنَا", "tl": "saʾalanā" },
+            { "ar": "سَأَلَكُمْ", "tl": "saʾalakum" },
+            { "ar": "سَأَلَهُمْ", "tl": "saʾalahum" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "سَأَلَنِي الْأُسْتَاذُ سُؤَالًا", "tl": "saʾalanī l-ʾustādhu suʾālan" },
+        { "id": "e2", "ar": "هَلْ تَعْرِفُهُ؟", "tl": "hal taʿrifuhu?" },
+        { "id": "e3", "ar": "رَأَيْتُكِ فِي السُّوقِ أَمْسِ", "tl": "raʾaytuki fi s-sūqi ʾamsi" },
+        { "id": "e4", "ar": "شَكَرَنَا الْمُدِيرُ", "tl": "shakaranā l-mudīru" },
+        { "id": "e5", "ar": "الرِّسَالَةُ؟ قَرَأْتُهَا", "tl": "ar-risālatu? qaraʾtuhā" }
+      ]
+    },
+    {
+      "id": "ni",
+      "examples": [
+        { "id": "e1", "ar": "صَدِيقِي يَعْرِفُنِي جَيِّدًا", "tl": "ṣadīqī yaʿrifunī jayyidan" },
+        { "id": "e2", "ar": "هٰذِهِ الْهَدِيَّةُ مِنِّي", "tl": "hādhihi l-hadiyyatu minnī" },
+        { "id": "e3", "ar": "سَأَلَتْنِي عَنْ عَمَلِي", "tl": "saʾalatnī ʿan ʿamalī" },
+        { "id": "e4", "ar": "أَنْتَ لَا تَفْهَمُنِي", "tl": "ʾanta lā tafhamunī" }
+      ]
+    },
+    {
+      "id": "spelling",
+      "examples": [
+        { "id": "e1", "ar": "الدَّرْسُ؟ كَتَبُوهُ", "tl": "ad-darsu? katabūhu" },
+        { "id": "e2", "ar": "هَلْ رَأَيْتُمُوهُ؟", "tl": "hal raʾaytumūhu?" },
+        { "id": "e3", "ar": "الْهَدِيَّةُ؟ اِشْتَرَيْتُهَا لِأُمِّي", "tl": "al-hadiyyatu? ishtaraytuhā li-ʾummī" },
+        { "id": "e4", "ar": "نَعْرِفُهُمْ مُنْذُ زَمَنٍ طَوِيلٍ", "tl": "naʿrifuhum mundhu zamanin ṭawīlin" },
+        { "id": "e5", "ar": "سَأَلُونَا عَنِ الطَّرِيقِ", "tl": "saʾalūnā ʿani ṭ-ṭarīqi" }
+      ]
+    }
+  ]
+}

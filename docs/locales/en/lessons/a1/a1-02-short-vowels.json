@@ -1,0 +1,57 @@
+{
+  "title": "Short vowels, sukūn and shadda",
+  "summary": "Three small signs supply the short vowels a, i and u; a fourth says “no vowel here”, and a fifth doubles a consonant. Together they turn a row of consonants into a pronounceable word.",
+  "intro": "The Arabic alphabet writes consonants and long vowels, but not short vowels. Everyday print (newspapers, signs, novels) usually leaves the short vowels out, and readers supply them from their knowledge of the language. Learners, children's books, dictionaries and the Qurʾān write them in. These signs are called **ḥarakāt** (“movements”), and the whole system of vowel marking is **tashkīl**.\n\nWithout them a word is ambiguous: the three letters ش ر ب could in principle be read nine different ways. With them there is only one reading: شَرِبَ, *shariba*, “he drank”. This course always prints every sign, in red.",
+  "sections": {
+    "harakat": {
+      "title": "The three short vowels",
+      "body": "Each short vowel is a small stroke written **above or below the consonant it follows**. You pronounce the consonant first, then the vowel: بَ is *ba*, not *ab*.",
+      "tables": {
+        "vowels": {
+          "headers": { "sign": "Sign on ب", "name": "Name", "tl": "Transliteration", "sound": "Sound" },
+          "rows": [
+            { "sound": "A short diagonal stroke **above**: *a*, as in *cat* (darker, like *father*, next to emphatic letters)" },
+            { "sound": "The same stroke **below**: *i*, as in *bit*" },
+            { "sound": "A small wāw-shaped curl **above**: *u*, as in *put*" }
+          ]
+        }
+      },
+      "after": "> Arab grammarians use the names of the vowels as grammatical terms too. When a later lesson says a word “ends in a ḍamma”, it means its last letter carries this sign.",
+      "examples": {
+        "e1": { "tr": "He wrote the lesson.", "note": "كَتَبَ is three consonants, each followed by fatḥa: *ka-ta-ba*. The ending of الدَّرْسَ is a fatḥa too; such final vowels carry grammatical meaning, as you will see later." },
+        "e2": { "tr": "He drank the water.", "note": "شَرِبَ has fatḥa, kasra, fatḥa: *sha-ri-ba*. Only the vowels distinguish it from other possible readings of the same three letters." },
+        "e3": { "tr": "New books.", "note": "كُتُبٌ has ḍamma on its first two letters: *ku-tu-bun*. Compare كَتَبَ in example 1: same consonants, different vowels, different word." },
+        "e4": { "tr": "He is from Egypt.", "note": "Kasra sits below the letter: مِنْ is *min*, مِصْرَ is *miṣra*. The ḍamma on هُوَ gives *hu*." },
+        "e5": { "tr": "ʿUmar is a little boy.", "note": "عُمَرُ shows ḍamma, fatḥa, ḍamma. Reading every sign from right to left gives the whole pronunciation: *ʿu-ma-ru*." }
+      }
+    },
+    "sukun": {
+      "title": "Sukūn: no vowel",
+      "body": "Sometimes a consonant is followed by **no vowel at all**: it closes the syllable. This is marked with **sukūn**, a small circle above the letter (ـْ). In مَكْتَبٌ, *maktabun*, the sukūn on ك tells you to go straight from *k* to *t*.\n\nTwo practical rules:\n\n- A syllable in Arabic never begins with two consonants, so a sukūn is never found on the first letter of a word.\n- Two sukūns in a row normally only occur when a word is pronounced at a pause (the end of a phrase).",
+      "examples": {
+        "e1": { "tr": "She is in the office.", "note": "In الْمَكْتَبِ the sukūn on ك closes the syllable *mak-*, giving *mak-ta-bi*. The sukūn on the lām of الْـ tells you that the l is pronounced." },
+        "e2": { "tr": "He has a big heart. (lit. his heart is big)", "note": "قَلْبُهُ: *qal-bu-hu*. Without the sukūn you might be tempted to insert a vowel between ل and ب." },
+        "e3": { "tr": "You are from Tunisia.", "note": "Both أَنْتَ (*ʾan-ta*) and مِنْ (*min*) contain a sukūn on نْ. Notice how the sukūn ends the word مِنْ." },
+        "e4": { "tr": "I did not write.", "note": "أَكْتُبْ has two sukūns: one inside the word (*ʾak-*) and one at the end, where it replaces the usual final vowel. You will meet this ending (the jussive) at B1." },
+        "e5": { "tr": "A clever girl.", "note": "بِنْتٌ: *bin-tun*. The ending ـٌ is not a sukūn but tanwīn, covered in Lesson 4." }
+      }
+    },
+    "shadda": {
+      "title": "Shadda: the doubled consonant",
+      "body": "**Shadda** (ـّ), a small w-shaped sign, means the consonant is **doubled**: held for twice as long, as in English *book-case* or Italian *notte*. A shadda always comes together with a vowel, which is written on it (ـَّ) or just below it (ـِّ).\n\nShadda is not decorative: it often distinguishes two different words, as example 1 shows.",
+      "examples": {
+        "e1": { "tr": "The student studied and the professor taught.", "note": "دَرَسَ *darasa* “studied” versus دَرَّسَ *darrasa* “taught”: the only difference is the shadda on ر. The shadda on طَّ in الطَّالِبُ has a different cause (the definite article, Lesson 5)." },
+        "e2": { "tr": "My mother is a teacher.", "note": "أُمِّي *ʾum-mī* and مُعَلِّمَةٌ *mu-ʿal-li-ma-tun*. In both, the shadda carries a kasra placed just below it." },
+        "e3": { "tr": "Muḥammad is a doctor.", "note": "مُحَمَّدٌ *mu-ḥam-ma-dun*: the doubled m is clearly audible in careful pronunciation." },
+        "e4": { "tr": "This is sugar.", "note": "سُكَّرٌ *suk-ka-run*. English “sugar” and French “sucre” come from this word, without the doubling." },
+        "e5": { "tr": "The cat is small.", "note": "الْقِطُّ *al-qiṭ-ṭu*: the shadda doubles ṭ, and the ḍamma written on the shadda gives the final *-u*." }
+      }
+    }
+  },
+  "takeaways": [
+    "Fatḥa (above) = a, kasra (below) = i, ḍamma (curl above) = u; the vowel is pronounced after its consonant.",
+    "Sukūn (small circle) = no vowel: the consonant closes the syllable.",
+    "Shadda doubles a consonant and always comes together with a vowel.",
+    "Ordinary print omits these signs; learning materials, and this course, include them all."
+  ]
+}

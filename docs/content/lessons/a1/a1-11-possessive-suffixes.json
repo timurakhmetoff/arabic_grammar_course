@@ -1,0 +1,65 @@
+{
+  "id": "a1-11-possessive-suffixes",
+  "level": "a1",
+  "sources": [
+    { "ref": "samy", "loc": "unit 7" },
+    { "ref": "abuchacra", "loc": "ch. 15" },
+    { "ref": "ryding", "loc": "ch. 12 §2" }
+  ],
+  "sections": [
+    {
+      "id": "singular",
+      "tables": [
+        {
+          "id": "suffixes",
+          "columns": [
+            { "key": "ar", "type": "ar" },
+            { "key": "tl", "type": "tl" },
+            { "key": "en", "type": "text" }
+          ],
+          "rows": [
+            { "ar": "كِتَابِي", "tl": "kitābī" },
+            { "ar": "كِتَابُكَ", "tl": "kitābuka" },
+            { "ar": "كِتَابُكِ", "tl": "kitābuki" },
+            { "ar": "كِتَابُهُ", "tl": "kitābuhu" },
+            { "ar": "كِتَابُهَا", "tl": "kitābuhā" },
+            { "ar": "كِتَابُنَا", "tl": "kitābunā" },
+            { "ar": "كِتَابُكُمْ", "tl": "kitābukum" },
+            { "ar": "كِتَابُكُنَّ", "tl": "kitābukunna" },
+            { "ar": "كِتَابُهُمْ", "tl": "kitābuhum" },
+            { "ar": "كِتَابُهُنَّ", "tl": "kitābuhunna" },
+            { "ar": "كِتَابُكُمَا", "tl": "kitābukumā" },
+            { "ar": "كِتَابُهُمَا", "tl": "kitābuhumā" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "اِسْمِي سَمِيرٌ", "tl": "ismī samīrun" },
+        { "id": "e2", "ar": "مَا اسْمُكَ؟", "tl": "ma smuka?" },
+        { "id": "e3", "ar": "بَيْتُكِ جَمِيلٌ", "tl": "baytuki jamīlun" },
+        { "id": "e4", "ar": "قَلَمُهُ أَزْرَقُ", "tl": "qalamuhu ʾazraqu" },
+        { "id": "e5", "ar": "سَيَّارَتُهَا جَدِيدَةٌ", "tl": "sayyāratuhā jadīdatun" }
+      ]
+    },
+    {
+      "id": "plural",
+      "examples": [
+        { "id": "e1", "ar": "بَيْتُنَا قَرِيبٌ", "tl": "baytunā qarībun" },
+        { "id": "e2", "ar": "مُعَلِّمُكُمْ مَشْهُورٌ", "tl": "muʿallimukum mashhūrun" },
+        { "id": "e3", "ar": "جَامِعَتُهُمْ كَبِيرَةٌ", "tl": "jāmiʿatuhum kabīratun" },
+        { "id": "e4", "ar": "أَيْنَ كُتُبُكُنَّ؟", "tl": "ʾayna kutubukunna?" },
+        { "id": "e5", "ar": "غُرْفَتُهُمَا وَاسِعَةٌ", "tl": "ghurfatuhumā wāsiʿatun" }
+      ]
+    },
+    {
+      "id": "rules",
+      "examples": [
+        { "id": "e1", "ar": "سَيَّارَتِي الْجَدِيدَةُ حَمْرَاءُ", "tl": "sayyāratī l-jadīdatu ḥamrāʾu" },
+        { "id": "e2", "ar": "هُوَ فِي بَيْتِهِ", "tl": "huwa fī baytihi" },
+        { "id": "e3", "ar": "مَدْرَسَتُنَا الْقَدِيمَةُ جَمِيلَةٌ", "tl": "madrasatunā l-qadīmatu jamīlatun" },
+        { "id": "e4", "ar": "كِتَابِي عَلَى مَكْتَبِهَا", "tl": "kitābī ʿalā maktabihā" },
+        { "id": "e5", "ar": "صَدِيقِي مِنْ بَلَدِكَ", "tl": "ṣadīqī min baladika" }
+      ]
+    }
+  ]
+}

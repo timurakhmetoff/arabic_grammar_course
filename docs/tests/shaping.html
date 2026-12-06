@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diacritic Shaping Test</title>
+<!--
+  Ligature-integrity test for the red-diacritic renderer.
+
+  Query parameters:
+    mode=plain|span|overlay   rendering strategy (default: span)
+    mono=1                    paint diacritics in the ink colour (for pixel diffs)
+    theme=dark                dark palette
+
+  Automated check (scripts/shaping-check.py) screenshots mode=plain and
+  mode=span&mono=1 in headless Chrome/Edge and asserts the images are
+  identical: if wrapping marks in <span> changed shaping, pixels would differ.
+  Open the page normally to see the live width-comparison report.
+-->
+<style>
+  :root { --ink:#111; --bg:#fff; --dia:#D32F2F; --muted:#666; }
+  :root[data-theme="dark"] { --ink:#e8e8e8; --bg:#111418; --dia:#FF6B6B; --muted:#999; }
+  :root[data-mono="1"] { --dia: var(--ink); }
+  body { margin:0; padding:24px; background:var(--bg); color:var(--ink); font-family: system-ui, sans-serif; }
+  /* Mirrors docs/assets/css/main.css: discretionary ligatures off so the
+     stripped top layer never forms ligatures (e.g. the Allah ligature) that
+     the vocalised base layer does not. Required ligatures (lam-alif) stay. */
+  .ar { font-family:'Calibri', 'Noto Sans Arabic', 'Segoe UI', 'Arial', sans-serif; font-size:1.8rem; line-height:2.2;
+        font-feature-settings:"liga" 0, "dlig" 0, "clig" 0; }
+  .ar-block { display:block; }
+  .diacritic { color:var(--dia); }
+  .diacritic.broken { display:inline-block; }
+  .ar-stack { position:relative; display:inline-block; }
+  .ar-block.ar-stack { display:block; }
+  /* Mirrors docs/assets/css/main.css (three-layer overlay). */
+  .ar-stack__base { color:var(--dia); }
+  .ar-stack__knock, .ar-stack__top { position:absolute; inset:0; pointer-events:none; user-select:none; }
+  .ar-stack__knock { color:var(--bg); -webkit-text-stroke:var(--knock, 1.2px) var(--bg); }
+  .ar-stack__top { color:var(--ink); }
+  :root[data-mono="1"] .ar-stack__knock { display:none; }
+  :root[data-feat="default"] .ar { font-feature-settings:normal; }
+  .row { border-bottom:1px solid rgba(128,128,128,.25); }
+  #report { font: 14px/1.5 ui-monospace, monospace; color:var(--muted); white-space:pre-wrap; }
+  #report.hide { display:none; }
+</style>
+</head>
+<body>
+<div id="samples"></div>
+<pre id="report"></pre>
+<script src="../assets/js/arabic.js"></script>
+<script>
+  var P = new URLSearchParams(location.search);
+  var mode = P.get('mode') || 'span';
+  if (P.get('mono') === '1') document.documentElement.dataset.mono = '1';
+  if (P.get('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+  if (P.get('report') === '0') document.getElementById('report').className = 'hide';
+
+  // Coverage: every mark type, shadda+vowel stacks, lam-alif ligatures,
+  // non-connecting letters, maddah, dagger alif, tanween on alif, long words.
+  var SAMPLES = [
+    'بِسْمِ ٱللَّهِ ٱلرَّحْمٰنِ ٱلرَّحِيمِ',
+    'كَتَبَ الطَّالِبُ الدَّرْسَ',
+    'الْمُعَلِّمَةُ فِي الْفَصْلِ',
+    'هٰذَا كِتَابٌ جَدِيدٌ',
+    'رَأَيْتُ بَيْتًا كَبِيرًا',
+    'قَرَأْتُ الْقُرْآنَ',
+    'لَا إِلٰهَ',
+    'الْأُسْتَاذُ وَالْأَوْلَادُ',
+    'يَسْتَخْدِمُونَ الْحَاسُوبَ',
+    'سُئِلَ عَنْ مَسْؤُولِيَّةٍ',
+    'مُحَمَّدٌ وَعَلِيٌّ صَدِيقَانِ',
+    'فِي مَدْرَسَةٍ عَرَبِيَّةٍ',
+    'مُسْتَشْفًى',
+    'آمَنَ وَآخِرُ',
+    'ﻻ تَلْعَبْ',
+    'ذٰلِكَ الْكِتَابُ وَأُولٰئِكَ الطُّلَّابُ'
+  ];
+
+  // Experiment knobs for the overlay technique.
+  var STRIP = { cgj: '͏', zwj: '‍', vs: '︀' }[P.get('strip')] || '';
+  if (P.get('knock')) document.documentElement.style.setProperty('--knock', P.get('knock') + 'px');
+  if (P.get('feat')) document.documentElement.dataset.feat = P.get('feat');
+  if (P.get('letters') === '1') SAMPLES = SAMPLES.map(function (s) { return ArabicText.stripDiacritics(s); });
+
+  var html = '';
+  SAMPLES.forEach(function (s) {
+    var inner;
+    if (mode === 'plain') inner = '<div class="ar ar-block" lang="ar" dir="rtl">' + ArabicText.escapeHtml(ArabicText.normalize(s)) + '</div>';
+    // Negative control: inline-block spans force separate shaping, which MUST
+    // be detected as broken by the automated check.
+    else if (mode === 'broken') inner = '<div class="ar ar-block" lang="ar" dir="rtl">' + ArabicText.wrapDiacritics(s, 'diacritic broken') + '</div>';
+    else inner = ArabicText.renderArabic(s, { mode: mode, block: true, stripWith: STRIP });
+    html += '<div class="row">' + inner + '</div>';
+  });
+  document.getElementById('samples').innerHTML = html;
+
+  // Live width-comparison report (plain vs span), the same probe the app uses.
+  function report() {
+    var lines = ['mode=' + mode + '   auto-detected=' + ArabicText.detectRenderMode(), ''];
+    var box = document.createElement('div');
+    box.style.cssText = 'position:absolute;left:-9999px;white-space:nowrap';
+    document.body.appendChild(box);
+    var fails = 0;
+    SAMPLES.forEach(function (s) {
+      box.innerHTML = '<span class="ar">' + ArabicText.escapeHtml(ArabicText.normalize(s)) + '</span><span class="ar">' + ArabicText.wrapDiacritics(s) + '</span>';
+      var a = box.children[0].getBoundingClientRect().width, b = box.children[1].getBoundingClientRect().width;
+      var ok = Math.abs(a - b) <= 0.5; if (!ok) fails++;
+      lines.push((ok ? 'PASS ' : 'FAIL ') + a.toFixed(2) + ' vs ' + b.toFixed(2) + '  ' + s);
+    });
+    document.body.removeChild(box);
+    lines.push('', fails ? fails + ' sample(s) changed width when marks were wrapped' : 'All samples: identical advance width with and without <span> wrapping.');
+    document.getElementById('report').textContent = lines.join('\n');
+    document.title = fails ? 'FAIL' : 'PASS';
+  }
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(report);
+</script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+{
+  "title": "The nominal sentence: “is” without a verb",
+  "summary": "In the present tense Arabic needs no verb “to be”. Put a definite subject next to an indefinite predicate and you have a complete sentence: الْبَيْتُ كَبِيرٌ “The house is big.”",
+  "intro": "Arabic grammar distinguishes two kinds of sentence: the **verbal sentence** (الْجُمْلَةُ الْفِعْلِيَّةُ), which starts with a verb, and the **nominal sentence** (الْجُمْلَةُ الِاسْمِيَّةُ), which starts with a noun or pronoun. With the nominal sentence you can already say a great deal without knowing any verbs.\n\nA nominal sentence has two parts:\n\n- the **mubtadaʾ** (الْمُبْتَدَأُ), the subject or topic, what you are talking about;\n- the **khabar** (الْخَبَرُ), the predicate, what you say about it.\n\nIn the present tense the link between them, English “is / are / am”, is **simply not expressed**.",
+  "sections": {
+    "no-is": {
+      "title": "Subject + predicate, no verb",
+      "body": "The standard pattern is: **definite subject + indefinite predicate**. Both are in the nominative case, so both end in *-u* (or *-un* with tanwīn). The predicate adjective agrees with the subject in gender and number.\n\n| Subject (mubtadaʾ) | Predicate (khabar) | Meaning |\n|---|---|---|\n| الْبَيْتُ | كَبِيرٌ | The house is big. |\n| الْغُرْفَةُ | كَبِيرَةٌ | The room is big. |\n\nThe verb “to be” appears only in other tenses (“was”, “will be”); you will meet it at B1.",
+      "examples": {
+        "e1": { "tr": "The house is big.", "note": "Subject الْبَيْتُ (definite, *-u*) + predicate كَبِيرٌ (indefinite, *-un*). No word for “is”." },
+        "e2": { "tr": "Zayd is an engineer.", "note": "A proper name counts as definite even without the article. The predicate here is a noun, not an adjective." },
+        "e3": { "tr": "The weather is nice.", "note": "الْجَوُّ “the weather / atmosphere” + جَمِيلٌ. Both words are nominative." },
+        "e4": { "tr": "I am tired.", "note": "A pronoun can be the subject: أَنَا + مُتْعَبٌ. A woman would say أَنَا مُتْعَبَةٌ." },
+        "e5": { "tr": "The coffee is hot.", "note": "الْقَهْوَةُ is feminine, so the predicate is feminine: سَاخِنَةٌ." }
+      }
+    },
+    "sentence-or-phrase": {
+      "title": "Sentence or phrase? Definiteness decides",
+      "body": "Adjectives follow their noun in Arabic, so “the tall boy” and “the boy is tall” use the same words in the same order. What separates them is **definiteness**:\n\n- definite noun + **indefinite** adjective = a **sentence**: الْوَلَدُ طَوِيلٌ “The boy is tall.”\n- definite noun + **definite** adjective = a **phrase**: الْوَلَدُ الطَّوِيلُ “the tall boy”.\n\nA phrase can then serve as the subject of a longer sentence. This contrast is one of the most important patterns in Arabic; practise hearing it.",
+      "examples": {
+        "e1": { "tr": "The boy is tall.", "note": "طَوِيلٌ has tanwīn (indefinite) while الْوَلَدُ has the article: a mismatch in definiteness signals a sentence." },
+        "e2": { "tr": "the tall boy", "note": "Both words have the article: they match, so this is a noun phrase, not a sentence. Something is still missing." },
+        "e3": { "tr": "The tall boy is clever.", "note": "The phrase الْوَلَدُ الطَّوِيلُ is now the subject, and ذَكِيٌّ (indefinite) is the predicate." },
+        "e4": { "tr": "The new car is fast.", "note": "Subject phrase السَّيَّارَةُ الْجَدِيدَةُ + predicate سَرِيعَةٌ. All three words are feminine." },
+        "e5": { "tr": "The old city is beautiful.", "note": "Look for the first indefinite adjective: that is where the predicate (“is …”) begins." }
+      }
+    },
+    "separation": {
+      "title": "When both parts are definite: the pronoun of separation",
+      "body": "Sometimes the predicate is definite too: “Cairo is **the** capital.” If you simply wrote الْقَاهِرَةُ الْعَاصِمَةُ, it could be read as a phrase (“Cairo the capital”). To make the sentence clear, Arabic inserts a pronoun matching the subject between the two parts: الْقَاهِرَةُ **هِيَ** الْعَاصِمَةُ. This is called the **pronoun of separation** (ضَمِيرُ الْفَصْلِ). It is not translated; at most it adds a little emphasis.",
+      "examples": {
+        "e1": { "tr": "She is the director.", "note": "With a pronoun subject no extra pronoun is needed: هِيَ is the subject and الْمُدِيرَةُ the definite predicate." },
+        "e2": { "tr": "Muḥammad is the doctor.", "note": "Both parts are definite (a name and a noun with the article), so هُوَ is inserted to mark the boundary." },
+        "e3": { "tr": "Cairo is the capital.", "note": "The pronoun agrees with the feminine subject: هِيَ." },
+        "e4": { "tr": "This is the house.", "note": "Without هُوَ, هٰذَا الْبَيْتُ would mean “this house” (Lesson 9)." },
+        "e5": { "tr": "The students are the winners.", "note": "Plural subject, plural pronoun هُمْ. Before the article its sukūn becomes a ḍamma for ease of pronunciation: هُمُ الْفَائِزُونَ." }
+      }
+    },
+    "predicates": {
+      "title": "What can be a predicate",
+      "body": "The predicate is not limited to adjectives. It can be:\n\n- a **noun**: أَبِي طَبِيبٌ “My father is a doctor.”\n- a **prepositional phrase**: الْكِتَابُ عَلَى الطَّاوِلَةِ “The book is on the table.”\n- an **adverb of place or time**: الْحَفْلَةُ بَعْدَ الْعَشَاءِ “The party is after dinner.”\n\nThe noun after a preposition or place adverb is in the genitive (*-i*). Lesson 12 develops this.",
+      "examples": {
+        "e1": { "tr": "My father is a doctor.", "note": "Noun predicate. أَبِي is definite because of the ending “my”." },
+        "e2": { "tr": "The book is on the table.", "note": "The predicate is the prepositional phrase عَلَى الطَّاوِلَةِ; the noun after عَلَى ends in kasra (genitive)." },
+        "e3": { "tr": "Samīr is from Jordan.", "note": "مِنْ becomes مِنَ before the article, for ease of pronunciation. الْأُرْدُنُّ “Jordan” is a country name with the article." },
+        "e4": { "tr": "The party is after dinner.", "note": "A time adverb as predicate: بَعْدَ “after” + genitive." },
+        "e5": { "tr": "The cat is under the bed.", "note": "A place adverb as predicate: تَحْتَ “under” + genitive." }
+      }
+    }
+  },
+  "takeaways": [
+    "Nominal sentence = subject (mubtadaʾ) + predicate (khabar), with no verb “to be” in the present.",
+    "Typical pattern: definite subject + indefinite predicate, both nominative.",
+    "Definite noun + definite adjective = phrase; definite noun + indefinite adjective = sentence.",
+    "If both parts are definite, insert the pronoun of separation: الْقَاهِرَةُ هِيَ الْعَاصِمَةُ.",
+    "A predicate can be an adjective, a noun, a prepositional phrase or an adverb."
+  ]
+}

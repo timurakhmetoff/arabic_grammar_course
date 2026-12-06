@@ -1,0 +1,41 @@
+{
+  "id": "c1-02-implied-case",
+  "level": "c1",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 7 §5.5" },
+    { "ref": "abuchacra", "loc": "ch. 22, 33" },
+    { "ref": "samy", "loc": "unit 10" }
+  ],
+  "sections": [
+    {
+      "id": "maqsur",
+      "examples": [
+        { "id": "e1", "ar": "جَاءَ مُصْطَفَى", "tl": "jāʾa muṣṭafā" },
+        { "id": "e2", "ar": "رَأَيْتُ مُصْطَفَى", "tl": "raʾaytu muṣṭafā" },
+        { "id": "e3", "ar": "سَلَّمْتُ عَلَى مُصْطَفَى", "tl": "sallamtu ʿalā muṣṭafā" },
+        { "id": "e4", "ar": "الْهُدَى نُورٌ", "tl": "al-hudā nūrun" },
+        { "id": "e5", "ar": "هٰذَا مُسْتَشْفًى حَدِيثٌ", "tl": "hādhā mustashfan ḥadīthun" }
+      ]
+    },
+    {
+      "id": "manqus",
+      "examples": [
+        { "id": "e1", "ar": "حَكَمَ الْقَاضِي بِالْعَدْلِ", "tl": "ḥakama l-qāḍī bi-l-ʿadli" },
+        { "id": "e2", "ar": "رَأَيْتُ الْقَاضِيَ فِي الْمَحْكَمَةِ", "tl": "raʾaytu l-qāḍiya fi l-maḥkamati" },
+        { "id": "e3", "ar": "ذَهَبْتُ إِلَى الْقَاضِي", "tl": "dhahabtu ʾila l-qāḍī" },
+        { "id": "e4", "ar": "هٰذَا مُحَامٍ مَشْهُورٌ", "tl": "hādhā muḥāmin mashhūrun" },
+        { "id": "e5", "ar": "قَابَلْتُ مُحَامِيًا", "tl": "qābaltu muḥāmiyan" }
+      ]
+    },
+    {
+      "id": "positional",
+      "examples": [
+        { "id": "e1", "ar": "الطَّالِبُ يَدْرُسُ", "tl": "aṭ-ṭālibu yadrusu" },
+        { "id": "e2", "ar": "رَأَيْتُ رَجُلًا يَبْكِي", "tl": "raʾaytu rajulan yabkī" },
+        { "id": "e3", "ar": "جَاءَ وَهُوَ يَضْحَكُ", "tl": "jāʾa wa-huwa yaḍḥaku" },
+        { "id": "e4", "ar": "كِتَابِي جَدِيدٌ", "tl": "kitābī jadīdun" },
+        { "id": "e5", "ar": "هٰؤُلَاءِ طُلَّابٌ", "tl": "hāʾulāʾi ṭullābun" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "b1-08-participles",
+  "level": "b1",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 6" },
+    { "ref": "abuchacra", "loc": "ch. 23" },
+    { "ref": "samy", "loc": "units 12, 44" }
+  ],
+  "sections": [
+    {
+      "id": "active",
+      "examples": [
+        { "id": "e1", "ar": "أَنَا ذَاهِبٌ إِلَى السُّوقِ", "tl": "ʾanā dhāhibun ʾila s-sūqi" },
+        { "id": "e2", "ar": "هَلْ أَنْتِ فَاهِمَةٌ؟", "tl": "hal ʾanti fāhimatun?" },
+        { "id": "e3", "ar": "هِيَ سَاكِنَةٌ فِي هٰذَا الْحَيِّ", "tl": "hiya sākinatun fī hādha l-ḥayyi" },
+        { "id": "e4", "ar": "كُلُّ الطُّلَّابِ حَاضِرُونَ", "tl": "kullu ṭ-ṭullābi ḥāḍirūna" },
+        { "id": "e5", "ar": "الْكَاتِبُ مَشْهُورٌ فِي الْعَالَمِ الْعَرَبِيِّ", "tl": "al-kātibu mashhūrun fi l-ʿālami l-ʿarabiyyi" }
+      ]
+    },
+    {
+      "id": "passive",
+      "examples": [
+        { "id": "e1", "ar": "الْمَحَلُّ مَفْتُوحٌ حَتَّى الْعَاشِرَةِ", "tl": "al-maḥallu maftūḥun ḥatta l-ʿāshirati" },
+        { "id": "e2", "ar": "التَّدْخِينُ مَمْنُوعٌ", "tl": "at-tadkhīnu mamnūʿun" },
+        { "id": "e3", "ar": "هٰذَا الشَّاعِرُ مَعْرُوفٌ", "tl": "hādha sh-shāʿiru maʿrūfun" },
+        { "id": "e4", "ar": "الرِّسَالَةُ مَكْتُوبَةٌ بِخَطٍّ جَمِيلٍ", "tl": "ar-risālatu maktūbatun bi-khaṭṭin jamīlin" },
+        { "id": "e5", "ar": "الطَّعَامُ مَطْبُوخٌ جَيِّدًا", "tl": "aṭ-ṭaʿāmu maṭbūkhun jayyidan" }
+      ]
+    },
+    {
+      "id": "derived",
+      "tables": [
+        {
+          "id": "parts",
+          "columns": [
+            { "key": "form", "type": "text" },
+            { "key": "ap", "type": "ar" },
+            { "key": "pp", "type": "ar" },
+            { "key": "en", "type": "text" }
+          ],
+          "rows": [
+            { "ap": "مُدَرِّسٌ", "pp": "مُدَرَّسٌ" },
+            { "ap": "مُسَاعِدٌ", "pp": "مُسَاعَدٌ" },
+            { "ap": "مُرْسِلٌ", "pp": "مُرْسَلٌ" },
+            { "ap": "مُتَعَلِّمٌ", "pp": "—" },
+            { "ap": "مُسْتَخْدِمٌ", "pp": "مُسْتَخْدَمٌ" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "أَخِي مُدَرِّسُ رِيَاضِيَّاتٍ", "tl": "ʾakhī mudarrisu riyāḍiyyātin" },
+        { "id": "e2", "ar": "الْمُسَافِرُونَ يَنْتَظِرُونَ فِي الْمَطَارِ", "tl": "al-musāfirūna yantaẓirūna fi l-maṭāri" },
+        { "id": "e3", "ar": "هِيَ مُتَرْجِمَةٌ مُحْتَرِفَةٌ", "tl": "hiya mutarjimatun muḥtarifatun" },
+        { "id": "e4", "ar": "الْمُسْتَشْفَى مُجَهَّزٌ بِأَحْدَثِ الْأَجْهِزَةِ", "tl": "al-mustashfā mujahhazun bi-ʾaḥdathi l-ʾajhizati" },
+        { "id": "e5", "ar": "كَرَّمَتِ الْمَدْرَسَةُ الطُّلَّابَ الْمُتَفَوِّقِينَ", "tl": "karramati l-madrasatu ṭ-ṭullāba l-mutafawwiqīna" }
+      ]
+    }
+  ]
+}

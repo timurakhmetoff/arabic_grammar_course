@@ -1,0 +1,63 @@
+{
+  "id": "a2-08-broken-plurals",
+  "level": "a2",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 21" },
+    { "ref": "ryding", "loc": "ch. 7 §3.3" },
+    { "ref": "samy", "loc": "units 13–15" }
+  ],
+  "sections": [
+    {
+      "id": "patterns",
+      "tables": [
+        {
+          "id": "pats",
+          "columns": [
+            { "key": "pat", "type": "ar" },
+            { "key": "sg", "type": "ar" },
+            { "key": "pl", "type": "ar" },
+            { "key": "en", "type": "text" }
+          ],
+          "rows": [
+            { "pat": "أَفْعَالٌ", "sg": "قَلَمٌ", "pl": "أَقْلَامٌ" },
+            { "pat": "فُعُولٌ", "sg": "بَيْتٌ", "pl": "بُيُوتٌ" },
+            { "pat": "فِعَالٌ", "sg": "رَجُلٌ", "pl": "رِجَالٌ" },
+            { "pat": "فُعُلٌ", "sg": "كِتَابٌ", "pl": "كُتُبٌ" },
+            { "pat": "فُعَلٌ", "sg": "غُرْفَةٌ", "pl": "غُرَفٌ" },
+            { "pat": "فُعَّالٌ", "sg": "طَالِبٌ", "pl": "طُلَّابٌ" },
+            { "pat": "فُعَلَاءُ", "sg": "وَزِيرٌ", "pl": "وُزَرَاءُ" },
+            { "pat": "مَفَاعِلُ", "sg": "مَدْرَسَةٌ", "pl": "مَدَارِسُ" },
+            { "pat": "أَفْعِلَةٌ", "sg": "سُؤَالٌ", "pl": "أَسْئِلَةٌ" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "فِي الْمَدِينَةِ مَدَارِسُ كَثِيرَةٌ", "tl": "fi l-madīnati madārisu kathīratun" },
+        { "id": "e2", "ar": "اِشْتَرَيْتُ أَقْلَامًا مُلَوَّنَةً", "tl": "ishtaraytu ʾaqlāman mulawwanatan" },
+        { "id": "e3", "ar": "الْبُيُوتُ هُنَا قَدِيمَةٌ", "tl": "al-buyūtu hunā qadīmatun" },
+        { "id": "e4", "ar": "دَرَسْنَا دُرُوسًا صَعْبَةً", "tl": "darasnā durūsan ṣaʿbatan" },
+        { "id": "e5", "ar": "لِلْغُرَفِ نَوَافِذُ كَبِيرَةٌ", "tl": "li-l-ghurafi nawāfidhu kabīratun" }
+      ]
+    },
+    {
+      "id": "human",
+      "examples": [
+        { "id": "e1", "ar": "الرِّجَالُ فِي الْمَسْجِدِ", "tl": "ar-rijālu fi l-masjidi" },
+        { "id": "e2", "ar": "الْوُزَرَاءُ مَشْغُولُونَ", "tl": "al-wuzarāʾu mashghūlūna" },
+        { "id": "e3", "ar": "هٰؤُلَاءِ أَصْدِقَائِي", "tl": "hāʾulāʾi ʾaṣdiqāʾī" },
+        { "id": "e4", "ar": "الطُّلَّابُ الْجُدُدُ مِنْ مِصْرَ", "tl": "aṭ-ṭullābu l-jududu min miṣra" },
+        { "id": "e5", "ar": "الْأَوْلَادُ يَلْعَبُونَ فِي الشَّارِعِ", "tl": "al-ʾawlādu yalʿabūna fi sh-shāriʿi" }
+      ]
+    },
+    {
+      "id": "non-human",
+      "examples": [
+        { "id": "e1", "ar": "الْكُتُبُ الْجَدِيدَةُ عَلَى الرَّفِّ", "tl": "al-kutubu l-jadīdatu ʿala r-raffi" },
+        { "id": "e2", "ar": "هٰذِهِ الْبُيُوتُ جَمِيلَةٌ", "tl": "hādhihi l-buyūtu jamīlatun" },
+        { "id": "e3", "ar": "الْأَسْئِلَةُ سَهْلَةٌ", "tl": "al-ʾasʾilatu sahlatun" },
+        { "id": "e4", "ar": "الْأَسْعَارُ مُرْتَفِعَةٌ", "tl": "al-ʾasʿāru murtafiʿatun" },
+        { "id": "e5", "ar": "الْمَكَاتِبُ تَفْتَحُ فِي الثَّامِنَةِ", "tl": "al-makātibu taftaḥu fi th-thāminati" }
+      ]
+    }
+  ]
+}

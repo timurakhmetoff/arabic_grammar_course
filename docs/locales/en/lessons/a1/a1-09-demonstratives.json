@@ -1,0 +1,72 @@
+{
+  "title": "This and that: demonstratives",
+  "summary": "هٰذَا / هٰذِهِ “this” and ذٰلِكَ / تِلْكَ “that” agree with their noun in gender and number. Whether the noun after them has the article decides between “this is a book” and “this book”.",
+  "intro": "Demonstratives (أَسْمَاءُ الْإِشَارَةِ, “pointing nouns”) work like English *this / that / these / those*, with two additions: they agree in **gender**, and they have **dual** forms. Their spelling also contains a feature you have not met yet: the small **dagger alif** (ـٰ), a vertical stroke above the letter that stands for a long *ā*. هٰذَا is pronounced *hādhā* although only one alif is written in full.",
+  "sections": {
+    "near": {
+      "title": "“This”: hādhā and hādhihi",
+      "body": "Use هٰذَا with masculine nouns and هٰذِهِ with feminine ones. The full set is below; this section practises the singular “this”.",
+      "tables": {
+        "forms": {
+          "headers": { "ar": "Form", "tl": "Transliteration", "use": "Use" },
+          "rows": [
+            { "use": "this (masc. sing.)" },
+            { "use": "this (fem. sing.); also non-human plurals" },
+            { "use": "that (masc. sing.)" },
+            { "use": "that (fem. sing.); also non-human plurals" },
+            { "use": "these two (masc.)" },
+            { "use": "these two (fem.)" },
+            { "use": "these (people)" },
+            { "use": "those (people)" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "This is a pen.", "note": "قَلَمٌ is masculine, so هٰذَا. Notice the dagger alif on the first letter: *hā-*." },
+        "e2": { "tr": "This is a school.", "note": "مَدْرَسَةٌ is feminine, so هٰذِهِ." },
+        "e3": { "tr": "This is my professor.", "note": "أُسْتَاذِي is definite (because of the ending “my”), but هٰذَا + a word with a possessive ending still makes a sentence." },
+        "e4": { "tr": "This is my friend Salmā.", "note": "A useful phrase for introductions. صَدِيقَتِي is the feminine “my friend”." },
+        "e5": { "tr": "Who is this?", "note": "Question word + demonstrative: a complete question with no verb." }
+      }
+    },
+    "far": {
+      "title": "“That”: dhālika and tilka",
+      "body": "For things further away use ذٰلِكَ (masculine) and تِلْكَ (feminine). ذٰلِكَ also has a dagger alif: *dhā-li-ka*.",
+      "examples": {
+        "e1": { "tr": "That is an old house.", "note": "ذٰلِكَ + indefinite noun and adjective: “that is an old house”." },
+        "e2": { "tr": "That is my father's car.", "note": "سَيَّارَةٌ is feminine, so تِلْكَ. سَيَّارَةُ أَبِي “my father's car” is a possessive construction (A2)." },
+        "e3": { "tr": "That man is a doctor.", "note": "ذٰلِكَ + noun with the article = “that man”; طَبِيبٌ is the predicate." },
+        "e4": { "tr": "That university is famous.", "note": "تِلْكَ + الْجَامِعَةُ = “that university”; مَشْهُورَةٌ is the predicate." },
+        "e5": { "tr": "What is that?", "note": "مَا “what” + ذٰلِكَ." }
+      }
+    },
+    "this-is-vs-this": {
+      "title": "“This is a book” or “this book”?",
+      "body": "The noun after the demonstrative decides the meaning:\n\n- **without the article**: a sentence. هٰذَا كِتَابٌ “**This is** a book.”\n- **with the article**: a phrase. هٰذَا الْكِتَابُ “**this book**”, which then needs a predicate.\n- To say “This is **the** book”, insert the pronoun of separation (Lesson 8): هٰذَا هُوَ الْكِتَابُ.",
+      "examples": {
+        "e1": { "tr": "This is a book.", "note": "Indefinite noun after the demonstrative: a complete sentence." },
+        "e2": { "tr": "This book is new.", "note": "هٰذَا الْكِتَابُ “this book” is the subject; جَدِيدٌ is the predicate." },
+        "e3": { "tr": "This is the book.", "note": "Both parts are definite, so هُوَ separates them and makes it a sentence." },
+        "e4": { "tr": "This room is spacious.", "note": "Feminine: هٰذِهِ الْغُرْفَةُ “this room” + predicate وَاسِعَةٌ." },
+        "e5": { "tr": "This is the room.", "note": "Feminine pronoun of separation هِيَ." }
+      }
+    },
+    "dual-plural": {
+      "title": "These two, these, those",
+      "body": "The dual forms هٰذَانِ (m.) and هَاتَانِ (f.) point at two people or things. For plurals of **people**, use هٰؤُلَاءِ “these” and أُولٰئِكَ “those” (the و in أُولٰئِكَ is not pronounced).\n\nFor plurals of **things, animals and ideas**, Arabic uses the **feminine singular**: هٰذِهِ كُتُبٌ “these are books”. This rule about non-human plurals runs through the whole grammar; you will meet it again with adjectives and verbs.",
+      "examples": {
+        "e1": { "tr": "These are two students.", "note": "Masculine dual demonstrative + dual noun طَالِبَانِ." },
+        "e2": { "tr": "These are two girls.", "note": "Feminine dual هَاتَانِ (spelled with a full alif) + بِنْتَانِ." },
+        "e3": { "tr": "These are engineers.", "note": "Human plural: هٰؤُلَاءِ, the same form for men and women." },
+        "e4": { "tr": "Those students are from Morocco.", "note": "أُولٰئِكَ الطُّلَّابُ “those students” is the subject; مِنَ الْمَغْرِبِ is the predicate." },
+        "e5": { "tr": "These are useful books.", "note": "كُتُبٌ “books” is a non-human plural, so it takes the feminine singular هٰذِهِ and the feminine singular adjective مُفِيدَةٌ." }
+      }
+    }
+  },
+  "takeaways": [
+    "هٰذَا (m.) / هٰذِهِ (f.) = this; ذٰلِكَ (m.) / تِلْكَ (f.) = that.",
+    "The dagger alif (ـٰ) in هٰذَا, ذٰلِكَ, هٰؤُلَاءِ stands for a long ā.",
+    "Demonstrative + indefinite noun = “this is a…”; + noun with the article = “this…”.",
+    "Human plurals: هٰؤُلَاءِ / أُولٰئِكَ. Non-human plurals take the feminine singular هٰذِهِ / تِلْكَ."
+  ]
+}

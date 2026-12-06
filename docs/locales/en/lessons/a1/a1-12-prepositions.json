@@ -1,0 +1,73 @@
+{
+  "title": "Prepositions, location and “there is”",
+  "summary": "Prepositions and place words put the following noun in the genitive (-i). With them you can say where things are, and, by putting the place first, “there is / there are”.",
+  "intro": "Arabic prepositions (حُرُوفُ الْجَرِّ, “particles of dragging”) work much like English ones, with one grammatical consequence: the noun after them is always in the **genitive case** (مَجْرُورٌ), marked by kasra (*-i*) or, if indefinite, by tanwīn *-in*. You have already seen this many times: فِي الْبَيْتِ, عَلَى الطَّاوِلَةِ.",
+  "sections": {
+    "core": {
+      "title": "The core prepositions",
+      "body": "Eight prepositions cover most needs. Two of them, بِـ and لِـ, consist of a single letter and are **written joined** to the following word, just like وَ “and”.",
+      "tables": {
+        "preps": {
+          "headers": { "ar": "Preposition", "tl": "Transliteration", "en": "Main meanings" },
+          "rows": [
+            { "en": "in, at" },
+            { "en": "on, upon" },
+            { "en": "from; of (part of)" },
+            { "en": "to, towards" },
+            { "en": "about, away from" },
+            { "en": "with (together with)" },
+            { "en": "with (by means of), in, at" },
+            { "en": "for, to, belonging to" }
+          ]
+        }
+      },
+      "after": "> Before the article, مِنْ becomes مِنَ (*mina l-…*) and long vowels are shortened in speech: فِي الْـ is said *fi l-*, عَلَى الْـ *ʿala l-*, إِلَى الْـ *ʾila l-*.",
+      "examples": {
+        "e1": { "tr": "The coffee is in the kitchen.", "note": "فِي + genitive: الْمَطْبَخِ ends in kasra." },
+        "e2": { "tr": "The phone is on the table.", "note": "عَلَى + genitive: الطَّاوِلَةِ." },
+        "e3": { "tr": "I am from Baghdad.", "note": "مِنْ “from”. City names like بَغْدَادَ belong to the small group of nouns whose genitive ends in fatḥa." },
+        "e4": { "tr": "We went to the airport.", "note": "إِلَى expresses movement towards: إِلَى الْمَطَارِ." },
+        "e5": { "tr": "I write with the pen.", "note": "بِـ is written joined to the word and here means “by means of”: بِالْقَلَمِ." }
+      }
+    },
+    "place-words": {
+      "title": "Words of place: under, in front of, behind…",
+      "body": "A second set of words expresses position. Grammatically they are nouns in the accusative used as adverbs (ظُرُوفٌ), which is why they end in fatḥa; but they behave exactly like prepositions, and the noun after them is genitive.\n\n| Arabic | Meaning |\n|---|---|\n| فَوْقَ | above, on top of |\n| تَحْتَ | under |\n| أَمَامَ | in front of |\n| خَلْفَ / وَرَاءَ | behind |\n| بَيْنَ | between |\n| عِنْدَ | at, by (someone's place) |\n| قُرْبَ | near |",
+      "examples": {
+        "e1": { "tr": "The cat is under the table.", "note": "تَحْتَ + genitive الطَّاوِلَةِ. The whole phrase is the predicate of a nominal sentence." },
+        "e2": { "tr": "The library is in front of the university.", "note": "أَمَامَ “in front of” + الْجَامِعَةِ." },
+        "e3": { "tr": "The garden is behind the house.", "note": "خَلْفَ “behind”; وَرَاءَ is a common synonym." },
+        "e4": { "tr": "The pharmacy is between the bank and the restaurant.", "note": "بَيْنَ takes two nouns joined by وَ, both in the genitive." },
+        "e5": { "tr": "The lamp is above the desk.", "note": "فَوْقَ “above”, compared with عَلَى “on (touching)”." }
+      }
+    },
+    "there-is": {
+      "title": "“There is / there are”: predicate first",
+      "body": "Arabic avoids starting a sentence with an **indefinite** subject. When the subject is indefinite and the predicate is a place phrase, the order is **reversed**: place first, then the indefinite noun. This is how Arabic says “there is / there are”:\n\n- الْكِتَابُ عَلَى الْمَكْتَبِ “The book is on the desk.” (definite subject first)\n- عَلَى الْمَكْتَبِ كِتَابٌ “There is a book on the desk.” (place first)\n\nThe word هُنَاكَ “there” can also open such a sentence, especially when no other place is named.",
+      "examples": {
+        "e1": { "tr": "There is a bed in the room.", "note": "The indefinite subject سَرِيرٌ comes last; the place phrase فِي الْغُرْفَةِ comes first." },
+        "e2": { "tr": "There are many books on the desk.", "note": "كُتُبٌ “books” is a non-human plural, so its adjective is feminine singular: كَثِيرَةٌ." },
+        "e3": { "tr": "There is a restaurant nearby.", "note": "With no specific place, هُنَاكَ introduces the sentence." },
+        "e4": { "tr": "There is a car in front of the house.", "note": "Place word phrase first, then the indefinite subject." },
+        "e5": { "tr": "There are two universities in the city.", "note": "The subject is the dual noun جَامِعَتَانِ “two universities”." }
+      }
+    },
+    "with-suffixes": {
+      "title": "Prepositions with pronoun suffixes",
+      "body": "The possessive suffixes of Lesson 11 also attach to prepositions, giving “in it”, “on you”, “from her”, and so on. A few spelling changes occur:\n\n- عَلَى and إِلَى change their final ى to يْ: عَلَيْكَ, إِلَيْهِ;\n- لِـ has *a* before most suffixes: لَكَ, لَهُ, لَنَا (but لِي “for me”);\n- ـهُ becomes ـهِ after *i* or *ī*: فِيهِ, بِهِ.",
+      "examples": {
+        "e1": { "tr": "This is my house, and I live in it.", "note": "فِي + ـهُ → فِيهِ: after the long *ī* the suffix takes kasra. بَيْتٌ is masculine, hence “it” = ـهِ." },
+        "e2": { "tr": "Peace be upon you.", "note": "عَلَى + ـكُمْ → عَلَيْكُمْ. The greeting uses the plural form even when addressing one person." },
+        "e3": { "tr": "This is a letter from her.", "note": "مِنْ + ـهَا → مِنْهَا." },
+        "e4": { "tr": "I am with you. (to a man)", "note": "مَعَ + ـكَ → مَعَكَ." },
+        "e5": { "tr": "The gift is for you. (to a woman)", "note": "لِـ + ـكِ → لَكِ: the preposition's vowel changes to fatḥa before the suffix." }
+      }
+    }
+  },
+  "takeaways": [
+    "Nouns after prepositions and place words are genitive (-i / -in).",
+    "بِـ, لِـ (and وَ) are written joined to the next word.",
+    "Indefinite subject + place predicate → put the place first: فِي الْغُرْفَةِ سَرِيرٌ “There is a bed in the room.”",
+    "Prepositions take pronoun suffixes: فِيهِ, عَلَيْكَ, مِنْهَا, لَكَ, لِي."
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "b2-02-assimilated-verbs",
+  "level": "b2",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 31" },
+    { "ref": "ryding", "loc": "ch. 22 §5" },
+    { "ref": "samy", "loc": "unit 48" }
+  ],
+  "sections": [
+    {
+      "id": "imperfect",
+      "tables": [
+        {
+          "id": "verbs",
+          "columns": [
+            { "key": "past", "type": "ar" },
+            { "key": "pres", "type": "ar" },
+            { "key": "imp", "type": "ar" },
+            { "key": "en", "type": "text" }
+          ],
+          "rows": [
+            { "past": "وَصَلَ", "pres": "يَصِلُ", "imp": "صِلْ" },
+            { "past": "وَجَدَ", "pres": "يَجِدُ", "imp": "جِدْ" },
+            { "past": "وَقَفَ", "pres": "يَقِفُ", "imp": "قِفْ" },
+            { "past": "وَضَعَ", "pres": "يَضَعُ", "imp": "ضَعْ" },
+            { "past": "وَعَدَ", "pres": "يَعِدُ", "imp": "عِدْ" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "يَصِلُ الْقِطَارُ فِي السَّادِسَةِ", "tl": "yaṣilu l-qiṭāru fi s-sādisati" },
+        { "id": "e2", "ar": "لَا أَجِدُ مِفْتَاحِي", "tl": "lā ʾajidu miftāḥī" },
+        { "id": "e3", "ar": "تَضَعُ أُمِّي الطَّعَامَ عَلَى الْمَائِدَةِ", "tl": "taḍaʿu ʾummi ṭ-ṭaʿāma ʿala l-māʾidati" },
+        { "id": "e4", "ar": "نَقِفُ هُنَا وَنَنْتَظِرُ", "tl": "naqifu hunā wa-nantaẓiru" },
+        { "id": "e5", "ar": "أَعِدُكَ بِأَنْ أَرْجِعَ", "tl": "ʾaʿiduka bi-ʾan ʾarjiʿa" }
+      ]
+    },
+    {
+      "id": "past-imperative",
+      "examples": [
+        { "id": "e1", "ar": "قِفْ هُنَا، مِنْ فَضْلِكَ", "tl": "qif hunā, min faḍlika" },
+        { "id": "e2", "ar": "ضَعِي الْكِتَابَ عَلَى الرَّفِّ", "tl": "ḍaʿi l-kitāba ʿala r-raffi" },
+        { "id": "e3", "ar": "وَجَدْتُ الْحَلَّ أَخِيرًا", "tl": "wajadtu l-ḥalla ʾakhīran" },
+        { "id": "e4", "ar": "وَصَلْنَا إِلَى الْفُنْدُقِ لَيْلًا", "tl": "waṣalnā ʾila l-funduqi laylan" },
+        { "id": "e5", "ar": "عِدْنِي بِأَنَّكَ سَتَزُورُنَا", "tl": "ʿidnī bi-ʾannaka satazūrunā" }
+      ]
+    },
+    {
+      "id": "derived",
+      "examples": [
+        { "id": "e1", "ar": "أَوْصَلَنِي صَدِيقِي إِلَى الْبَيْتِ", "tl": "ʾawṣalanī ṣadīqī ʾila l-bayti" },
+        { "id": "e2", "ar": "يُوصِلُ الْأَبُ أَوْلَادَهُ إِلَى الْمَدْرَسَةِ", "tl": "yūṣilu l-ʾabu ʾawlādahu ʾila l-madrasati" },
+        { "id": "e3", "ar": "اِتَّصَلْتُ بِكِ أَمْسِ", "tl": "ittaṣaltu biki ʾamsi" },
+        { "id": "e4", "ar": "تَوَقَّفَ الْمَطَرُ فَجْأَةً", "tl": "tawaqqafa l-maṭaru fajʾatan" },
+        { "id": "e5", "ar": "يَتَّفِقُ الْجَمِيعُ عَلَى ذٰلِكَ", "tl": "yattafiqu l-jamīʿu ʿalā dhālika" }
+      ]
+    }
+  ]
+}

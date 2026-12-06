@@ -1,0 +1,57 @@
+{
+  "id": "a1-10-adjectives",
+  "level": "a1",
+  "sources": [
+    { "ref": "samy", "loc": "units 19–20" },
+    { "ref": "ryding", "loc": "ch. 10" },
+    { "ref": "abuchacra", "loc": "ch. 8" }
+  ],
+  "sections": [
+    {
+      "id": "agreement",
+      "tables": [
+        {
+          "id": "four",
+          "columns": [
+            { "key": "feature", "type": "text" },
+            { "key": "ar", "type": "ar" },
+            { "key": "en", "type": "text" }
+          ],
+          "rows": [
+            { "ar": "طَالِبَةٌ جَدِيدَةٌ" },
+            { "ar": "طَالِبَانِ جَدِيدَانِ" },
+            { "ar": "الطَّالِبُ الْجَدِيدُ" },
+            { "ar": "مَعَ طَالِبٍ جَدِيدٍ" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "عِنْدَنَا بَيْتٌ كَبِيرٌ", "tl": "ʿindanā baytun kabīrun" },
+        { "id": "e2", "ar": "هِيَ طَالِبَةٌ جَدِيدَةٌ", "tl": "hiya ṭālibatun jadīdatun" },
+        { "id": "e3", "ar": "سَكَنْتُ فِي مَدِينَةٍ صَغِيرَةٍ", "tl": "sakantu fī madīnatin ṣaghīratin" },
+        { "id": "e4", "ar": "قَرَأْتُ كِتَابًا مُفِيدًا", "tl": "qaraʾtu kitāban mufīdan" },
+        { "id": "e5", "ar": "هُمْ طُلَّابٌ مُجْتَهِدُونَ", "tl": "hum ṭullābun mujtahidūna" }
+      ]
+    },
+    {
+      "id": "definiteness",
+      "examples": [
+        { "id": "e1", "ar": "الْبَيْتُ الْكَبِيرُ لِجَدِّي", "tl": "al-baytu l-kabīru li-jaddī" },
+        { "id": "e2", "ar": "الْمُعَلِّمَةُ الْجَدِيدَةُ لَطِيفَةٌ", "tl": "al-muʿallimatu l-jadīdatu laṭīfatun" },
+        { "id": "e3", "ar": "أَيْنَ الْقَلَمُ الْأَحْمَرُ؟", "tl": "ʾayna l-qalamu l-ʾaḥmaru?" },
+        { "id": "e4", "ar": "دَرَسْتُ فِي الْجَامِعَةِ الْأَمْرِيكِيَّةِ", "tl": "darastu fi l-jāmiʿati l-ʾamrīkiyyati" },
+        { "id": "e5", "ar": "زُرْتُ دِمَشْقَ الْقَدِيمَةَ", "tl": "zurtu dimashqa l-qadīmata" }
+      ]
+    },
+    {
+      "id": "several",
+      "examples": [
+        { "id": "e1", "ar": "هُوَ رَجُلٌ طَوِيلٌ نَحِيفٌ", "tl": "huwa rajulun ṭawīlun naḥīfun" },
+        { "id": "e2", "ar": "اِشْتَرَيْتُ سَيَّارَةً جَدِيدَةً سَرِيعَةً", "tl": "ishtaraytu sayyāratan jadīdatan sarīʿatan" },
+        { "id": "e3", "ar": "هٰذِهِ غُرْفَةٌ كَبِيرَةٌ نَظِيفَةٌ", "tl": "hādhihi ghurfatun kabīratun naẓīfatun" },
+        { "id": "e4", "ar": "الْبِنْتُ الصَّغِيرَةُ الذَّكِيَّةُ أُخْتِي", "tl": "al-bintu ṣ-ṣaghīratu dh-dhakiyyatu ʾukhtī" },
+        { "id": "e5", "ar": "لِي صَدِيقٌ مِصْرِيٌّ لَطِيفٌ", "tl": "lī ṣadīqun miṣriyyun laṭīfun" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "b1-10-inna-sisters",
+  "level": "b1",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 19" },
+    { "ref": "abuchacra", "loc": "ch. 26" },
+    { "ref": "beeston", "loc": "Thematic Sentence Forms and Noun Clauses" }
+  ],
+  "sections": [
+    {
+      "id": "inna-anna",
+      "examples": [
+        { "id": "e1", "ar": "إِنَّ الْعِلْمَ نُورٌ", "tl": "ʾinna l-ʿilma nūrun" },
+        { "id": "e2", "ar": "إِنَّ الطُّلَّابَ مُجْتَهِدُونَ", "tl": "ʾinna ṭ-ṭullāba mujtahidūna" },
+        { "id": "e3", "ar": "أَعْرِفُ أَنَّ الْمَسْأَلَةَ صَعْبَةٌ", "tl": "ʾaʿrifu ʾanna l-masʾalata ṣaʿbatun" },
+        { "id": "e4", "ar": "قَالَ إِنَّهُ مَرِيضٌ", "tl": "qāla ʾinnahu marīḍun" },
+        { "id": "e5", "ar": "سَمِعْتُ أَنَّكَ سَافَرْتَ", "tl": "samiʿtu ʾannaka sāfarta" }
+      ]
+    },
+    {
+      "id": "sisters",
+      "examples": [
+        { "id": "e1", "ar": "الْبَيْتُ صَغِيرٌ لٰكِنَّهُ جَمِيلٌ", "tl": "al-baytu ṣaghīrun lākinnahu jamīlun" },
+        { "id": "e2", "ar": "لَعَلَّ الْجَوَّ يَتَحَسَّنُ غَدًا", "tl": "laʿalla l-jawwa yataḥassanu ghadan" },
+        { "id": "e3", "ar": "لَيْتَ الشَّبَابَ يَعُودُ يَوْمًا", "tl": "layta sh-shabāba yaʿūdu yawman" },
+        { "id": "e4", "ar": "كَأَنَّ الْقَمَرَ مِصْبَاحٌ فِي السَّمَاءِ", "tl": "kaʾanna l-qamara miṣbāḥun fi s-samāʾi" },
+        { "id": "e5", "ar": "يَبْدُو كَأَنَّهُ مُتْعَبٌ", "tl": "yabdū kaʾannahu mutʿabun" }
+      ]
+    },
+    {
+      "id": "word-order",
+      "examples": [
+        { "id": "e1", "ar": "إِنَّ فِي الْبَيْتِ ضُيُوفًا", "tl": "ʾinna fi l-bayti ḍuyūfan" },
+        { "id": "e2", "ar": "إِنَّ هٰذَا لَخَبَرٌ عَجِيبٌ", "tl": "ʾinna hādhā la-khabarun ʿajībun" },
+        { "id": "e3", "ar": "إِنَّ مَعَ الْعُسْرِ يُسْرًا", "tl": "ʾinna maʿa l-ʿusri yusran" },
+        { "id": "e4", "ar": "عَرَفْتُ أَنَّ عِنْدَهُ مُشْكِلَةً", "tl": "ʿaraftu ʾanna ʿindahu mushkilatan" }
+      ]
+    }
+  ]
+}

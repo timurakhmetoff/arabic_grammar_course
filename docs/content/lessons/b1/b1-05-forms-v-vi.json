@@ -1,0 +1,56 @@
+{
+  "id": "b1-05-forms-v-vi",
+  "level": "b1",
+  "sources": [
+    { "ref": "samy", "loc": "units 38–39" },
+    { "ref": "ryding", "loc": "ch. 26–27" },
+    { "ref": "abuchacra", "loc": "ch. 18" }
+  ],
+  "sections": [
+    {
+      "id": "form-v",
+      "tables": [
+        {
+          "id": "overview",
+          "columns": [
+            { "key": "form", "type": "text" },
+            { "key": "past", "type": "ar" },
+            { "key": "pres", "type": "ar" },
+            { "key": "masdar", "type": "ar" },
+            { "key": "sense", "type": "text" }
+          ],
+          "rows": [
+            { "past": "تَفَعَّلَ", "pres": "يَتَفَعَّلُ", "masdar": "تَفَعُّلٌ" },
+            { "past": "تَفَاعَلَ", "pres": "يَتَفَاعَلُ", "masdar": "تَفَاعُلٌ" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "تَعَلَّمْتُ الْعَرَبِيَّةَ فِي الْقَاهِرَةِ", "tl": "taʿallamtu l-ʿarabiyyata fi l-qāhirati" },
+        { "id": "e2", "ar": "يَتَكَلَّمُ ثَلَاثَ لُغَاتٍ", "tl": "yatakallamu thalātha lughātin" },
+        { "id": "e3", "ar": "تَخَرَّجَتْ أُخْتِي هٰذَا الْعَامَ", "tl": "takharrajat ʾukhtī hādha l-ʿāma" },
+        { "id": "e4", "ar": "نَتَذَكَّرُ تِلْكَ الْأَيَّامَ دَائِمًا", "tl": "natadhakkaru tilka l-ʾayyāma dāʾiman" },
+        { "id": "e5", "ar": "تَأَخَّرَ الْقِطَارُ نِصْفَ سَاعَةٍ", "tl": "taʾakhkhara l-qiṭāru niṣfa sāʿatin" }
+      ]
+    },
+    {
+      "id": "form-vi",
+      "examples": [
+        { "id": "e1", "ar": "تَعَاوَنَ الطُّلَّابُ فِي الْمَشْرُوعِ", "tl": "taʿāwana ṭ-ṭullābu fi l-mashrūʿi" },
+        { "id": "e2", "ar": "تَقَابَلْنَا فِي الْمَقْهَى", "tl": "taqābalnā fi l-maqhā" },
+        { "id": "e3", "ar": "يَتَبَادَلُ الْأَصْدِقَاءُ الْهَدَايَا فِي الْعِيدِ", "tl": "yatabādalu l-ʾaṣdiqāʾu l-hadāyā fi l-ʿīdi" },
+        { "id": "e4", "ar": "تَنَاوَلْنَا الْعَشَاءَ مَعًا", "tl": "tanāwalna l-ʿashāʾa maʿan" },
+        { "id": "e5", "ar": "تَظَاهَرَ الْوَلَدُ بِالنَّوْمِ", "tl": "taẓāhara l-waladu bi-n-nawmi" }
+      ]
+    },
+    {
+      "id": "pairs",
+      "examples": [
+        { "id": "e1", "ar": "عَلَّمَنِي أَبِي السِّبَاحَةَ فَتَعَلَّمْتُهَا بِسُرْعَةٍ", "tl": "ʿallamanī ʾabi s-sibāḥata fa-taʿallamtuhā bi-surʿatin" },
+        { "id": "e2", "ar": "قَابَلَ الْمُدِيرُ الْوَزِيرَ، ثُمَّ تَقَابَلَ الْوَفْدَانِ", "tl": "qābala l-mudīru l-wazīra, thumma taqābala l-wafdāni" },
+        { "id": "e3", "ar": "كَسَّرَ الْوَلَدُ الزُّجَاجَ فَتَكَسَّرَ", "tl": "kassara l-waladu z-zujāja fa-takassara" },
+        { "id": "e4", "ar": "تَرَاسَلْنَا سَنَوَاتٍ طَوِيلَةً", "tl": "tarāsalnā sanawātin ṭawīlatan" }
+      ]
+    }
+  ]
+}

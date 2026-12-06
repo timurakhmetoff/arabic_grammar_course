@@ -1,0 +1,39 @@
+{
+  "id": "b2-08-tamyiz",
+  "level": "b2",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 38" },
+    { "ref": "ryding", "loc": "ch. 11 §6" },
+    { "ref": "beeston", "loc": "Terminal Variations in Nouns" }
+  ],
+  "sections": [
+    {
+      "id": "quantity",
+      "examples": [
+        { "id": "e1", "ar": "فِي الْفَصْلِ ثَلَاثُونَ طَالِبًا", "tl": "fi l-faṣli thalāthūna ṭāliban" },
+        { "id": "e2", "ar": "كَمْ كِتَابًا قَرَأْتَ هٰذَا الشَّهْرَ؟", "tl": "kam kitāban qaraʾta hādha sh-shahra?" },
+        { "id": "e3", "ar": "رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا", "tl": "raʾaytu ʾaḥada ʿashara kawkaban" },
+        { "id": "e4", "ar": "مَلَأْتُ الْكَأْسَ مَاءً", "tl": "malaʾtu l-kaʾsa māʾan" }
+      ]
+    },
+    {
+      "id": "respect",
+      "examples": [
+        { "id": "e1", "ar": "هُوَ أَكْثَرُ مِنِّي مَالًا", "tl": "huwa ʾaktharu minnī mālan" },
+        { "id": "e2", "ar": "اِزْدَادَ الطِّفْلُ طُولًا", "tl": "izdāda ṭ-ṭiflu ṭūlan" },
+        { "id": "e3", "ar": "اِمْتَلَأَ قَلْبُهَا فَرَحًا", "tl": "imtalaʾa qalbuhā faraḥan" },
+        { "id": "e4", "ar": "تَصَبَّبَ الْعَامِلُ عَرَقًا", "tl": "taṣabbaba l-ʿāmilu ʿaraqan" },
+        { "id": "e5", "ar": "هِيَ أَحْسَنُ النَّاسِ خُلُقًا", "tl": "hiya ʾaḥsanu n-nāsi khuluqan" }
+      ]
+    },
+    {
+      "id": "vs-hal",
+      "examples": [
+        { "id": "e1", "ar": "جَاءَ زَيْدٌ رَاكِبًا", "tl": "jāʾa zaydun rākiban" },
+        { "id": "e2", "ar": "زَيْدٌ أَمْهَرُ مِنْكَ رُكُوبًا", "tl": "zaydun ʾamharu minka rukūban" },
+        { "id": "e3", "ar": "عَادَ الْجُنْدِيُّ مُنْتَصِرًا", "tl": "ʿāda l-jundiyyu muntaṣiran" },
+        { "id": "e4", "ar": "طَابَ الْمُسَافِرُ نَفْسًا", "tl": "ṭāba l-musāfiru nafsan" }
+      ]
+    }
+  ]
+}

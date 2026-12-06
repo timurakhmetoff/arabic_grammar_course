@@ -1,0 +1,39 @@
+{
+  "id": "b2-07-hal",
+  "level": "b2",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 38" },
+    { "ref": "ryding", "loc": "ch. 11 §2" },
+    { "ref": "beeston", "loc": "Circumstance Clauses" }
+  ],
+  "sections": [
+    {
+      "id": "single",
+      "examples": [
+        { "id": "e1", "ar": "جَاءَ الطِّفْلُ ضَاحِكًا", "tl": "jāʾa ṭ-ṭiflu ḍāḥikan" },
+        { "id": "e2", "ar": "رَجَعَتْ أُخْتِي مُتْعَبَةً", "tl": "rajaʿat ʾukhtī mutʿabatan" },
+        { "id": "e3", "ar": "أُحِبُّ الْقَهْوَةَ سَاخِنَةً", "tl": "ʾuḥibbu l-qahwata sākhinatan" },
+        { "id": "e4", "ar": "دَخَلَ الطُّلَّابُ مُسْرِعِينَ", "tl": "dakhala ṭ-ṭullābu musriʿīna" },
+        { "id": "e5", "ar": "وَقَفَ الْجَمِيعُ صَامِتِينَ", "tl": "waqafa l-jamīʿu ṣāmitīna" }
+      ]
+    },
+    {
+      "id": "wa-clause",
+      "examples": [
+        { "id": "e1", "ar": "خَرَجْتُ وَالشَّمْسُ طَالِعَةٌ", "tl": "kharajtu wa-sh-shamsu ṭāliʿatun" },
+        { "id": "e2", "ar": "دَخَلَ وَهُوَ يَبْتَسِمُ", "tl": "dakhala wa-huwa yabtasimu" },
+        { "id": "e3", "ar": "نَامَ الطِّفْلُ وَالْبَابُ مَفْتُوحٌ", "tl": "nāma ṭ-ṭiflu wa-l-bābu maftūḥun" },
+        { "id": "e4", "ar": "سَافَرَ وَلَمْ يُوَدِّعْ أَحَدًا", "tl": "sāfara wa-lam yuwaddiʿ ʾaḥadan" }
+      ]
+    },
+    {
+      "id": "verb-clause",
+      "examples": [
+        { "id": "e1", "ar": "جَاءَ الْوَلَدُ يَرْكُضُ", "tl": "jāʾa l-waladu yarkuḍu" },
+        { "id": "e2", "ar": "جَلَسَتْ تَنْتَظِرُ الْخَبَرَ", "tl": "jalasat tantaẓiru l-khabara" },
+        { "id": "e3", "ar": "رَأَيْتُهُ يَبْكِي", "tl": "raʾaytuhu yabkī" },
+        { "id": "e4", "ar": "أَقْبَلَتِ الْبِنْتُ تَحْمِلُ الْهَدَايَا", "tl": "ʾaqbalati l-bintu taḥmilu l-hadāyā" }
+      ]
+    }
+  ]
+}

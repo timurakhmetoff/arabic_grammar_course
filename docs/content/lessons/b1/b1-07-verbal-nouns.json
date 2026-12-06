@@ -1,0 +1,59 @@
+{
+  "id": "b1-07-verbal-nouns",
+  "level": "b1",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 5 §1, ch. 22 §9" },
+    { "ref": "abuchacra", "loc": "ch. 23" },
+    { "ref": "samy", "loc": "unit 44" }
+  ],
+  "sections": [
+    {
+      "id": "form-i",
+      "tables": [
+        {
+          "id": "form1",
+          "columns": [
+            { "key": "verb", "type": "ar" },
+            { "key": "masdar", "type": "ar" },
+            { "key": "en", "type": "text" }
+          ],
+          "rows": [
+            { "verb": "قَرَأَ", "masdar": "قِرَاءَةٌ" },
+            { "verb": "سَبَحَ", "masdar": "سِبَاحَةٌ" },
+            { "verb": "دَخَلَ", "masdar": "دُخُولٌ" },
+            { "verb": "أَكَلَ", "masdar": "أَكْلٌ" },
+            { "verb": "عَمِلَ", "masdar": "عَمَلٌ" },
+            { "verb": "ذَهَبَ", "masdar": "ذَهَابٌ" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "الْقِرَاءَةُ مُفِيدَةٌ لِلْعَقْلِ", "tl": "al-qirāʾatu mufīdatun li-l-ʿaqli" },
+        { "id": "e2", "ar": "أُحِبُّ السِّبَاحَةَ فِي الْبَحْرِ", "tl": "ʾuḥibbu s-sibāḥata fi l-baḥri" },
+        { "id": "e3", "ar": "الدُّخُولُ مَمْنُوعٌ", "tl": "ad-dukhūlu mamnūʿun" },
+        { "id": "e4", "ar": "بَعْدَ الْأَكْلِ نَشْرَبُ الشَّايَ", "tl": "baʿda l-ʾakli nashrabu sh-shāya" },
+        { "id": "e5", "ar": "الْعَمَلُ فِي هٰذِهِ الشَّرِكَةِ مُتْعِبٌ", "tl": "al-ʿamalu fī hādhihi sh-sharikati mutʿibun" }
+      ]
+    },
+    {
+      "id": "derived",
+      "examples": [
+        { "id": "e1", "ar": "التَّعْلِيمُ مَجَّانِيٌّ فِي بَلَدِنَا", "tl": "at-taʿlīmu majjāniyyun fī baladinā" },
+        { "id": "e2", "ar": "شُكْرًا عَلَى مُسَاعَدَتِكَ", "tl": "shukran ʿalā musāʿadatika" },
+        { "id": "e3", "ar": "اِسْتِعْمَالُ الْهَاتِفِ مَمْنُوعٌ هُنَا", "tl": "istiʿmālu l-hātifi mamnūʿun hunā" },
+        { "id": "e4", "ar": "اِنْتَهَى الِاجْتِمَاعُ مُتَأَخِّرًا", "tl": "intahā l-ijtimāʿu mutaʾakhkhiran" },
+        { "id": "e5", "ar": "التَّعَاوُنُ ضَرُورِيٌّ لِلنَّجَاحِ", "tl": "at-taʿāwunu ḍarūriyyun li-n-najāḥi" }
+      ]
+    },
+    {
+      "id": "uses",
+      "examples": [
+        { "id": "e1", "ar": "أُرِيدُ السَّفَرَ إِلَى الْمَغْرِبِ", "tl": "ʾurīdu s-safara ʾila l-maghribi" },
+        { "id": "e2", "ar": "وَصَلْنَا قَبْلَ وُصُولِ الطَّائِرَةِ", "tl": "waṣalnā qabla wuṣūli ṭ-ṭāʾirati" },
+        { "id": "e3", "ar": "كِتَابَةُ الرَّسَائِلِ فَنٌّ", "tl": "kitābatu r-rasāʾili fannun" },
+        { "id": "e4", "ar": "فَرِحْنَا بِنَجَاحِ أَخِي", "tl": "fariḥnā bi-najāḥi ʾakhī" },
+        { "id": "e5", "ar": "قَرَّرَتِ الشَّرِكَةُ فَتْحَ فَرْعٍ جَدِيدٍ", "tl": "qarrarati sh-sharikatu fatḥa farʿin jadīdin" }
+      ]
+    }
+  ]
+}

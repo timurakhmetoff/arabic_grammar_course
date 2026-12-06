@@ -1,0 +1,58 @@
+{
+  "title": "Nouns with adjectives: agreement",
+  "summary": "An Arabic adjective comes after its noun and copies four of the noun's features: gender, number, definiteness and case.",
+  "intro": "In English, “a new student”, “the new students” and “with a new student” all use the same unchanging *new*. In Arabic the adjective (النَّعْتُ, “the describer”) is a mirror of its noun. It follows the noun and **agrees with it in four ways**. Once you see this, many endings that look complicated become predictable: the adjective simply repeats what the noun is doing.",
+  "sections": {
+    "agreement": {
+      "title": "The adjective follows and agrees",
+      "body": "Word order is the reverse of English: **noun first, adjective second**. Then the adjective matches the noun in:",
+      "tables": {
+        "four": {
+          "headers": { "feature": "Agrees in", "ar": "Example", "en": "Meaning" },
+          "rows": [
+            { "feature": "**Gender**: masculine / feminine", "en": "a new (female) student" },
+            { "feature": "**Number**: singular / dual / plural", "en": "two new students" },
+            { "feature": "**Definiteness**: with / without the article", "en": "the new student" },
+            { "feature": "**Case**: the same final vowel", "en": "with a new student" }
+          ]
+        }
+      },
+      "after": "> One important exception, met in Lesson 9: a plural noun referring to **things** takes a **feminine singular** adjective: كُتُبٌ مُفِيدَةٌ “useful books”. For people, plural nouns take plural adjectives.",
+      "examples": {
+        "e1": { "tr": "We have a big house.", "note": "Masculine, singular, indefinite, nominative: بَيْتٌ and كَبِيرٌ both end in *-un*." },
+        "e2": { "tr": "She is a new student.", "note": "Gender agreement: the noun is feminine (طَالِبَةٌ), so the adjective takes ة too (جَدِيدَةٌ)." },
+        "e3": { "tr": "I lived in a small city.", "note": "Case agreement: after فِي the noun is genitive (*-in*), and the adjective copies it: مَدِينَةٍ صَغِيرَةٍ." },
+        "e4": { "tr": "I read a useful book.", "note": "The noun is the object of the verb, so it is accusative (*-an*), and so is the adjective: كِتَابًا مُفِيدًا." },
+        "e5": { "tr": "They are hard-working students.", "note": "Number agreement for people: plural noun طُلَّابٌ, plural adjective مُجْتَهِدُونَ." }
+      }
+    },
+    "definiteness": {
+      "title": "Definite noun, definite adjective",
+      "body": "If the noun is definite, the adjective must be definite as well, and this means it takes the article الْـ itself. Nouns that are definite **without** the article count too: proper names and nouns with a possessive ending. The adjective still needs the article.\n\nThis is exactly why الْوَلَدُ الطَّوِيلُ is a phrase (“the tall boy”), while الْوَلَدُ طَوِيلٌ is a sentence (“the boy is tall”), as you saw in Lesson 8.",
+      "examples": {
+        "e1": { "tr": "The big house belongs to my grandfather.", "note": "الْبَيْتُ الْكَبِيرُ: article on both words. The phrase is the subject; لِجَدِّي “to my grandfather” is the predicate." },
+        "e2": { "tr": "The new teacher is nice.", "note": "Definite feminine phrase الْمُعَلِّمَةُ الْجَدِيدَةُ, then an indefinite predicate لَطِيفَةٌ." },
+        "e3": { "tr": "Where is the red pen?", "note": "Colour adjectives follow the same rule: الْقَلَمُ الْأَحْمَرُ." },
+        "e4": { "tr": "I studied at the American University.", "note": "Genitive after فِي, copied by the adjective: الْجَامِعَةِ الْأَمْرِيكِيَّةِ." },
+        "e5": { "tr": "I visited old Damascus.", "note": "دِمَشْقَ is a name, definite without the article, so its adjective takes the article: الْقَدِيمَةَ. Both words are in the accusative as the object of the verb." }
+      }
+    },
+    "several": {
+      "title": "More than one adjective",
+      "body": "Several adjectives can follow one noun. Each one agrees with the noun independently, and no word for “and” is needed between them. The adjective closest to the noun usually expresses its most inherent quality, much as in English.",
+      "examples": {
+        "e1": { "tr": "He is a tall, thin man.", "note": "Two adjectives, each masculine, singular, indefinite and nominative." },
+        "e2": { "tr": "I bought a fast new car.", "note": "The object سَيَّارَةً is accusative, and both adjectives copy the *-an*. After ة the tanwīn *-an* is written without an extra alif." },
+        "e3": { "tr": "This is a big, clean room.", "note": "Feminine noun, two feminine adjectives." },
+        "e4": { "tr": "The clever little girl is my sister.", "note": "A definite noun with two definite adjectives forms one long phrase. The predicate is أُخْتِي." },
+        "e5": { "tr": "I have a nice Egyptian friend.", "note": "مِصْرِيٌّ “Egyptian” is an adjective of origin (A2). As here, it normally comes right after the noun, before other adjectives." }
+      }
+    }
+  },
+  "takeaways": [
+    "Adjectives follow their noun.",
+    "They agree in gender, number, definiteness and case.",
+    "A noun that is definite without the article (a name, a noun + possessive ending) still takes an adjective with the article.",
+    "Plural nouns for things take a feminine singular adjective; plural nouns for people take a plural adjective."
+  ]
+}

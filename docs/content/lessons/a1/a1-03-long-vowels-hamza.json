@@ -1,0 +1,84 @@
+{
+  "id": "a1-03-long-vowels-hamza",
+  "level": "a1",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 6–7, 20" },
+    { "ref": "ryding", "loc": "ch. 2 §3–4" },
+    { "ref": "samy", "loc": "unit 4" }
+  ],
+  "sections": [
+    {
+      "id": "long-vowels",
+      "tables": [
+        {
+          "id": "long",
+          "columns": [
+            { "key": "spelling", "type": "ar-letter" },
+            { "key": "tl", "type": "tl" },
+            { "key": "how", "type": "text" }
+          ],
+          "rows": [
+            { "spelling": "بَا", "tl": "bā" },
+            { "spelling": "بِي", "tl": "bī" },
+            { "spelling": "بُو", "tl": "bū" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "بَابٌ كَبِيرٌ", "tl": "bābun kabīrun" },
+        { "id": "e2", "ar": "أَنَا فِي السُّوقِ", "tl": "ʾanā fī s-sūqi" },
+        { "id": "e3", "ar": "الطَّالِبُ سَعِيدٌ", "tl": "aṭ-ṭālibu saʿīdun" },
+        { "id": "e4", "ar": "كِتَابِي جَدِيدٌ", "tl": "kitābī jadīdun" },
+        { "id": "e5", "ar": "يَقُولُ: نَعَمْ", "tl": "yaqūlu: naʿam" }
+      ]
+    },
+    {
+      "id": "diphthongs",
+      "examples": [
+        { "id": "e1", "ar": "الْبَيْتُ بَعِيدٌ", "tl": "al-baytu baʿīdun" },
+        { "id": "e2", "ar": "يَوْمٌ جَمِيلٌ", "tl": "yawmun jamīlun" },
+        { "id": "e3", "ar": "لَوْنُهُ أَزْرَقُ", "tl": "lawnuhu ʾazraqu" },
+        { "id": "e4", "ar": "أَيْنَ زَيْدٌ؟", "tl": "ʾayna zaydun?" },
+        { "id": "e5", "ar": "الْجَوُّ حَارٌّ فِي الصَّيْفِ", "tl": "al-jawwu ḥārrun fī ṣ-ṣayfi" }
+      ]
+    },
+    {
+      "id": "hamza",
+      "tables": [
+        {
+          "id": "seats",
+          "columns": [
+            { "key": "seat", "type": "ar-letter" },
+            { "key": "word", "type": "ar" },
+            { "key": "tl", "type": "tl" },
+            { "key": "when", "type": "text" }
+          ],
+          "rows": [
+            { "seat": "أ", "word": "أَخٌ", "tl": "ʾakhun" },
+            { "seat": "إ", "word": "إِسْمَاعِيلُ", "tl": "ʾismāʿīlu" },
+            { "seat": "ؤ", "word": "سُؤَالٌ", "tl": "suʾālun" },
+            { "seat": "ئ", "word": "رَئِيسٌ", "tl": "raʾīsun" },
+            { "seat": "ء", "word": "مَاءٌ", "tl": "māʾun" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "أَخِي فِي الْبَيْتِ", "tl": "ʾakhī fī l-bayti" },
+        { "id": "e2", "ar": "إِبْرَاهِيمُ طَالِبٌ", "tl": "ʾibrāhīmu ṭālibun" },
+        { "id": "e3", "ar": "سُؤَالٌ سَهْلٌ", "tl": "suʾālun sahlun" },
+        { "id": "e4", "ar": "هُوَ رَئِيسُ الشَّرِكَةِ", "tl": "huwa raʾīsu sh-sharikati" },
+        { "id": "e5", "ar": "السَّمَاءُ زَرْقَاءُ", "tl": "as-samāʾu zarqāʾu" }
+      ]
+    },
+    {
+      "id": "madda",
+      "examples": [
+        { "id": "e1", "ar": "أَنَا آسِفٌ", "tl": "ʾanā ʾāsifun" },
+        { "id": "e2", "ar": "آدَمُ وَلَدٌ", "tl": "ʾādamu waladun" },
+        { "id": "e3", "ar": "هٰذِهِ مِرْآةٌ", "tl": "hādhihi mirʾātun" },
+        { "id": "e4", "ar": "أَنَا فِي الْبَيْتِ الْآنَ", "tl": "ʾanā fī l-bayti l-ʾāna" },
+        { "id": "e5", "ar": "قَرَأْتُ الْقُرْآنَ", "tl": "qaraʾtu l-qurʾāna" }
+      ]
+    }
+  ]
+}

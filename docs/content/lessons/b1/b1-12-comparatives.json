@@ -1,0 +1,59 @@
+{
+  "id": "b1-12-comparatives",
+  "level": "b1",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 25" },
+    { "ref": "ryding", "loc": "ch. 10 §4" },
+    { "ref": "beeston", "loc": "Intensified Adjectives" }
+  ],
+  "sections": [
+    {
+      "id": "comparative",
+      "tables": [
+        {
+          "id": "forms",
+          "columns": [
+            { "key": "adj", "type": "ar" },
+            { "key": "comp", "type": "ar" },
+            { "key": "en", "type": "text" }
+          ],
+          "rows": [
+            { "adj": "كَبِيرٌ", "comp": "أَكْبَرُ" },
+            { "adj": "صَغِيرٌ", "comp": "أَصْغَرُ" },
+            { "adj": "جَمِيلٌ", "comp": "أَجْمَلُ" },
+            { "adj": "حَسَنٌ", "comp": "أَحْسَنُ" },
+            { "adj": "جَدِيدٌ", "comp": "أَجَدُّ" },
+            { "adj": "قَلِيلٌ", "comp": "أَقَلُّ" },
+            { "adj": "غَالٍ", "comp": "أَغْلَى" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "أَخِي أَكْبَرُ مِنِّي", "tl": "ʾakhī ʾakbaru minnī" },
+        { "id": "e2", "ar": "الْقَاهِرَةُ أَكْبَرُ مِنْ دِمَشْقَ", "tl": "al-qāhiratu ʾakbaru min dimashqa" },
+        { "id": "e3", "ar": "هٰذَا الْكِتَابُ أَحْسَنُ مِنْ ذٰلِكَ", "tl": "hādha l-kitābu ʾaḥsanu min dhālika" },
+        { "id": "e4", "ar": "الْبَحْرُ أَجْمَلُ مِنَ الصَّحْرَاءِ", "tl": "al-baḥru ʾajmalu mina ṣ-ṣaḥrāʾi" },
+        { "id": "e5", "ar": "الْأَسْعَارُ هُنَا أَغْلَى مِنْ بَلَدِي", "tl": "al-ʾasʿāru hunā ʾaghlā min baladī" }
+      ]
+    },
+    {
+      "id": "superlative",
+      "examples": [
+        { "id": "e1", "ar": "هُوَ أَطْوَلُ طَالِبٍ فِي الْفَصْلِ", "tl": "huwa ʾaṭwalu ṭālibin fi l-faṣli" },
+        { "id": "e2", "ar": "النِّيلُ أَطْوَلُ نَهْرٍ فِي الْعَالَمِ", "tl": "an-nīlu ʾaṭwalu nahrin fi l-ʿālami" },
+        { "id": "e3", "ar": "هِيَ أَذْكَى الطَّالِبَاتِ", "tl": "hiya ʾadhka ṭ-ṭālibāti" },
+        { "id": "e4", "ar": "هٰذَا هُوَ الْحَلُّ الْأَفْضَلُ", "tl": "hādhā huwa l-ḥallu l-ʾafḍalu" },
+        { "id": "e5", "ar": "فَازَ بِالْجَائِزَةِ الْكُبْرَى", "tl": "fāza bi-l-jāʾizati l-kubrā" }
+      ]
+    },
+    {
+      "id": "akthar",
+      "examples": [
+        { "id": "e1", "ar": "هٰذَا السُّؤَالُ أَكْثَرُ صُعُوبَةً", "tl": "hādha s-suʾālu ʾaktharu ṣuʿūbatan" },
+        { "id": "e2", "ar": "الْحَيَاةُ فِي الرِّيفِ أَكْثَرُ رَاحَةً", "tl": "al-ḥayātu fi r-rīfi ʾaktharu rāḥatan" },
+        { "id": "e3", "ar": "هِيَ أَشَدُّ ذَكَاءً مِنْ أُخْتِهَا", "tl": "hiya ʾashaddu dhakāʾan min ʾukhtihā" },
+        { "id": "e4", "ar": "أَصْبَحَ الطَّرِيقُ أَكْثَرَ ازْدِحَامًا", "tl": "ʾaṣbaḥa ṭ-ṭarīqu ʾakthara zdiḥāman" }
+      ]
+    }
+  ]
+}

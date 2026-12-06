@@ -1,0 +1,50 @@
+{
+  "id": "a1-14-to-have",
+  "level": "a1",
+  "sources": [
+    { "ref": "samy", "loc": "unit 26" },
+    { "ref": "ryding", "loc": "ch. 16 §2–3" },
+    { "ref": "abuchacra", "loc": "ch. 11" }
+  ],
+  "sections": [
+    {
+      "id": "inda",
+      "examples": [
+        { "id": "e1", "ar": "عِنْدِي أَخٌ وَأُخْتٌ", "tl": "ʿindī ʾakhun wa-ʾukhtun" },
+        { "id": "e2", "ar": "عِنْدَهَا سَيَّارَةٌ حَمْرَاءُ", "tl": "ʿindahā sayyāratun ḥamrāʾu" },
+        { "id": "e3", "ar": "هَلْ عِنْدَكُمْ أَسْئِلَةٌ؟", "tl": "hal ʿindakum ʾasʾilatun?" },
+        { "id": "e4", "ar": "عِنْدَ سَمِيرٍ مَوْعِدٌ الْيَوْمَ", "tl": "ʿinda samīrin mawʿiduni l-yawma" },
+        { "id": "e5", "ar": "عِنْدَنَا امْتِحَانٌ غَدًا", "tl": "ʿindana mtiḥānun ghadan" }
+      ]
+    },
+    {
+      "id": "li",
+      "examples": [
+        { "id": "e1", "ar": "لِي صَدِيقٌ فِي تُونِسَ", "tl": "lī ṣadīqun fī tūnisa" },
+        { "id": "e2", "ar": "لَهُ ثَلَاثَةُ أَوْلَادٍ", "tl": "lahu thalāthatu ʾawlādin" },
+        { "id": "e3", "ar": "لِلْبَيْتِ حَدِيقَةٌ كَبِيرَةٌ", "tl": "li-l-bayti ḥadīqatun kabīratun" },
+        { "id": "e4", "ar": "لَنَا جِيرَانٌ لُطَفَاءُ", "tl": "lanā jīrānun luṭafāʾu" },
+        { "id": "e5", "ar": "لِلْمَدِينَةِ تَارِيخٌ طَوِيلٌ", "tl": "li-l-madīnati tārīkhun ṭawīlun" }
+      ]
+    },
+    {
+      "id": "maa",
+      "examples": [
+        { "id": "e1", "ar": "هَلْ مَعَكَ قَلَمٌ؟", "tl": "hal maʿaka qalamun?" },
+        { "id": "e2", "ar": "مَعِي مِفْتَاحُ السَّيَّارَةِ", "tl": "maʿī miftāḥu s-sayyārati" },
+        { "id": "e3", "ar": "مَعَهَا جَوَازُ سَفَرِهَا", "tl": "maʿahā jawāzu safarihā" },
+        { "id": "e4", "ar": "مَعَنَا ضَيْفٌ اللَّيْلَةَ", "tl": "maʿanā ḍayfuni l-laylata" }
+      ]
+    },
+    {
+      "id": "negative-past",
+      "examples": [
+        { "id": "e1", "ar": "لَيْسَ عِنْدِي وَقْتٌ", "tl": "laysa ʿindī waqtun" },
+        { "id": "e2", "ar": "لَيْسَ لَهُ أَخٌ", "tl": "laysa lahu ʾakhun" },
+        { "id": "e3", "ar": "لَيْسَ مَعِي نُقُودٌ", "tl": "laysa maʿī nuqūdun" },
+        { "id": "e4", "ar": "كَانَ عِنْدَنَا كَلْبٌ", "tl": "kāna ʿindanā kalbun" },
+        { "id": "e5", "ar": "كَانَ لِي صَدِيقٌ فِي بَيْرُوتَ", "tl": "kāna lī ṣadīqun fī bayrūta" }
+      ]
+    }
+  ]
+}

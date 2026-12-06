@@ -1,0 +1,67 @@
+{
+  "title": "The definite article: sun and moon letters",
+  "summary": "Arabic has a single word for “the”, الْـ (al-), written joined to its noun. Its l is pronounced before half the alphabet and absorbed into the next consonant before the other half.",
+  "intro": "The definite article الْـ *al-* corresponds to English “the”. It is the same for every noun (masculine, feminine, singular, plural) and is always **written as part of the word**. Two pronunciation rules make it interesting: the l may assimilate to the following consonant (sections 2–3), and the initial a- disappears when another vowel comes before it (section 4).",
+  "sections": {
+    "al": {
+      "title": "One article for every noun",
+      "body": "Adding الْـ makes a noun definite. A definite noun **loses its tanwīn** and takes a single vowel instead: كِتَابٌ *kitābun* “a book” becomes الْكِتَابُ *al-kitābu* “the book”.\n\nArabic uses the article more widely than English. It is used for things already mentioned, as in English, but also for **general statements and abstract nouns**: “life”, “knowledge”, “coffee” in general.",
+      "examples": {
+        "e1": { "tr": "a new book", "note": "Both words are indefinite, marked by tanwīn. Together they form a phrase, not a sentence (Lesson 10)." },
+        "e2": { "tr": "The book is new.", "note": "الْكِتَابُ is definite: article added, tanwīn gone, single ḍamma. A definite noun followed by an indefinite adjective is a complete sentence (Lesson 8)." },
+        "e3": { "tr": "This is a pen, and the pen is blue.", "note": "First mention: قَلَمٌ “a pen”. Second mention, now known: الْقَلَمُ “the pen”. The conjunction وَ “and” is written joined to the next word." },
+        "e4": { "tr": "The school is big.", "note": "The article works the same way for feminine nouns: الْمَدْرَسَةُ." },
+        "e5": { "tr": "Life is beautiful.", "note": "English says “life” with no article; Arabic says الْحَيَاةُ “the life”, because abstract and general nouns are definite." }
+      }
+    },
+    "moon": {
+      "title": "Moon letters: the l is pronounced",
+      "body": "The alphabet splits into two groups of fourteen, named after the words الْقَمَرُ “the moon” and الشَّمْسُ “the sun”. Before a **moon letter** the l of the article is pronounced clearly, and it carries a sukūn: الْقَمَرُ *al-qamaru*.",
+      "tables": {
+        "letters": {
+          "headers": { "group": "Group", "letters": "Letters" },
+          "rows": [
+            { "group": "**Moon letters**: the l is pronounced" },
+            { "group": "**Sun letters**: the l assimilates" }
+          ]
+        }
+      },
+      "after": "> A practical shortcut: the sun letters are those pronounced with the tip of the tongue near the teeth (t, th, d, dh, r, z, s, sh, the emphatics, l, n). Everything else is a moon letter.",
+      "examples": {
+        "e1": { "tr": "The moon is beautiful.", "note": "ق is a moon letter, so the lām has a sukūn and is heard: *al-qamaru*." },
+        "e2": { "tr": "The door is open.", "note": "ب is a moon letter: *al-bābu*." },
+        "e3": { "tr": "The garden is spacious.", "note": "ح is a moon letter: *al-ḥadīqatu*." },
+        "e4": { "tr": "The mother is in the kitchen.", "note": "Hamza counts as a moon letter: الْأُمُّ *al-ʾummu*. So does م in الْمَطْبَخِ." },
+        "e5": { "tr": "It is hot today. (lit. the day is hot)", "note": "ي is a moon letter: *al-yawmu*. الْيَوْمُ means both “the day” and “today”." }
+      }
+    },
+    "sun": {
+      "title": "Sun letters: the l assimilates",
+      "body": "Before a **sun letter** the l is not pronounced. Instead, the following consonant is **doubled**. In writing, the lām stays but carries no sign, and the sun letter takes a **shadda**: الشَّمْسُ is pronounced *ash-shamsu*, not *al-shamsu*.\n\nTransliteration in this course shows what you actually say: *ash-*, *aṭ-*, *ad-* and so on.",
+      "examples": {
+        "e1": { "tr": "The sun is hot.", "note": "The lām is silent and ش is doubled: *ash-shamsu*. شَمْسٌ is feminine (Lesson 6), hence حَارَّةٌ." },
+        "e2": { "tr": "The student is hard-working.", "note": "الطَّالِبُ *aṭ-ṭālibu*: the shadda on ط replaces the l." },
+        "e3": { "tr": "The lesson is easy.", "note": "الدَّرْسُ *ad-darsu*." },
+        "e4": { "tr": "The river is long.", "note": "النَّهْرُ *an-nahru*: ن is a sun letter." },
+        "e5": { "tr": "The night is calm.", "note": "ل itself is a sun letter: اللَّيْلُ is written with two lāms, the second with shadda, pronounced *al-laylu*." }
+      }
+    },
+    "wasla": {
+      "title": "The silent alif: hamzat al-waṣl",
+      "body": "The alif of the article has **no hamza**. It only provides a vowel when the word is said on its own or at the start of a sentence. As soon as a vowel comes before it, that vowel takes over and the *a-* disappears. This joining is called **waṣl** (“linking”), and the alif is called *hamzat al-waṣl*.\n\nSo فِي + الْبَيْتِ is said *fi l-bayti*, and وَ + الْكِتَابُ is *wa-l-kitābu*. In the transliteration, *al-* becomes *l-* in this position.\n\nOne spelling rule: after the preposition لِـ “for, to”, the alif is dropped in writing too: لِلْأُمِّ, not لِالْأُمِّ.",
+      "examples": {
+        "e1": { "tr": "The boy is in the house.", "note": "At the start of the sentence: *al-waladu*. After فِي: *fi l-bayti*, with no *a-*. The long ī of فِي is also shortened before the double consonant." },
+        "e2": { "tr": "The pen and the book.", "note": "وَ + الْكِتَابُ = *wa-l-kitābu*. The alif is still written but not pronounced." },
+        "e3": { "tr": "I went to the market.", "note": "إِلَى + السُّوقِ = *ʾila s-sūqi*: waṣl and sun-letter assimilation together." },
+        "e4": { "tr": "I wrote with the pen.", "note": "The preposition بِـ “with” is written joined to the noun; its kasra replaces the *a-*: *bi-l-qalami*." },
+        "e5": { "tr": "The gift is for the mother.", "note": "لِـ + الْأُمِّ is spelt لِلْأُمِّ: the alif disappears in writing as well as in speech, *li-l-ʾummi*." }
+      }
+    }
+  },
+  "takeaways": [
+    "الْـ (al-) is the only article: the same for every noun, always written joined.",
+    "A definite noun loses tanwīn; Arabic also uses the article for general and abstract nouns.",
+    "Moon letters: l pronounced (لْ with sukūn). Sun letters: l silent, next consonant doubled (shadda).",
+    "After a vowel the a- of al- is dropped (waṣl): fi l-bayti, wa-l-kitābu, li-l-ʾummi."
+  ]
+}

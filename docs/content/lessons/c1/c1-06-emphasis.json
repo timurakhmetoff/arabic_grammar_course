@@ -1,0 +1,39 @@
+{
+  "id": "c1-06-emphasis",
+  "level": "c1",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 21 §2.2, ch. 35" },
+    { "ref": "abuchacra", "loc": "ch. 26, 28" },
+    { "ref": "beeston", "loc": "Some Miscellaneous Functionals" }
+  ],
+  "sections": [
+    {
+      "id": "qad",
+      "examples": [
+        { "id": "e1", "ar": "قَدْ وَصَلَ الضُّيُوفُ", "tl": "qad waṣala ḍ-ḍuyūfu" },
+        { "id": "e2", "ar": "لَقَدْ فَهِمْتُ الْآنَ", "tl": "laqad fahimtu l-ʾāna" },
+        { "id": "e3", "ar": "قَدْ أَفْلَحَ الْمُؤْمِنُونَ", "tl": "qad ʾaflaḥa l-muʾminūna" },
+        { "id": "e4", "ar": "قَدْ يَتَأَخَّرُ الْقِطَارُ", "tl": "qad yataʾakhkharu l-qiṭāru" }
+      ]
+    },
+    {
+      "id": "lam",
+      "examples": [
+        { "id": "e1", "ar": "لَأَنْتَ أَذْكَى مِمَّا تَظُنُّ", "tl": "la-ʾanta ʾadhkā mimmā taẓunnu" },
+        { "id": "e2", "ar": "إِنَّهُ لَصَادِقٌ", "tl": "ʾinnahu la-ṣādiqun" },
+        { "id": "e3", "ar": "إِنَّ رَبِّي لَسَمِيعُ الدُّعَاءِ", "tl": "ʾinna rabbī la-samīʿu d-duʿāʾi" },
+        { "id": "e4", "ar": "لَلْعِلْمُ خَيْرٌ مِنَ الْمَالِ", "tl": "la-l-ʿilmu khayrun mina l-māli" }
+      ]
+    },
+    {
+      "id": "nun-oath",
+      "examples": [
+        { "id": "e1", "ar": "لَأَزُورَنَّكَ غَدًا", "tl": "la-ʾazūrannaka ghadan" },
+        { "id": "e2", "ar": "وَاللّٰهِ لَأَفْعَلَنَّ ذٰلِكَ", "tl": "wa-llāhi la-ʾafʿalanna dhālika" },
+        { "id": "e3", "ar": "لَا تَنْسَيَنَّ وَعْدَكَ", "tl": "lā tansayanna waʿdaka" },
+        { "id": "e4", "ar": "تَاللّٰهِ لَأَكِيدَنَّ أَصْنَامَكُمْ", "tl": "ta-llāhi la-ʾakīdanna ʾaṣnāmakum" },
+        { "id": "e5", "ar": "أُقْسِمُ بِاللّٰهِ إِنَّهُ لَبَرِيءٌ", "tl": "ʾuqsimu bi-llāhi ʾinnahu la-barīʾun" }
+      ]
+    }
+  ]
+}

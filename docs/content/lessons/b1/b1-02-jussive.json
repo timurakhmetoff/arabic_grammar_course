@@ -1,0 +1,61 @@
+{
+  "id": "b1-02-jussive",
+  "level": "b1",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 35 §1, §3–4" },
+    { "ref": "abuchacra", "loc": "ch. 28" },
+    { "ref": "beeston", "loc": "Terminal Variations in the Imperfect" }
+  ],
+  "sections": [
+    {
+      "id": "lam",
+      "tables": [
+        {
+          "id": "conj",
+          "columns": [
+            { "key": "pron", "type": "ar" },
+            { "key": "jus", "type": "ar" },
+            { "key": "tl", "type": "tl" }
+          ],
+          "rows": [
+            { "pron": "أَنَا", "jus": "لَمْ أَكْتُبْ", "tl": "lam ʾaktub" },
+            { "pron": "أَنْتَ", "jus": "لَمْ تَكْتُبْ", "tl": "lam taktub" },
+            { "pron": "أَنْتِ", "jus": "لَمْ تَكْتُبِي", "tl": "lam taktubī" },
+            { "pron": "هُوَ", "jus": "لَمْ يَكْتُبْ", "tl": "lam yaktub" },
+            { "pron": "نَحْنُ", "jus": "لَمْ نَكْتُبْ", "tl": "lam naktub" },
+            { "pron": "أَنْتُمْ", "jus": "لَمْ تَكْتُبُوا", "tl": "lam taktubū" },
+            { "pron": "هُمْ", "jus": "لَمْ يَكْتُبُوا", "tl": "lam yaktubū" },
+            { "pron": "هُنَّ", "jus": "لَمْ يَكْتُبْنَ", "tl": "lam yaktubna" },
+            { "pron": "هُمَا", "jus": "لَمْ يَكْتُبَا", "tl": "lam yaktubā" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "لَمْ أَفْهَمِ السُّؤَالَ", "tl": "lam ʾafhami s-suʾāla" },
+        { "id": "e2", "ar": "لَمْ يَحْضُرُوا الِاجْتِمَاعَ", "tl": "lam yaḥḍurū l-ijtimāʿa" },
+        { "id": "e3", "ar": "لِمَاذَا لَمْ تَكْتُبِي الْوَاجِبَ؟", "tl": "limādhā lam taktubi l-wājiba?" },
+        { "id": "e4", "ar": "لَمْ نَسْمَعْ شَيْئًا", "tl": "lam nasmaʿ shayʾan" },
+        { "id": "e5", "ar": "لَمَّا يَصِلِ الضُّيُوفُ", "tl": "lammā yaṣili ḍ-ḍuyūfu" }
+      ]
+    },
+    {
+      "id": "prohibition",
+      "examples": [
+        { "id": "e1", "ar": "لَا تَذْهَبْ وَحْدَكَ", "tl": "lā tadhhab waḥdaka" },
+        { "id": "e2", "ar": "لَا تَكْتُبِي بِالْقَلَمِ الْأَحْمَرِ", "tl": "lā taktubī bi-l-qalami l-ʾaḥmari" },
+        { "id": "e3", "ar": "لَا تَلْعَبُوا فِي الشَّارِعِ", "tl": "lā talʿabū fi sh-shāriʿi" },
+        { "id": "e4", "ar": "لَا تَخْرُجْنَ لَيْلًا", "tl": "lā takhrujna laylan" },
+        { "id": "e5", "ar": "لَا تَنْسَ مِفْتَاحَكَ", "tl": "lā tansa miftāḥaka" }
+      ]
+    },
+    {
+      "id": "command",
+      "examples": [
+        { "id": "e1", "ar": "لِيَدْخُلِ الطُّلَّابُ", "tl": "li-yadkhuli ṭ-ṭullābu" },
+        { "id": "e2", "ar": "فَلْنَبْدَأْ بِالدَّرْسِ الْأَوَّلِ", "tl": "fal-nabdaʾ bi-d-darsi l-ʾawwali" },
+        { "id": "e3", "ar": "لِيَكْتُبْ كُلُّ طَالِبٍ اسْمَهُ", "tl": "li-yaktub kullu ṭālibini smahu" },
+        { "id": "e4", "ar": "فَلْيَحْضُرْ مَنْ يُرِيدُ", "tl": "fal-yaḥḍur man yurīdu" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "b2-09-adverbial-accusatives",
+  "level": "b2",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 38" },
+    { "ref": "ryding", "loc": "ch. 11" },
+    { "ref": "samy", "loc": "unit 49" }
+  ],
+  "sections": [
+    {
+      "id": "mutlaq",
+      "examples": [
+        { "id": "e1", "ar": "فَرِحْتُ فَرَحًا كَبِيرًا", "tl": "fariḥtu faraḥan kabīran" },
+        { "id": "e2", "ar": "اِحْتَرَمَهُ الطُّلَّابُ احْتِرَامًا شَدِيدًا", "tl": "iḥtaramahu ṭ-ṭullābu ḥtirāman shadīdan" },
+        { "id": "e3", "ar": "شَكَرْتُهُ شُكْرًا جَزِيلًا", "tl": "shakartuhu shukran jazīlan" },
+        { "id": "e4", "ar": "نَامَ الطِّفْلُ نَوْمًا عَمِيقًا", "tl": "nāma ṭ-ṭiflu nawman ʿamīqan" },
+        { "id": "e5", "ar": "طَرَقَ الْبَابَ طَرْقَتَيْنِ", "tl": "ṭaraqa l-bāba ṭarqatayni" }
+      ]
+    },
+    {
+      "id": "li-ajlihi",
+      "examples": [
+        { "id": "e1", "ar": "وَقَفَ الطُّلَّابُ احْتِرَامًا لِلْمُعَلِّمِ", "tl": "waqafa ṭ-ṭullābu ḥtirāman li-l-muʿallimi" },
+        { "id": "e2", "ar": "سَافَرَ إِلَى مِصْرَ طَلَبًا لِلْعِلْمِ", "tl": "sāfara ʾilā miṣra ṭalaban li-l-ʿilmi" },
+        { "id": "e3", "ar": "بَكَتِ الْأُمُّ فَرَحًا", "tl": "bakati l-ʾummu faraḥan" },
+        { "id": "e4", "ar": "سَكَتَ الْوَلَدُ خَوْفًا مِنَ الْعِقَابِ", "tl": "sakata l-waladu khawfan mina l-ʿiqābi" }
+      ]
+    },
+    {
+      "id": "fihi-maahu",
+      "examples": [
+        { "id": "e1", "ar": "صُمْتُ يَوْمَ الْخَمِيسِ", "tl": "ṣumtu yawma l-khamīsi" },
+        { "id": "e2", "ar": "جَلَسْنَا تَحْتَ الشَّجَرَةِ", "tl": "jalasnā taḥta sh-shajarati" },
+        { "id": "e3", "ar": "سَافَرْنَا لَيْلًا", "tl": "sāfarnā laylan" },
+        { "id": "e4", "ar": "سِرْتُ وَالنَّهْرَ", "tl": "sirtu wa-n-nahra" },
+        { "id": "e5", "ar": "اِسْتَيْقَظْتُ وَطُلُوعَ الشَّمْسِ", "tl": "istayqaẓtu wa-ṭulūʿa sh-shamsi" }
+      ]
+    }
+  ]
+}

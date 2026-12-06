@@ -1,0 +1,52 @@
+{
+  "id": "a1-08-nominal-sentence",
+  "level": "a1",
+  "sources": [
+    { "ref": "samy", "loc": "unit 18" },
+    { "ref": "ryding", "loc": "ch. 4 §2" },
+    { "ref": "abuchacra", "loc": "ch. 8" },
+    { "ref": "beeston", "loc": "The Basic Thematic Sentence" }
+  ],
+  "sections": [
+    {
+      "id": "no-is",
+      "examples": [
+        { "id": "e1", "ar": "الْبَيْتُ كَبِيرٌ", "tl": "al-baytu kabīrun" },
+        { "id": "e2", "ar": "زَيْدٌ مُهَنْدِسٌ", "tl": "zaydun muhandisun" },
+        { "id": "e3", "ar": "الْجَوُّ جَمِيلٌ", "tl": "al-jawwu jamīlun" },
+        { "id": "e4", "ar": "أَنَا مُتْعَبٌ", "tl": "ʾanā mutʿabun" },
+        { "id": "e5", "ar": "الْقَهْوَةُ سَاخِنَةٌ", "tl": "al-qahwatu sākhinatun" }
+      ]
+    },
+    {
+      "id": "sentence-or-phrase",
+      "examples": [
+        { "id": "e1", "ar": "الْوَلَدُ طَوِيلٌ", "tl": "al-waladu ṭawīlun" },
+        { "id": "e2", "ar": "الْوَلَدُ الطَّوِيلُ", "tl": "al-waladu ṭ-ṭawīlu" },
+        { "id": "e3", "ar": "الْوَلَدُ الطَّوِيلُ ذَكِيٌّ", "tl": "al-waladu ṭ-ṭawīlu dhakiyyun" },
+        { "id": "e4", "ar": "السَّيَّارَةُ الْجَدِيدَةُ سَرِيعَةٌ", "tl": "as-sayyāratu l-jadīdatu sarīʿatun" },
+        { "id": "e5", "ar": "الْمَدِينَةُ الْقَدِيمَةُ جَمِيلَةٌ", "tl": "al-madīnatu l-qadīmatu jamīlatun" }
+      ]
+    },
+    {
+      "id": "separation",
+      "examples": [
+        { "id": "e1", "ar": "هِيَ الْمُدِيرَةُ", "tl": "hiya l-mudīratu" },
+        { "id": "e2", "ar": "مُحَمَّدٌ هُوَ الطَّبِيبُ", "tl": "muḥammadun huwa ṭ-ṭabību" },
+        { "id": "e3", "ar": "الْقَاهِرَةُ هِيَ الْعَاصِمَةُ", "tl": "al-qāhiratu hiya l-ʿāṣimatu" },
+        { "id": "e4", "ar": "هٰذَا هُوَ الْبَيْتُ", "tl": "hādhā huwa l-baytu" },
+        { "id": "e5", "ar": "الطُّلَّابُ هُمُ الْفَائِزُونَ", "tl": "aṭ-ṭullābu humu l-fāʾizūna" }
+      ]
+    },
+    {
+      "id": "predicates",
+      "examples": [
+        { "id": "e1", "ar": "أَبِي طَبِيبٌ", "tl": "ʾabī ṭabībun" },
+        { "id": "e2", "ar": "الْكِتَابُ عَلَى الطَّاوِلَةِ", "tl": "al-kitābu ʿalā ṭ-ṭāwilati" },
+        { "id": "e3", "ar": "سَمِيرٌ مِنَ الْأُرْدُنِّ", "tl": "samīrun mina l-ʾurdunni" },
+        { "id": "e4", "ar": "الْحَفْلَةُ بَعْدَ الْعَشَاءِ", "tl": "al-ḥaflatu baʿda l-ʿashāʾi" },
+        { "id": "e5", "ar": "الْقِطَّةُ تَحْتَ السَّرِيرِ", "tl": "al-qiṭṭatu taḥta s-sarīri" }
+      ]
+    }
+  ]
+}

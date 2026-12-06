@@ -1,0 +1,34 @@
+{
+  "id": "c2-03-ellipsis-concision",
+  "level": "c2",
+  "sources": [],
+  "sections": [
+    {
+      "id": "hadhf",
+      "examples": [
+        { "id": "e1", "ar": "فَصَبْرٌ جَمِيلٌ", "tl": "fa-ṣabrun jamīlun" },
+        { "id": "e2", "ar": "وَاسْأَلِ الْقَرْيَةَ", "tl": "wa-sʾali l-qaryata" },
+        { "id": "e3", "ar": "أَهْلًا وَسَهْلًا", "tl": "ʾahlan wa-sahlan" },
+        { "id": "e4", "ar": "مَنْ فِي الدَّارِ؟ زَيْدٌ", "tl": "man fi d-dāri? zaydun" }
+      ]
+    },
+    {
+      "id": "ijaz",
+      "examples": [
+        { "id": "e1", "ar": "وَلَكُمْ فِي الْقِصَاصِ حَيَاةٌ", "tl": "wa-lakum fi l-qiṣāṣi ḥayātun" },
+        { "id": "e2", "ar": "خَيْرُ الْكَلَامِ مَا قَلَّ وَدَلَّ", "tl": "khayru l-kalāmi mā qalla wa-dalla" },
+        { "id": "e3", "ar": "الْبَلَاغَةُ الْإِيجَازُ", "tl": "al-balāghatu l-ʾījāzu" },
+        { "id": "e4", "ar": "خُذِ الْعَفْوَ وَأْمُرْ بِالْعُرْفِ", "tl": "khudhi l-ʿafwa wa-ʾmur bi-l-ʿurfi" }
+      ]
+    },
+    {
+      "id": "itnab",
+      "examples": [
+        { "id": "e1", "ar": "رَبِّ إِنِّي وَهَنَ الْعَظْمُ مِنِّي وَاشْتَعَلَ الرَّأْسُ شَيْبًا", "tl": "rabbi ʾinnī wahana l-ʿaẓmu minnī wa-shtaʿala r-raʾsu shayban" },
+        { "id": "e2", "ar": "حَافِظُوا عَلَى الصَّلَوَاتِ وَالصَّلَاةِ الْوُسْطَى", "tl": "ḥāfiẓū ʿala ṣ-ṣalawāti wa-ṣ-ṣalāti l-wusṭā" },
+        { "id": "e3", "ar": "كَلَّا سَيَعْلَمُونَ، ثُمَّ كَلَّا سَيَعْلَمُونَ", "tl": "kallā sayaʿlamūna, thumma kallā sayaʿlamūna" },
+        { "id": "e4", "ar": "رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ", "tl": "rabbi ghfir lī wa-li-wālidayya wa-li-l-muʾminīna wa-l-muʾmināti" }
+      ]
+    }
+  ]
+}

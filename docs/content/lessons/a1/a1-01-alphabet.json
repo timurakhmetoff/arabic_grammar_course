@@ -1,0 +1,157 @@
+{
+  "id": "a1-01-alphabet",
+  "level": "a1",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 1–3" },
+    { "ref": "samy", "loc": "units 1, 4" },
+    { "ref": "ryding", "loc": "ch. 2" },
+    { "ref": "beeston", "loc": "The Arabic Script" }
+  ],
+  "sections": [
+    {
+      "id": "direction",
+      "tables": [
+        {
+          "id": "alphabet",
+          "columns": [
+            { "key": "letter", "type": "ar-letter" },
+            { "key": "name", "type": "ar" },
+            { "key": "tl", "type": "tl" },
+            { "key": "sound", "type": "text" }
+          ],
+          "rows": [
+            { "letter": "ا", "name": "أَلِفْ", "tl": "alif" },
+            { "letter": "ب", "name": "بَاءْ", "tl": "bāʾ" },
+            { "letter": "ت", "name": "تَاءْ", "tl": "tāʾ" },
+            { "letter": "ث", "name": "ثَاءْ", "tl": "thāʾ" },
+            { "letter": "ج", "name": "جِيمْ", "tl": "jīm" },
+            { "letter": "ح", "name": "حَاءْ", "tl": "ḥāʾ" },
+            { "letter": "خ", "name": "خَاءْ", "tl": "khāʾ" },
+            { "letter": "د", "name": "دَالْ", "tl": "dāl" },
+            { "letter": "ذ", "name": "ذَالْ", "tl": "dhāl" },
+            { "letter": "ر", "name": "رَاءْ", "tl": "rāʾ" },
+            { "letter": "ز", "name": "زَايْ", "tl": "zāy" },
+            { "letter": "س", "name": "سِينْ", "tl": "sīn" },
+            { "letter": "ش", "name": "شِينْ", "tl": "shīn" },
+            { "letter": "ص", "name": "صَادْ", "tl": "ṣād" },
+            { "letter": "ض", "name": "ضَادْ", "tl": "ḍād" },
+            { "letter": "ط", "name": "طَاءْ", "tl": "ṭāʾ" },
+            { "letter": "ظ", "name": "ظَاءْ", "tl": "ẓāʾ" },
+            { "letter": "ع", "name": "عَيْنْ", "tl": "ʿayn" },
+            { "letter": "غ", "name": "غَيْنْ", "tl": "ghayn" },
+            { "letter": "ف", "name": "فَاءْ", "tl": "fāʾ" },
+            { "letter": "ق", "name": "قَافْ", "tl": "qāf" },
+            { "letter": "ك", "name": "كَافْ", "tl": "kāf" },
+            { "letter": "ل", "name": "لَامْ", "tl": "lām" },
+            { "letter": "م", "name": "مِيمْ", "tl": "mīm" },
+            { "letter": "ن", "name": "نُونْ", "tl": "nūn" },
+            { "letter": "ه", "name": "هَاءْ", "tl": "hāʾ" },
+            { "letter": "و", "name": "وَاوْ", "tl": "wāw" },
+            { "letter": "ي", "name": "يَاءْ", "tl": "yāʾ" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "هٰذَا بَابٌ", "tl": "hādhā bābun" },
+        { "id": "e2", "ar": "بَيْتٌ جَمِيلٌ", "tl": "baytun jamīlun" },
+        { "id": "e3", "ar": "أَنَا طَالِبٌ", "tl": "ʾanā ṭālibun" },
+        { "id": "e4", "ar": "الْوَلَدُ فِي الْبَيْتِ", "tl": "al-waladu fī l-bayti" },
+        { "id": "e5", "ar": "السَّلَامُ عَلَيْكُمْ", "tl": "as-salāmu ʿalaykum" }
+      ]
+    },
+    {
+      "id": "forms",
+      "tables": [
+        {
+          "id": "shapes",
+          "columns": [
+            { "key": "tl", "type": "tl" },
+            { "key": "iso", "type": "ar-letter" },
+            { "key": "ini", "type": "ar-letter" },
+            { "key": "med", "type": "ar-letter" },
+            { "key": "fin", "type": "ar-letter" }
+          ],
+          "rows": [
+            { "tl": "bāʾ", "iso": "ب", "ini": "بـ", "med": "ـبـ", "fin": "ـب" },
+            { "tl": "jīm", "iso": "ج", "ini": "جـ", "med": "ـجـ", "fin": "ـج" },
+            { "tl": "sīn", "iso": "س", "ini": "سـ", "med": "ـسـ", "fin": "ـس" },
+            { "tl": "ʿayn", "iso": "ع", "ini": "عـ", "med": "ـعـ", "fin": "ـع" },
+            { "tl": "fāʾ", "iso": "ف", "ini": "فـ", "med": "ـفـ", "fin": "ـف" },
+            { "tl": "kāf", "iso": "ك", "ini": "كـ", "med": "ـكـ", "fin": "ـك" },
+            { "tl": "lām", "iso": "ل", "ini": "لـ", "med": "ـلـ", "fin": "ـل" },
+            { "tl": "mīm", "iso": "م", "ini": "مـ", "med": "ـمـ", "fin": "ـم" },
+            { "tl": "hāʾ", "iso": "ه", "ini": "هـ", "med": "ـهـ", "fin": "ـه" },
+            { "tl": "yāʾ", "iso": "ي", "ini": "يـ", "med": "ـيـ", "fin": "ـي" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "عِنْدِي عَمَلٌ", "tl": "ʿindī ʿamalun" },
+        { "id": "e2", "ar": "سَعِيدٌ مَعَ سَمِيرٍ", "tl": "saʿīdun maʿa samīrin" },
+        { "id": "e3", "ar": "هُوَ هُنَا", "tl": "huwa hunā" },
+        { "id": "e4", "ar": "وَجْهُهُ جَمِيلٌ", "tl": "wajhuhu jamīlun" },
+        { "id": "e5", "ar": "كِتَابُكَ كَبِيرٌ", "tl": "kitābuka kabīrun" }
+      ]
+    },
+    {
+      "id": "non-connectors",
+      "tables": [
+        {
+          "id": "six",
+          "columns": [
+            { "key": "letter", "type": "ar-letter" },
+            { "key": "tl", "type": "tl" },
+            { "key": "word", "type": "ar" },
+            { "key": "gloss", "type": "text" }
+          ],
+          "rows": [
+            { "letter": "ا", "tl": "alif", "word": "بَابٌ" },
+            { "letter": "د", "tl": "dāl", "word": "وَلَدٌ" },
+            { "letter": "ذ", "tl": "dhāl", "word": "لَذِيذٌ" },
+            { "letter": "ر", "tl": "rāʾ", "word": "بَرْدٌ" },
+            { "letter": "ز", "tl": "zāy", "word": "خُبْزٌ" },
+            { "letter": "و", "tl": "wāw", "word": "يَوْمٌ" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "الدَّرْسُ سَهْلٌ", "tl": "ad-darsu sahlun" },
+        { "id": "e2", "ar": "هٰذِهِ وَرْدَةٌ", "tl": "hādhihi wardatun" },
+        { "id": "e3", "ar": "ذَهَبَ زَيْدٌ إِلَى الدَّارِ", "tl": "dhahaba zaydun ʾilā d-dāri" },
+        { "id": "e4", "ar": "دَارُ زَيْدٍ قَرِيبَةٌ", "tl": "dāru zaydin qarībatun" },
+        { "id": "e5", "ar": "أُرِيدُ وَرَقًا", "tl": "ʾurīdu waraqan" }
+      ]
+    },
+    {
+      "id": "dots",
+      "tables": [
+        {
+          "id": "families",
+          "columns": [
+            { "key": "letters", "type": "ar-letter" },
+            { "key": "tl", "type": "tl" },
+            { "key": "how", "type": "text" }
+          ],
+          "rows": [
+            { "letters": "ب ت ث ن ي", "tl": "b · t · th · n · y" },
+            { "letters": "ج ح خ", "tl": "j · ḥ · kh" },
+            { "letters": "د ذ", "tl": "d · dh" },
+            { "letters": "ر ز", "tl": "r · z" },
+            { "letters": "س ش", "tl": "s · sh" },
+            { "letters": "ص ض", "tl": "ṣ · ḍ" },
+            { "letters": "ط ظ", "tl": "ṭ · ẓ" },
+            { "letters": "ع غ", "tl": "ʿ · gh" },
+            { "letters": "ف ق", "tl": "f · q" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "هٰذِهِ بِنْتٌ فِي بَيْتٍ", "tl": "hādhihi bintun fī baytin" },
+        { "id": "e2", "ar": "الْجَوُّ حَارٌّ", "tl": "al-jawwu ḥārrun" },
+        { "id": "e3", "ar": "شَرِبَ سَمِيرٌ الشَّايَ", "tl": "shariba samīruni sh-shāya" },
+        { "id": "e4", "ar": "عِنْدِي غُرْفَةٌ", "tl": "ʿindī ghurfatun" },
+        { "id": "e5", "ar": "الْقِطُّ فَوْقَ الْكُرْسِيِّ", "tl": "al-qiṭṭu fawqa l-kursiyyi" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "c1-08-rare-verb-forms",
+  "level": "c1",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 30, 32–33" },
+    { "ref": "samy", "loc": "unit 42" },
+    { "ref": "abuchacra", "loc": "ch. 18, 29" }
+  ],
+  "sections": [
+    {
+      "id": "form-ix",
+      "examples": [
+        { "id": "e1", "ar": "اِحْمَرَّ وَجْهُهُ خَجَلًا", "tl": "iḥmarra wajhuhu khajalan" },
+        { "id": "e2", "ar": "اِصْفَرَّتْ أَوْرَاقُ الشَّجَرِ فِي الْخَرِيفِ", "tl": "iṣfarrat ʾawrāqu sh-shajari fi l-kharīfi" },
+        { "id": "e3", "ar": "اِخْضَرَّتِ الْأَرْضُ بَعْدَ الْمَطَرِ", "tl": "ikhḍarrati l-ʾarḍu baʿda l-maṭari" },
+        { "id": "e4", "ar": "اِبْيَضَّ شَعْرُ جَدِّي", "tl": "ibyaḍḍa shaʿru jaddī" },
+        { "id": "e5", "ar": "يَحْمَرُّ الْأُفُقُ عِنْدَ الْغُرُوبِ", "tl": "yaḥmarru l-ʾufuqu ʿinda l-ghurūbi" }
+      ]
+    },
+    {
+      "id": "xi-xv",
+      "examples": [
+        { "id": "e1", "ar": "اِحْمَارَّتْ عَيْنَاهُ مِنَ الْغَضَبِ", "tl": "iḥmārrat ʿaynāhu mina l-ghaḍabi" },
+        { "id": "e2", "ar": "اِخْشَوْشَنَ الرَّجُلُ فِي الصَّحْرَاءِ", "tl": "ikhshawshana r-rajulu fi ṣ-ṣaḥrāʾi" },
+        { "id": "e3", "ar": "اِعْشَوْشَبَتِ الْأَرْضُ فِي الرَّبِيعِ", "tl": "iʿshawshabati l-ʾarḍu fi r-rabīʿi" },
+        { "id": "e4", "ar": "اِحْدَوْدَبَ ظَهْرُ الشَّيْخِ", "tl": "iḥdawdaba ẓahru sh-shaykhi" }
+      ]
+    },
+    {
+      "id": "quadriliteral",
+      "examples": [
+        { "id": "e1", "ar": "تَرْجَمَ الْكِتَابَ إِلَى الْعَرَبِيَّةِ", "tl": "tarjama l-kitāba ʾila l-ʿarabiyyati" },
+        { "id": "e2", "ar": "تَزَلْزَلَتِ الْأَرْضُ", "tl": "tazalzalati l-ʾarḍu" },
+        { "id": "e3", "ar": "تَدَحْرَجَتِ الْكُرَةُ نَحْوَ الْمَرْمَى", "tl": "tadaḥrajati l-kuratu naḥwa l-marmā" },
+        { "id": "e4", "ar": "اِطْمَأَنَّ قَلْبِي", "tl": "iṭmaʾanna qalbī" },
+        { "id": "e5", "ar": "اِقْشَعَرَّ جِلْدِي مِنَ الْخَوْفِ", "tl": "iqshaʿarra jildī mina l-khawfi" }
+      ]
+    }
+  ]
+}

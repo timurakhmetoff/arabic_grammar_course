@@ -1,0 +1,16 @@
+{
+  "ryding": { "author": "Karin C. Ryding", "title": "A Reference Grammar of Modern Standard Arabic", "year": 2005 },
+  "samy": { "author": "Waheed Samy & Leila Samy", "title": "Basic Arabic: A Grammar and Workbook", "year": 2014 },
+  "abuchacra": { "author": "Faruk Abu-Chacra", "title": "Arabic: An Essential Grammar", "year": 2018 },
+  "beeston": { "author": "A. F. L. Beeston", "title": "Written Arabic: An Approach to the Basic Structures", "year": 1968 },
+  "alasas": { "author": "Fawzieh Ahmad Bader", "title": "Al-Asas for Teaching Arabic for Non-Native Speakers, Part 1", "year": 2010 },
+  "alkitaab1": { "author": "K. Brustad, M. Al-Batal & A. Al-Tonsi", "title": "Al-Kitaab fii Ta'allum al-'Arabiyya, Part One", "year": 2004 },
+  "alkitaab2": { "author": "K. Brustad, A. Al-Tonsi & M. Al-Batal", "title": "Al-Kitaab fii Ta'allum al-'Arabiyya, Part Two", "year": 2007 },
+  "rydingmehall": { "author": "Karin C. Ryding & David J. Mehall", "title": "Formal Spoken Arabic: Basic Course", "year": 2005 },
+  "livinglanguage": { "author": "Living Language", "title": "Ultimate Arabic Beginner-Intermediate", "year": 2009 },
+  "sirhan": { "author": "Nadia R. Sirhan", "title": "Mastering Arabic Vocabulary", "year": 2017 },
+  "kendall": { "author": "Elisabeth Kendall", "title": "Media Arabic: An Essential Vocabulary", "year": 2005 },
+  "yakovenko": { "author": "E. V. Yakovenko", "title": "Uchebnik arabskogo yazyka dlya nachinayushchikh: vvodny kurs", "year": 2017 },
+  "gabuchan": { "author": "G. M. Gabuchan", "title": "Literaturny arabsky yazyk v tekstakh", "year": "n.d." },
+  "mitchell": { "author": "T. F. Mitchell", "title": "Writing Arabic: A Practical Introduction to Ruq'ah Script", "year": 1953 }
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Masculine and feminine nouns",
+  "summary": "Every Arabic noun is either masculine or feminine, and adjectives, pronouns and verbs must match it. Most feminine nouns announce themselves with ة, but some important ones do not.",
+  "intro": "Grammatical gender is not optional in Arabic: adjectives, pronouns, demonstratives and verbs all **agree** with the gender of the noun they refer to. Getting gender right is therefore the first step towards correct sentences. The good news is that gender is usually visible in the word itself.\n\nThe basic principle: **masculine is the default**, and **feminine is marked**, usually by an ending.",
+  "sections": {
+    "ta-marbuta": {
+      "title": "The main feminine marker: ة",
+      "body": "Most feminine nouns and adjectives end in **tāʾ marbūṭa** (ة). For words describing people, and for nearly all adjectives, you form the feminine by adding ة to the masculine. A word with no special ending is masculine.",
+      "tables": {
+        "pairs": {
+          "headers": { "m": "Masculine", "f": "Feminine", "gloss": "Meaning" },
+          "rows": [
+            { "gloss": "student" },
+            { "gloss": "teacher" },
+            { "gloss": "big" },
+            { "gloss": "new" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "Samīr is a student, and Samīra is a student.", "note": "One ending turns the male name and the male noun into their female counterparts: سَمِيرٌ / سَمِيرَةُ, طَالِبٌ / طَالِبَةٌ." },
+        "e2": { "tr": "The (female) director is busy.", "note": "The noun الْمُدِيرَةُ is feminine, so the adjective is feminine too: مَشْغُولَةٌ, not مَشْغُولٌ." },
+        "e3": { "tr": "This is a new car.", "note": "سَيَّارَةٌ “car” is grammatically feminine because of its ة, so we use the feminine demonstrative هٰذِهِ and the adjective جَدِيدَةٌ." },
+        "e4": { "tr": "The kitchen is clean.", "note": "الْمَطْبَخُ has no feminine ending, so it is masculine, and the adjective نَظِيفٌ stays masculine." },
+        "e5": { "tr": "My grandmother is a skilled cook.", "note": "Three feminine words: the noun جَدَّةٌ (here جَدَّتِي “my grandmother”, ة written as ت before the ending), the noun طَبَّاخَةٌ and the adjective مَاهِرَةٌ." }
+      }
+    },
+    "no-ending": {
+      "title": "Feminine nouns without ة",
+      "body": "A number of very common nouns are feminine **without any ending**. They fall into a few groups worth memorising:\n\n- **female beings**: أُمٌّ mother, بِنْتٌ girl, أُخْتٌ sister;\n- **most countries and cities**: مِصْرُ Egypt, دِمَشْقُ Damascus;\n- **body parts that come in pairs**: يَدٌ hand, عَيْنٌ eye, رِجْلٌ leg, أُذُنٌ ear;\n- **a small set of everyday words**: شَمْسٌ sun, أَرْضٌ earth, دَارٌ house, نَارٌ fire, حَرْبٌ war, رِيحٌ wind.\n\nDictionaries mark such words with “f.”; note it down when you learn them.",
+      "examples": {
+        "e1": { "tr": "My mother is kind.", "note": "أُمٌّ has no ة but means a woman, so it is feminine: the adjective is طَيِّبَةٌ." },
+        "e2": { "tr": "The sun is big.", "note": "الشَّمْسُ is feminine by convention, hence كَبِيرَةٌ. (الْقَمَرُ, the moon, is masculine.)" },
+        "e3": { "tr": "Egypt is beautiful.", "note": "Country names are treated as feminine: مِصْرُ جَمِيلَةٌ." },
+        "e4": { "tr": "His hand is broken.", "note": "يَدٌ is a paired body part and therefore feminine: مَكْسُورَةٌ." },
+        "e5": { "tr": "The earth is vast.", "note": "الْأَرْضُ is one of the everyday feminine nouns without a marker." }
+      }
+    },
+    "other": {
+      "title": "Other feminine endings, and masculine words with ة",
+      "body": "Two more endings usually signal a feminine noun:\n\n- **ـَاءُ** (*-āʾu*) in words like صَحْرَاءُ desert;\n- **ـَى** (*-ā*, alif maqṣūra) in words like ذِكْرَى memory.\n\nConversely, a handful of words ending in ة refer to **men** and are masculine: male names such as حَمْزَةُ and titles such as خَلِيفَةٌ “caliph”. Meaning beats form: a word that refers to a man is masculine.",
+      "examples": {
+        "e1": { "tr": "The desert is vast.", "note": "The ending ـَاءُ marks الصَّحْرَاءُ as feminine, so the adjective is وَاسِعَةٌ." },
+        "e2": { "tr": "The memory is beautiful.", "note": "الذِّكْرَى ends in alif maqṣūra, a feminine ending." },
+        "e3": { "tr": "The fever is severe.", "note": "الْحُمَّى is another feminine noun in ـَى." },
+        "e4": { "tr": "Ḥamza is a brave man.", "note": "حَمْزَةُ ends in ة but names a man, so everything agreeing with it is masculine: رَجُلٌ شُجَاعٌ." },
+        "e5": { "tr": "The caliph is just.", "note": "الْخَلِيفَةُ refers to a man and takes the masculine adjective عَادِلٌ." }
+      }
+    }
+  },
+  "takeaways": [
+    "Masculine is the default; ة is the usual sign of the feminine.",
+    "Add ة to a masculine adjective or profession to form the feminine: كَبِيرٌ → كَبِيرَةٌ.",
+    "Some feminine nouns have no ending: female beings, countries, paired body parts, and words such as شَمْسٌ and أَرْضٌ.",
+    "The endings ـَاءُ and ـَى are usually feminine; a word referring to a man is masculine even with ة."
+  ]
+}

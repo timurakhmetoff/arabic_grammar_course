@@ -1,0 +1,65 @@
+{
+  "title": "Possessive suffixes: my, your, his…",
+  "summary": "“My”, “your”, “his” and the rest are endings attached to the noun: كِتَابٌ “a book” → كِتَابِي “my book”. A noun with such an ending is automatically definite.",
+  "intro": "English possessive words (*my, your, his, her, our, their*) stand before the noun. Arabic attaches them to the **end** of the noun as **suffixes** (الضَّمَائِرُ الْمُتَّصِلَةُ, “connected pronouns”). The same set of endings attaches to prepositions (Lesson 12) and, with one change, to verbs (A2), so learning them now pays off many times over.\n\nThe suffix goes **after the case vowel**: كِتَابُ + هُ = كِتَابُهُ *kitābu-hu* “his book”. The one exception is ـِي “my”, which replaces the case vowel.",
+  "sections": {
+    "singular": {
+      "title": "Singular owners: my, your, his, her",
+      "body": "The full table shows all twelve forms on كِتَابٌ. As with the independent pronouns (Lesson 7), there are separate masculine and feminine forms of “your”, and dual forms. Notice the family resemblance: هُوَ ↔ ـهُ, هِيَ ↔ ـهَا, هُمْ ↔ ـهُمْ, نَحْنُ ↔ ـنَا.",
+      "tables": {
+        "suffixes": {
+          "headers": { "ar": "Form", "tl": "Transliteration", "en": "Meaning" },
+          "rows": [
+            { "en": "my book" },
+            { "en": "your book (m.)" },
+            { "en": "your book (f.)" },
+            { "en": "his book; its book" },
+            { "en": "her book; its book" },
+            { "en": "our book" },
+            { "en": "your book (m. or mixed pl.)" },
+            { "en": "your book (f. pl.)" },
+            { "en": "their book (m. or mixed)" },
+            { "en": "their book (f.)" },
+            { "en": "your book (dual)" },
+            { "en": "their book (dual)" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "My name is Samīr.", "note": "اِسْمٌ + ـِي = اِسْمِي. The *-ī* of “my” takes the place of any case ending." },
+        "e2": { "tr": "What is your name? (to a man)", "note": "اِسْمُكَ “your name”. After مَا the initial alif of اِسْمٌ is silent (waṣl, as with the article): *ma smuka*." },
+        "e3": { "tr": "Your house is beautiful. (to a woman)", "note": "ـكِ with kasra for a woman; ـكَ with fatḥa for a man, just like أَنْتِ / أَنْتَ." },
+        "e4": { "tr": "His pen is blue.", "note": "قَلَمُ + ـهُ: case vowel *-u*, then the suffix *-hu*." },
+        "e5": { "tr": "Her car is new.", "note": "When a suffix is attached, ة is written as an ordinary ت: سَيَّارَةٌ + ـهَا = سَيَّارَتُهَا." }
+      }
+    },
+    "plural": {
+      "title": "Plural and dual owners: our, your, their",
+      "body": "The plural suffixes follow the plural pronouns: ـنَا “our”, ـكُمْ / ـكُنَّ “your”, ـهُمْ / ـهُنَّ “their”. As always, the masculine forms also cover mixed groups. The dual forms ـكُمَا and ـهُمَا are used for two owners.",
+      "examples": {
+        "e1": { "tr": "Our house is near.", "note": "بَيْتُ + ـنَا. The suffix ـنَا looks like the end of نَحْنُ “we”." },
+        "e2": { "tr": "Your teacher is famous. (to a group)", "note": "ـكُمْ for a group of men or a mixed group." },
+        "e3": { "tr": "Their university is big.", "note": "جَامِعَةٌ becomes جَامِعَتُـ before the suffix ـهُمْ." },
+        "e4": { "tr": "Where are your books? (to women)", "note": "ـكُنَّ addresses a group made up only of women." },
+        "e5": { "tr": "Their room (of the two of them) is spacious.", "note": "Dual owner: ـهُمَا." }
+      }
+    },
+    "rules": {
+      "title": "Three rules to remember",
+      "body": "1. **A noun with a possessive suffix is definite.** It never takes the article or tanwīn, and an adjective describing it takes the article: سَيَّارَتِي الْجَدِيدَةُ “my new car”.\n2. **ة becomes ت** before any suffix.\n3. **ـهُ, ـهُمْ, ـهُمَا, ـهُنَّ change their vowel to *i* after an *i* sound** (kasra, long ī or ay): فِي بَيْتِهِ “in his house”, not بَيْتِهُ. This is purely a matter of easy pronunciation.",
+      "examples": {
+        "e1": { "tr": "My new car is red.", "note": "سَيَّارَتِي is definite, so its adjective takes the article: الْجَدِيدَةُ. The predicate حَمْرَاءُ is indefinite." },
+        "e2": { "tr": "He is in his house.", "note": "After فِي the noun is genitive, بَيْتِـ, so the suffix becomes ـهِ: بَيْتِهِ *baytihi*." },
+        "e3": { "tr": "Our old school is beautiful.", "note": "Rules 1 and 2 together: مَدْرَسَةٌ → مَدْرَسَتُنَا, and the adjective is definite: الْقَدِيمَةُ." },
+        "e4": { "tr": "My book is on her desk.", "note": "مَكْتَبِهَا: the noun is genitive after عَلَى (*maktabi-*), and ـهَا never changes its vowel." },
+        "e5": { "tr": "My friend is from your country.", "note": "Genitive after مِنْ: بَلَدِكَ *baladika*." }
+      }
+    }
+  },
+  "takeaways": [
+    "Possessives are suffixes: ـِي my, ـكَ / ـكِ your, ـهُ his, ـهَا her, ـنَا our, ـكُمْ / ـكُنَّ your, ـهُمْ / ـهُنَّ their.",
+    "The suffix follows the case vowel; ـِي “my” replaces it.",
+    "A noun with a suffix is definite: no article, no tanwīn, and its adjective takes the article.",
+    "ة becomes ت before a suffix; ـهُ becomes ـهِ after an i-sound."
+  ]
+}

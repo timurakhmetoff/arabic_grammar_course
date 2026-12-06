@@ -1,0 +1,73 @@
+{
+  "id": "a1-07-pronouns",
+  "level": "a1",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 15" },
+    { "ref": "samy", "loc": "unit 7" },
+    { "ref": "ryding", "loc": "ch. 12 §1" }
+  ],
+  "sections": [
+    {
+      "id": "singular",
+      "tables": [
+        {
+          "id": "all",
+          "columns": [
+            { "key": "ar", "type": "ar" },
+            { "key": "tl", "type": "tl" },
+            { "key": "en", "type": "text" }
+          ],
+          "rows": [
+            { "ar": "أَنَا", "tl": "ʾanā" },
+            { "ar": "أَنْتَ", "tl": "ʾanta" },
+            { "ar": "أَنْتِ", "tl": "ʾanti" },
+            { "ar": "هُوَ", "tl": "huwa" },
+            { "ar": "هِيَ", "tl": "hiya" },
+            { "ar": "نَحْنُ", "tl": "naḥnu" },
+            { "ar": "أَنْتُمْ", "tl": "ʾantum" },
+            { "ar": "أَنْتُنَّ", "tl": "ʾantunna" },
+            { "ar": "هُمْ", "tl": "hum" },
+            { "ar": "هُنَّ", "tl": "hunna" },
+            { "ar": "أَنْتُمَا", "tl": "ʾantumā" },
+            { "ar": "هُمَا", "tl": "humā" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "أَنَا طَالِبٌ", "tl": "ʾanā ṭālibun" },
+        { "id": "e2", "ar": "أَنْتَ مُهَنْدِسٌ", "tl": "ʾanta muhandisun" },
+        { "id": "e3", "ar": "أَنْتِ طَبِيبَةٌ", "tl": "ʾanti ṭabībatun" },
+        { "id": "e4", "ar": "هُوَ مِنْ لُبْنَانَ", "tl": "huwa min lubnāna" },
+        { "id": "e5", "ar": "هِيَ مُعَلِّمَةٌ", "tl": "hiya muʿallimatun" }
+      ]
+    },
+    {
+      "id": "plural",
+      "examples": [
+        { "id": "e1", "ar": "نَحْنُ طُلَّابٌ", "tl": "naḥnu ṭullābun" },
+        { "id": "e2", "ar": "أَنْتُمْ أَصْدِقَاءُ", "tl": "ʾantum ʾaṣdiqāʾu" },
+        { "id": "e3", "ar": "أَنْتُنَّ مُعَلِّمَاتٌ", "tl": "ʾantunna muʿallimātun" },
+        { "id": "e4", "ar": "هُمْ مُهَنْدِسُونَ", "tl": "hum muhandisūna" },
+        { "id": "e5", "ar": "هُنَّ طَالِبَاتٌ", "tl": "hunna ṭālibātun" }
+      ]
+    },
+    {
+      "id": "dual",
+      "examples": [
+        { "id": "e1", "ar": "أَنْتُمَا طَالِبَانِ", "tl": "ʾantumā ṭālibāni" },
+        { "id": "e2", "ar": "هُمَا أَخَوَانِ", "tl": "humā ʾakhawāni" },
+        { "id": "e3", "ar": "هُمَا بِنْتَانِ", "tl": "humā bintāni" },
+        { "id": "e4", "ar": "نَحْنُ صَدِيقَانِ", "tl": "naḥnu ṣadīqāni" }
+      ]
+    },
+    {
+      "id": "it",
+      "examples": [
+        { "id": "e1", "ar": "أَيْنَ الْكِتَابُ؟ هُوَ عَلَى الْمَكْتَبِ", "tl": "ʾayna l-kitābu? huwa ʿalā l-maktabi" },
+        { "id": "e2", "ar": "أَيْنَ السَّيَّارَةُ؟ هِيَ أَمَامَ الْبَيْتِ", "tl": "ʾayna s-sayyāratu? hiya ʾamāma l-bayti" },
+        { "id": "e3", "ar": "هٰذَا بَيْتِي، هُوَ صَغِيرٌ", "tl": "hādhā baytī, huwa ṣaghīrun" },
+        { "id": "e4", "ar": "هٰذِهِ مَدِينَتِي، هِيَ قَدِيمَةٌ", "tl": "hādhihi madīnatī, hiya qadīmatun" }
+      ]
+    }
+  ]
+}

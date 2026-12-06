@@ -1,0 +1,51 @@
+{
+  "id": "a2-04-verbal-sentence",
+  "level": "a2",
+  "sources": [
+    { "ref": "samy", "loc": "units 18, 46" },
+    { "ref": "ryding", "loc": "ch. 4 §2" },
+    { "ref": "abuchacra", "loc": "ch. 8, 14" },
+    { "ref": "beeston", "loc": "The Verb" }
+  ],
+  "sections": [
+    {
+      "id": "vso",
+      "examples": [
+        { "id": "e1", "ar": "كَتَبَ الطَّالِبُ الدَّرْسَ", "tl": "kataba ṭ-ṭālibu d-darsa" },
+        { "id": "e2", "ar": "قَرَأَتْ فَاطِمَةُ الْقِصَّةَ", "tl": "qaraʾat fāṭimatu l-qiṣṣata" },
+        { "id": "e3", "ar": "يَشْرَبُ سَمِيرٌ الشَّايَ", "tl": "yashrabu samīruni sh-shāya" },
+        { "id": "e4", "ar": "أَكَلَ الْقِطُّ السَّمَكَةَ", "tl": "ʾakala l-qiṭṭu s-samakata" },
+        { "id": "e5", "ar": "فَتَحَ الْمُدِيرُ الْبَابَ", "tl": "fataḥa l-mudīru l-bāba" }
+      ]
+    },
+    {
+      "id": "verb-first",
+      "examples": [
+        { "id": "e1", "ar": "حَضَرَ الطُّلَّابُ", "tl": "ḥaḍara ṭ-ṭullābu" },
+        { "id": "e2", "ar": "خَرَجَتِ الْبَنَاتُ", "tl": "kharajati l-banātu" },
+        { "id": "e3", "ar": "يَعْمَلُ الْمُهَنْدِسُونَ هُنَا", "tl": "yaʿmalu l-muhandisūna hunā" },
+        { "id": "e4", "ar": "نَجَحَ الطَّالِبَانِ", "tl": "najaḥa ṭ-ṭālibāni" },
+        { "id": "e5", "ar": "تَدْرُسُ الطَّالِبَاتُ الطِّبَّ", "tl": "tadrusu ṭ-ṭālibātu ṭ-ṭibba" }
+      ]
+    },
+    {
+      "id": "subject-first",
+      "examples": [
+        { "id": "e1", "ar": "الطُّلَّابُ حَضَرُوا", "tl": "aṭ-ṭullābu ḥaḍarū" },
+        { "id": "e2", "ar": "الْبَنَاتُ خَرَجْنَ", "tl": "al-banātu kharajna" },
+        { "id": "e3", "ar": "الْمُهَنْدِسُونَ يَعْمَلُونَ هُنَا", "tl": "al-muhandisūna yaʿmalūna hunā" },
+        { "id": "e4", "ar": "الطَّالِبَانِ نَجَحَا", "tl": "aṭ-ṭālibāni najaḥā" },
+        { "id": "e5", "ar": "الطَّالِبَاتُ يَدْرُسْنَ الطِّبَّ", "tl": "aṭ-ṭālibātu yadrusna ṭ-ṭibba" }
+      ]
+    },
+    {
+      "id": "non-human",
+      "examples": [
+        { "id": "e1", "ar": "وَصَلَتِ الرَّسَائِلُ", "tl": "waṣalati r-rasāʾilu" },
+        { "id": "e2", "ar": "سَقَطَتِ الْأَوْرَاقُ مِنَ الشَّجَرَةِ", "tl": "saqaṭati l-ʾawrāqu mina sh-shajarati" },
+        { "id": "e3", "ar": "تَفْتَحُ الْمَحَلَّاتُ فِي الصَّبَاحِ", "tl": "taftaḥu l-maḥallātu fi ṣ-ṣabāḥi" },
+        { "id": "e4", "ar": "الْكُتُبُ الْقَدِيمَةُ تَبْقَى", "tl": "al-kutubu l-qadīmatu tabqā" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "a2-12-nisba",
+  "level": "a2",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 25" },
+    { "ref": "ryding", "loc": "ch. 10 §2" },
+    { "ref": "samy", "loc": "unit 20" }
+  ],
+  "sections": [
+    {
+      "id": "formation",
+      "examples": [
+        { "id": "e1", "ar": "أَنَا مِصْرِيٌّ", "tl": "ʾanā miṣriyyun" },
+        { "id": "e2", "ar": "صَدِيقَتِي لُبْنَانِيَّةٌ", "tl": "ṣadīqatī lubnāniyyatun" },
+        { "id": "e3", "ar": "الطَّعَامُ الْعَرَبِيُّ لَذِيذٌ", "tl": "aṭ-ṭaʿāmu l-ʿarabiyyu ladhīdhun" },
+        { "id": "e4", "ar": "هٰذَا كِتَابٌ تَارِيخِيٌّ", "tl": "hādhā kitābun tārīkhiyyun" },
+        { "id": "e5", "ar": "الْحَيَاةُ الْيَوْمِيَّةُ مُتْعِبَةٌ", "tl": "al-ḥayātu l-yawmiyyatu mutʿibatun" }
+      ]
+    },
+    {
+      "id": "changes",
+      "examples": [
+        { "id": "e1", "ar": "هٰذِهِ سُورَةٌ مَكِّيَّةٌ", "tl": "hādhihi sūratun makkiyyatun" },
+        { "id": "e2", "ar": "أَبِي عِرَاقِيٌّ", "tl": "ʾabī ʿirāqiyyun" },
+        { "id": "e3", "ar": "صَدِيقِي أَمْرِيكِيٌّ", "tl": "ṣadīqī ʾamrīkiyyun" },
+        { "id": "e4", "ar": "دَرَسَتْ فِي الْجَامِعَةِ الْأُرْدُنِيَّةِ", "tl": "darasat fi l-jāmiʿati l-ʾurduniyyati" },
+        { "id": "e5", "ar": "هُوَ مُهَنْدِسٌ فَرَنْسِيٌّ", "tl": "huwa muhandisun faransiyyun" }
+      ]
+    },
+    {
+      "id": "plurals",
+      "examples": [
+        { "id": "e1", "ar": "هُمْ مِصْرِيُّونَ", "tl": "hum miṣriyyūna" },
+        { "id": "e2", "ar": "الطَّالِبَاتُ سُورِيَّاتٌ", "tl": "aṭ-ṭālibātu sūriyyātun" },
+        { "id": "e3", "ar": "نَحْنُ عَرَبٌ", "tl": "naḥnu ʿarabun" },
+        { "id": "e4", "ar": "الْمُدُنُ الْعَرَبِيَّةُ قَدِيمَةٌ", "tl": "al-mudunu l-ʿarabiyyatu qadīmatun" },
+        { "id": "e5", "ar": "اللُّغَاتُ الْأَجْنَبِيَّةُ مُهِمَّةٌ", "tl": "al-lughātu l-ʾajnabiyyatu muhimmatun" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "a1-12-prepositions",
+  "level": "a1",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 16" },
+    { "ref": "samy", "loc": "units 18, 24–25" },
+    { "ref": "abuchacra", "loc": "ch. 11" }
+  ],
+  "sections": [
+    {
+      "id": "core",
+      "tables": [
+        {
+          "id": "preps",
+          "columns": [
+            { "key": "ar", "type": "ar" },
+            { "key": "tl", "type": "tl" },
+            { "key": "en", "type": "text" }
+          ],
+          "rows": [
+            { "ar": "فِي", "tl": "fī" },
+            { "ar": "عَلَى", "tl": "ʿalā" },
+            { "ar": "مِنْ", "tl": "min" },
+            { "ar": "إِلَى", "tl": "ʾilā" },
+            { "ar": "عَنْ", "tl": "ʿan" },
+            { "ar": "مَعَ", "tl": "maʿa" },
+            { "ar": "بِـ", "tl": "bi-" },
+            { "ar": "لِـ", "tl": "li-" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "الْقَهْوَةُ فِي الْمَطْبَخِ", "tl": "al-qahwatu fi l-maṭbakhi" },
+        { "id": "e2", "ar": "الْهَاتِفُ عَلَى الطَّاوِلَةِ", "tl": "al-hātifu ʿala ṭ-ṭāwilati" },
+        { "id": "e3", "ar": "أَنَا مِنْ بَغْدَادَ", "tl": "ʾanā min baghdāda" },
+        { "id": "e4", "ar": "ذَهَبْنَا إِلَى الْمَطَارِ", "tl": "dhahabnā ʾila l-maṭāri" },
+        { "id": "e5", "ar": "أَكْتُبُ بِالْقَلَمِ", "tl": "ʾaktubu bi-l-qalami" }
+      ]
+    },
+    {
+      "id": "place-words",
+      "examples": [
+        { "id": "e1", "ar": "الْقِطُّ تَحْتَ الطَّاوِلَةِ", "tl": "al-qiṭṭu taḥta ṭ-ṭāwilati" },
+        { "id": "e2", "ar": "الْمَكْتَبَةُ أَمَامَ الْجَامِعَةِ", "tl": "al-maktabatu ʾamāma l-jāmiʿati" },
+        { "id": "e3", "ar": "الْحَدِيقَةُ خَلْفَ الْبَيْتِ", "tl": "al-ḥadīqatu khalfa l-bayti" },
+        { "id": "e4", "ar": "الصَّيْدَلِيَّةُ بَيْنَ الْبَنْكِ وَالْمَطْعَمِ", "tl": "aṣ-ṣaydaliyyatu bayna l-banki wa-l-maṭʿami" },
+        { "id": "e5", "ar": "الْمِصْبَاحُ فَوْقَ الْمَكْتَبِ", "tl": "al-miṣbāḥu fawqa l-maktabi" }
+      ]
+    },
+    {
+      "id": "there-is",
+      "examples": [
+        { "id": "e1", "ar": "فِي الْغُرْفَةِ سَرِيرٌ", "tl": "fi l-ghurfati sarīrun" },
+        { "id": "e2", "ar": "عَلَى الْمَكْتَبِ كُتُبٌ كَثِيرَةٌ", "tl": "ʿala l-maktabi kutubun kathīratun" },
+        { "id": "e3", "ar": "هُنَاكَ مَطْعَمٌ قَرِيبٌ", "tl": "hunāka maṭʿamun qarībun" },
+        { "id": "e4", "ar": "أَمَامَ الْبَيْتِ سَيَّارَةٌ", "tl": "ʾamāma l-bayti sayyāratun" },
+        { "id": "e5", "ar": "فِي الْمَدِينَةِ جَامِعَتَانِ", "tl": "fi l-madīnati jāmiʿatāni" }
+      ]
+    },
+    {
+      "id": "with-suffixes",
+      "examples": [
+        { "id": "e1", "ar": "هٰذَا بَيْتِي، وَأَنَا أَسْكُنُ فِيهِ", "tl": "hādhā baytī, wa-ʾanā ʾaskunu fīhi" },
+        { "id": "e2", "ar": "السَّلَامُ عَلَيْكُمْ", "tl": "as-salāmu ʿalaykum" },
+        { "id": "e3", "ar": "هٰذِهِ رِسَالَةٌ مِنْهَا", "tl": "hādhihi risālatun minhā" },
+        { "id": "e4", "ar": "أَنَا مَعَكَ", "tl": "ʾanā maʿaka" },
+        { "id": "e5", "ar": "الْهَدِيَّةُ لَكِ", "tl": "al-hadiyyatu laki" }
+      ]
+    }
+  ]
+}

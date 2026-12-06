@@ -1,0 +1,108 @@
+{
+  "sample": { "ar": "الْعِلْمُ نُورٌ", "tl": "al-ʿilmu nūrun" },
+  "levels": [
+    {
+      "id": "a1",
+      "lessons": [
+        { "id": "a1-01-alphabet", "status": "ready" },
+        { "id": "a1-02-short-vowels", "status": "ready" },
+        { "id": "a1-03-long-vowels-hamza", "status": "ready" },
+        { "id": "a1-04-word-endings", "status": "ready" },
+        { "id": "a1-05-definite-article", "status": "ready" },
+        { "id": "a1-06-gender", "status": "ready" },
+        { "id": "a1-07-pronouns", "status": "ready" },
+        { "id": "a1-08-nominal-sentence", "status": "ready" },
+        { "id": "a1-09-demonstratives", "status": "ready" },
+        { "id": "a1-10-adjectives", "status": "ready" },
+        { "id": "a1-11-possessive-suffixes", "status": "ready" },
+        { "id": "a1-12-prepositions", "status": "ready" },
+        { "id": "a1-13-questions", "status": "ready" },
+        { "id": "a1-14-to-have", "status": "ready" }
+      ]
+    },
+    {
+      "id": "a2",
+      "lessons": [
+        { "id": "a2-01-roots-patterns", "status": "ready" },
+        { "id": "a2-02-past-tense", "status": "ready" },
+        { "id": "a2-03-present-tense", "status": "ready" },
+        { "id": "a2-04-verbal-sentence", "status": "ready" },
+        { "id": "a2-05-negation", "status": "ready" },
+        { "id": "a2-06-idafa", "status": "ready" },
+        { "id": "a2-07-dual-sound-plurals", "status": "ready" },
+        { "id": "a2-08-broken-plurals", "status": "ready" },
+        { "id": "a2-09-case-system", "status": "ready" },
+        { "id": "a2-10-numbers-1-10", "status": "ready" },
+        { "id": "a2-11-object-pronouns", "status": "ready" },
+        { "id": "a2-12-nisba", "status": "ready" },
+        { "id": "a2-13-future-time", "status": "ready" }
+      ]
+    },
+    {
+      "id": "b1",
+      "lessons": [
+        { "id": "b1-01-subjunctive", "status": "ready" },
+        { "id": "b1-02-jussive", "status": "ready" },
+        { "id": "b1-03-imperative", "status": "ready" },
+        { "id": "b1-04-forms-ii-iv", "status": "ready" },
+        { "id": "b1-05-forms-v-vi", "status": "ready" },
+        { "id": "b1-06-forms-vii-viii-x", "status": "ready" },
+        { "id": "b1-07-verbal-nouns", "status": "ready" },
+        { "id": "b1-08-participles", "status": "ready" },
+        { "id": "b1-09-kana-sisters", "status": "ready" },
+        { "id": "b1-10-inna-sisters", "status": "ready" },
+        { "id": "b1-11-relative-clauses", "status": "ready" },
+        { "id": "b1-12-comparatives", "status": "ready" },
+        { "id": "b1-13-numbers-11-up", "status": "ready" },
+        { "id": "b1-14-diptotes", "status": "ready" }
+      ]
+    },
+    {
+      "id": "b2",
+      "lessons": [
+        { "id": "b2-01-hamzated-verbs", "status": "ready" },
+        { "id": "b2-02-assimilated-verbs", "status": "ready" },
+        { "id": "b2-03-hollow-verbs", "status": "ready" },
+        { "id": "b2-04-defective-verbs", "status": "ready" },
+        { "id": "b2-05-doubled-verbs", "status": "ready" },
+        { "id": "b2-06-passive", "status": "ready" },
+        { "id": "b2-07-hal", "status": "ready" },
+        { "id": "b2-08-tamyiz", "status": "ready" },
+        { "id": "b2-09-adverbial-accusatives", "status": "ready" },
+        { "id": "b2-10-conditionals", "status": "ready" },
+        { "id": "b2-11-exception", "status": "ready" },
+        { "id": "b2-12-kada-sisters", "status": "ready" },
+        { "id": "b2-13-connectives", "status": "ready" }
+      ]
+    },
+    {
+      "id": "c1",
+      "lessons": [
+        { "id": "c1-01-irab-method", "status": "ready" },
+        { "id": "c1-02-implied-case", "status": "ready" },
+        { "id": "c1-03-five-nouns-five-verbs", "status": "ready" },
+        { "id": "c1-04-exclamation-praise-blame", "status": "ready" },
+        { "id": "c1-05-vocative", "status": "ready" },
+        { "id": "c1-06-emphasis", "status": "ready" },
+        { "id": "c1-07-tawabi", "status": "ready" },
+        { "id": "c1-08-rare-verb-forms", "status": "ready" },
+        { "id": "c1-09-intensive-diminutive", "status": "ready" },
+        { "id": "c1-10-advanced-conditionals", "status": "ready" }
+      ]
+    },
+    {
+      "id": "c2",
+      "lessons": [
+        { "id": "c2-01-balagha-intro", "status": "ready" },
+        { "id": "c2-02-word-order-restriction", "status": "ready" },
+        { "id": "c2-03-ellipsis-concision", "status": "ready" },
+        { "id": "c2-04-khabar-insha", "status": "ready" },
+        { "id": "c2-05-simile", "status": "ready" },
+        { "id": "c2-06-metaphor-metonymy", "status": "ready" },
+        { "id": "c2-07-badi", "status": "ready" },
+        { "id": "c2-08-classical-syntax-debates", "status": "ready" },
+        { "id": "c2-09-capstone-text", "status": "ready" }
+      ]
+    }
+  ]
+}

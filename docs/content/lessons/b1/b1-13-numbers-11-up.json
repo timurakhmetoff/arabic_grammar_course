@@ -1,0 +1,58 @@
+{
+  "id": "b1-13-numbers-11-up",
+  "level": "b1",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 34–35" },
+    { "ref": "ryding", "loc": "ch. 15" },
+    { "ref": "beeston", "loc": "Dual Number and Numerals" }
+  ],
+  "sections": [
+    {
+      "id": "teens",
+      "tables": [
+        {
+          "id": "nums",
+          "columns": [
+            { "key": "n", "type": "text" },
+            { "key": "m", "type": "ar" },
+            { "key": "f", "type": "ar" }
+          ],
+          "rows": [
+            { "m": "أَحَدَ عَشَرَ", "f": "إِحْدَى عَشْرَةَ" },
+            { "m": "اِثْنَا عَشَرَ", "f": "اِثْنَتَا عَشْرَةَ" },
+            { "m": "ثَلَاثَةَ عَشَرَ", "f": "ثَلَاثَ عَشْرَةَ" },
+            { "m": "عِشْرُونَ", "f": "عِشْرُونَ" },
+            { "m": "مِئَةٌ", "f": "مِئَةٌ" },
+            { "m": "أَلْفٌ", "f": "أَلْفٌ" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "فِي الْفَصْلِ أَحَدَ عَشَرَ طَالِبًا", "tl": "fi l-faṣli ʾaḥada ʿashara ṭāliban" },
+        { "id": "e2", "ar": "قَرَأْتُ خَمْسَةَ عَشَرَ كِتَابًا", "tl": "qaraʾtu khamsata ʿashara kitāban" },
+        { "id": "e3", "ar": "عُمْرُهَا ثَلَاثَ عَشْرَةَ سَنَةً", "tl": "ʿumruhā thalātha ʿashrata sanatan" },
+        { "id": "e4", "ar": "لِلسَّنَةِ اثْنَا عَشَرَ شَهْرًا", "tl": "li-s-sanati thnā ʿashara shahran" }
+      ]
+    },
+    {
+      "id": "tens-hundreds",
+      "examples": [
+        { "id": "e1", "ar": "فِي الْقَاعَةِ عِشْرُونَ طَالِبًا", "tl": "fi l-qāʿati ʿishrūna ṭāliban" },
+        { "id": "e2", "ar": "عُمْرُ أَبِي خَمْسٌ وَخَمْسُونَ سَنَةً", "tl": "ʿumru ʾabī khamsun wa-khamsūna sanatan" },
+        { "id": "e3", "ar": "دَفَعْتُ مِئَةَ دُولَارٍ", "tl": "dafaʿtu miʾata dūlārin" },
+        { "id": "e4", "ar": "فِي الْمَكْتَبَةِ أَلْفُ كِتَابٍ", "tl": "fi l-maktabati ʾalfu kitābin" },
+        { "id": "e5", "ar": "يَسْكُنُ فِي الْقَرْيَةِ ثَلَاثُمِئَةِ شَخْصٍ", "tl": "yaskunu fi l-qaryati thalāthumiʾati shakhṣin" }
+      ]
+    },
+    {
+      "id": "ordinals",
+      "examples": [
+        { "id": "e1", "ar": "هٰذَا دَرْسِي الْأَوَّلُ", "tl": "hādhā darsi l-ʾawwalu" },
+        { "id": "e2", "ar": "أَسْكُنُ فِي الطَّابِقِ الثَّالِثِ", "tl": "ʾaskunu fi ṭ-ṭābiqi th-thālithi" },
+        { "id": "e3", "ar": "هٰذِهِ زِيَارَتِي الثَّانِيَةُ لِلْمَغْرِبِ", "tl": "hādhihi ziyārati th-thāniyatu li-l-maghribi" },
+        { "id": "e4", "ar": "السَّاعَةُ الْآنَ الْعَاشِرَةُ", "tl": "as-sāʿatu l-ʾāna l-ʿāshiratu" },
+        { "id": "e5", "ar": "نَعِيشُ فِي الْقَرْنِ الْحَادِي وَالْعِشْرِينَ", "tl": "naʿīshu fi l-qarni l-ḥādī wa-l-ʿishrīna" }
+      ]
+    }
+  ]
+}

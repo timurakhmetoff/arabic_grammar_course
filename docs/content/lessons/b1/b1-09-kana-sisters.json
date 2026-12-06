@@ -1,0 +1,60 @@
+{
+  "id": "b1-09-kana-sisters",
+  "level": "b1",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 36" },
+    { "ref": "abuchacra", "loc": "ch. 26" },
+    { "ref": "beeston", "loc": "Modifications of the Thematic Sentence" }
+  ],
+  "sections": [
+    {
+      "id": "kana",
+      "tables": [
+        {
+          "id": "conj",
+          "columns": [
+            { "key": "pron", "type": "ar" },
+            { "key": "past", "type": "ar" },
+            { "key": "pres", "type": "ar" }
+          ],
+          "rows": [
+            { "pron": "أَنَا", "past": "كُنْتُ", "pres": "أَكُونُ" },
+            { "pron": "أَنْتَ", "past": "كُنْتَ", "pres": "تَكُونُ" },
+            { "pron": "هُوَ", "past": "كَانَ", "pres": "يَكُونُ" },
+            { "pron": "هِيَ", "past": "كَانَتْ", "pres": "تَكُونُ" },
+            { "pron": "نَحْنُ", "past": "كُنَّا", "pres": "نَكُونُ" },
+            { "pron": "أَنْتُمْ", "past": "كُنْتُمْ", "pres": "تَكُونُونَ" },
+            { "pron": "هُمْ", "past": "كَانُوا", "pres": "يَكُونُونَ" },
+            { "pron": "هُنَّ", "past": "كُنَّ", "pres": "يَكُنَّ" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "كَانَ الْجَوُّ بَارِدًا أَمْسِ", "tl": "kāna l-jawwu bāridan ʾamsi" },
+        { "id": "e2", "ar": "كُنْتُ طَالِبًا فِي الْقَاهِرَةِ", "tl": "kuntu ṭāliban fi l-qāhirati" },
+        { "id": "e3", "ar": "كَانَتِ الْمَدِينَةُ صَغِيرَةً", "tl": "kānati l-madīnatu ṣaghīratan" },
+        { "id": "e4", "ar": "سَيَكُونُ الِامْتِحَانُ سَهْلًا", "tl": "sayakūnu l-imtiḥānu sahlan" },
+        { "id": "e5", "ar": "لَمْ يَكُنِ الطَّرِيقُ طَوِيلًا", "tl": "lam yakuni ṭ-ṭarīqu ṭawīlan" }
+      ]
+    },
+    {
+      "id": "kana-verb",
+      "examples": [
+        { "id": "e1", "ar": "كُنْتُ أَدْرُسُ عِنْدَمَا اتَّصَلْتَ", "tl": "kuntu ʾadrusu ʿindama ttaṣalta" },
+        { "id": "e2", "ar": "كَانَ جَدِّي يَحْكِي لَنَا الْقِصَصَ", "tl": "kāna jaddī yaḥkī lana l-qiṣaṣa" },
+        { "id": "e3", "ar": "كُنَّا نَسْكُنُ فِي بَيْرُوتَ", "tl": "kunnā naskunu fī bayrūta" },
+        { "id": "e4", "ar": "كَانَ قَدْ خَرَجَ قَبْلَ وُصُولِي", "tl": "kāna qad kharaja qabla wuṣūlī" }
+      ]
+    },
+    {
+      "id": "sisters",
+      "examples": [
+        { "id": "e1", "ar": "أَصْبَحَ الْجَوُّ حَارًّا", "tl": "ʾaṣbaḥa l-jawwu ḥārran" },
+        { "id": "e2", "ar": "صَارَ أَخِي طَبِيبًا", "tl": "ṣāra ʾakhī ṭabīban" },
+        { "id": "e3", "ar": "مَا زَالَ الْمَطَرُ غَزِيرًا", "tl": "mā zāla l-maṭaru ghazīran" },
+        { "id": "e4", "ar": "ظَلَّ الْبَابُ مَفْتُوحًا طُولَ اللَّيْلِ", "tl": "ẓalla l-bābu maftūḥan ṭūla l-layli" },
+        { "id": "e5", "ar": "لَا يَزَالُ يَعْمَلُ هُنَاكَ", "tl": "lā yazālu yaʿmalu hunāka" }
+      ]
+    }
+  ]
+}

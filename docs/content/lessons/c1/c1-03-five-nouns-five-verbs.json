@@ -1,0 +1,58 @@
+{
+  "id": "c1-03-five-nouns-five-verbs",
+  "level": "c1",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 12" },
+    { "ref": "ryding", "loc": "ch. 8 §1.10" },
+    { "ref": "samy", "loc": "unit 32" }
+  ],
+  "sections": [
+    {
+      "id": "five-nouns",
+      "tables": [
+        {
+          "id": "forms",
+          "columns": [
+            { "key": "noun", "type": "ar" },
+            { "key": "nom", "type": "ar" },
+            { "key": "acc", "type": "ar" },
+            { "key": "gen", "type": "ar" }
+          ],
+          "rows": [
+            { "noun": "أَبٌ", "nom": "أَبُوكَ", "acc": "أَبَاكَ", "gen": "أَبِيكَ" },
+            { "noun": "أَخٌ", "nom": "أَخُوكَ", "acc": "أَخَاكَ", "gen": "أَخِيكَ" },
+            { "noun": "حَمٌ", "nom": "حَمُوكِ", "acc": "حَمَاكِ", "gen": "حَمِيكِ" },
+            { "noun": "فَمٌ", "nom": "فُوكَ", "acc": "فَاكَ", "gen": "فِيكَ" },
+            { "noun": "ذُو", "nom": "ذُو مَالٍ", "acc": "ذَا مَالٍ", "gen": "ذِي مَالٍ" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "جَاءَ أَبُوكَ", "tl": "jāʾa ʾabūka" },
+        { "id": "e2", "ar": "رَأَيْتُ أَخَاكَ فِي السُّوقِ", "tl": "raʾaytu ʾakhāka fi s-sūqi" },
+        { "id": "e3", "ar": "سَلَّمْتُ عَلَى أَبِيكَ", "tl": "sallamtu ʿalā ʾabīka" },
+        { "id": "e4", "ar": "هُوَ ذُو خِبْرَةٍ طَوِيلَةٍ", "tl": "huwa dhū khibratin ṭawīlatin" },
+        { "id": "e5", "ar": "اِسْتَشَرْتُ رَجُلًا ذَا عِلْمٍ", "tl": "istashartu rajulan dhā ʿilmin" }
+      ]
+    },
+    {
+      "id": "conditions",
+      "examples": [
+        { "id": "e1", "ar": "لِي أَخٌ وَاحِدٌ", "tl": "lī ʾakhun wāḥidun" },
+        { "id": "e2", "ar": "أَبِي فِي الْعَمَلِ", "tl": "ʾabī fi l-ʿamali" },
+        { "id": "e3", "ar": "فَتَحَ الطِّفْلُ فَاهُ", "tl": "fataḥa ṭ-ṭiflu fāhu" },
+        { "id": "e4", "ar": "قَالَ أَبُو بَكْرٍ", "tl": "qāla ʾabū bakrin" }
+      ]
+    },
+    {
+      "id": "five-verbs",
+      "examples": [
+        { "id": "e1", "ar": "الطُّلَّابُ يَدْرُسُونَ", "tl": "aṭ-ṭullābu yadrusūna" },
+        { "id": "e2", "ar": "لَنْ يَدْرُسُوا غَدًا", "tl": "lan yadrusū ghadan" },
+        { "id": "e3", "ar": "لِمَاذَا لَمْ تَحْضُرَا؟", "tl": "limādhā lam taḥḍurā?" },
+        { "id": "e4", "ar": "أَنْتِ تَعْمَلِينَ كَثِيرًا", "tl": "ʾanti taʿmalīna kathīran" },
+        { "id": "e5", "ar": "يَجِبُ أَنْ تَعْمَلِي أَقَلَّ", "tl": "yajibu ʾan taʿmalī ʾaqalla" }
+      ]
+    }
+  ]
+}

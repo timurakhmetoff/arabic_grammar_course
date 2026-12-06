@@ -1,0 +1,59 @@
+{
+  "id": "b2-04-defective-verbs",
+  "level": "b2",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 33" },
+    { "ref": "ryding", "loc": "ch. 22 §7" },
+    { "ref": "samy", "loc": "unit 48" }
+  ],
+  "sections": [
+    {
+      "id": "past",
+      "tables": [
+        {
+          "id": "types",
+          "columns": [
+            { "key": "type", "type": "text" },
+            { "key": "he", "type": "ar" },
+            { "key": "i", "type": "ar" },
+            { "key": "they", "type": "ar" },
+            { "key": "pres", "type": "ar" },
+            { "key": "jus", "type": "ar" }
+          ],
+          "rows": [
+            { "he": "دَعَا", "i": "دَعَوْتُ", "they": "دَعَوْا", "pres": "يَدْعُو", "jus": "لَمْ يَدْعُ" },
+            { "he": "رَمَى", "i": "رَمَيْتُ", "they": "رَمَوْا", "pres": "يَرْمِي", "jus": "لَمْ يَرْمِ" },
+            { "he": "نَسِيَ", "i": "نَسِيتُ", "they": "نَسُوا", "pres": "يَنْسَى", "jus": "لَمْ يَنْسَ" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "دَعَوْتُ أَصْدِقَائِي إِلَى الْعَشَاءِ", "tl": "daʿawtu ʾaṣdiqāʾī ʾila l-ʿashāʾi" },
+        { "id": "e2", "ar": "رَمَى الْوَلَدُ الْكُرَةَ", "tl": "rama l-waladu l-kurata" },
+        { "id": "e3", "ar": "نَسِيتُ مَوْعِدِي مَعَ الطَّبِيبِ", "tl": "nasītu mawʿidī maʿa ṭ-ṭabībi" },
+        { "id": "e4", "ar": "لَقِيتُهُ فِي الطَّرِيقِ", "tl": "laqītuhu fi ṭ-ṭarīqi" },
+        { "id": "e5", "ar": "مَشَوْا عَلَى الشَّاطِئِ سَاعَةً", "tl": "mashaw ʿala sh-shāṭiʾi sāʿatan" }
+      ]
+    },
+    {
+      "id": "moods",
+      "examples": [
+        { "id": "e1", "ar": "يَدْعُونَا جَارُنَا كُلَّ عِيدٍ", "tl": "yadʿūnā jārunā kulla ʿīdin" },
+        { "id": "e2", "ar": "أُرِيدُ أَنْ أَنْسَى", "tl": "ʾurīdu ʾan ʾansā" },
+        { "id": "e3", "ar": "لَمْ يَدْعُنِي أَحَدٌ", "tl": "lam yadʿunī ʾaḥadun" },
+        { "id": "e4", "ar": "لَا تَرْمِ الْأَوْرَاقَ فِي الشَّارِعِ", "tl": "lā tarmi l-ʾawrāqa fi sh-shāriʿi" },
+        { "id": "e5", "ar": "لَنْ يَمْشِيَ وَحْدَهُ", "tl": "lan yamshiya waḥdahu" }
+      ]
+    },
+    {
+      "id": "derived",
+      "examples": [
+        { "id": "e1", "ar": "أَعْطَيْتُهُ الْكِتَابَ", "tl": "ʾaʿṭaytuhu l-kitāba" },
+        { "id": "e2", "ar": "اِنْتَهَى الْفَصْلُ الدِّرَاسِيُّ", "tl": "intaha l-faṣlu d-dirāsiyyu" },
+        { "id": "e3", "ar": "اِشْتَرَيْنَا بَيْتًا جَدِيدًا", "tl": "ishtaraynā baytan jadīdan" },
+        { "id": "e4", "ar": "أَتَمَنَّى لَكَ النَّجَاحَ", "tl": "ʾatamannā laka n-najāḥa" },
+        { "id": "e5", "ar": "يَبْقَى الْأَمَلُ دَائِمًا", "tl": "yabqa l-ʾamalu dāʾiman" }
+      ]
+    }
+  ]
+}

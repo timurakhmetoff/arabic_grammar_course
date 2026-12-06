@@ -1,0 +1,60 @@
+{
+  "id": "c1-01-irab-method",
+  "level": "c1",
+  "sources": [
+    { "ref": "samy", "loc": "units 3, 9–11" },
+    { "ref": "ryding", "loc": "ch. 7 §5, App. II" },
+    { "ref": "abuchacra", "loc": "ch. 22" }
+  ],
+  "sections": [
+    {
+      "id": "terms",
+      "tables": [
+        {
+          "id": "glossary",
+          "columns": [
+            { "key": "ar", "type": "ar" },
+            { "key": "tl", "type": "tl" },
+            { "key": "en", "type": "text" }
+          ],
+          "rows": [
+            { "ar": "مَرْفُوعٌ", "tl": "marfūʿ" },
+            { "ar": "مَنْصُوبٌ", "tl": "manṣūb" },
+            { "ar": "مَجْرُورٌ", "tl": "majrūr" },
+            { "ar": "مَجْزُومٌ", "tl": "majzūm" },
+            { "ar": "مُعْرَبٌ", "tl": "muʿrab" },
+            { "ar": "مَبْنِيٌّ", "tl": "mabnī" },
+            { "ar": "عَلَامَةُ الْإِعْرَابِ", "tl": "ʿalāmat al-iʿrāb" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "الْعِلْمُ نَافِعٌ", "tl": "al-ʿilmu nāfiʿun" },
+        { "id": "e2", "ar": "كَتَبَ الطَّالِبُ الدَّرْسَ", "tl": "kataba ṭ-ṭālibu d-darsa" },
+        { "id": "e3", "ar": "ذَهَبْتُ إِلَى الْمَدْرَسَةِ", "tl": "dhahabtu ʾila l-madrasati" },
+        { "id": "e4", "ar": "لَمْ يَحْضُرِ الْمُدِيرُ", "tl": "lam yaḥḍuri l-mudīru" },
+        { "id": "e5", "ar": "إِنَّ الصِّدْقَ فَضِيلَةٌ", "tl": "ʾinna ṣ-ṣidqa faḍīlatun" }
+      ]
+    },
+    {
+      "id": "mabni",
+      "examples": [
+        { "id": "e1", "ar": "هٰذَا كِتَابٌ", "tl": "hādhā kitābun" },
+        { "id": "e2", "ar": "هُوَ طَبِيبٌ", "tl": "huwa ṭabībun" },
+        { "id": "e3", "ar": "جَاءَ الَّذِي نَجَحَ", "tl": "jāʾa lladhī najaḥa" },
+        { "id": "e4", "ar": "اُكْتُبِ الدَّرْسَ", "tl": "ʾuktubi d-darsa" },
+        { "id": "e5", "ar": "الطَّالِبَاتُ يَدْرُسْنَ", "tl": "aṭ-ṭālibātu yadrusna" }
+      ]
+    },
+    {
+      "id": "substitute-signs",
+      "examples": [
+        { "id": "e1", "ar": "نَجَحَ الطَّالِبَانِ", "tl": "najaḥa ṭ-ṭālibāni" },
+        { "id": "e2", "ar": "رَأَيْتُ الْمُهَنْدِسِينَ", "tl": "raʾaytu l-muhandisīna" },
+        { "id": "e3", "ar": "شَكَرْتُ الطَّالِبَاتِ", "tl": "shakartu ṭ-ṭālibāti" },
+        { "id": "e4", "ar": "مَرَرْتُ بِأَحْمَدَ", "tl": "marartu bi-ʾaḥmada" },
+        { "id": "e5", "ar": "الطُّلَّابُ يَكْتُبُونَ", "tl": "aṭ-ṭullābu yaktubūna" }
+      ]
+    }
+  ]
+}

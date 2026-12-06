@@ -1,0 +1,40 @@
+{
+  "id": "b2-01-hamzated-verbs",
+  "level": "b2",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 20, 30" },
+    { "ref": "ryding", "loc": "ch. 22 §4" },
+    { "ref": "samy", "loc": "unit 48" }
+  ],
+  "sections": [
+    {
+      "id": "initial",
+      "examples": [
+        { "id": "e1", "ar": "آخُذُ الْحَافِلَةَ كُلَّ يَوْمٍ", "tl": "ʾākhudhu l-ḥāfilata kulla yawmin" },
+        { "id": "e2", "ar": "أَكَلْنَا فِي مَطْعَمٍ لُبْنَانِيٍّ", "tl": "ʾakalnā fī maṭʿamin lubnāniyyin" },
+        { "id": "e3", "ar": "خُذِ الدَّوَاءَ بَعْدَ الْأَكْلِ", "tl": "khudhi d-dawāʾa baʿda l-ʾakli" },
+        { "id": "e4", "ar": "كُلُوا وَاشْرَبُوا", "tl": "kulū wa-shrabū" },
+        { "id": "e5", "ar": "آمُلُ أَنْ أَرَاكَ قَرِيبًا", "tl": "ʾāmulu ʾan ʾarāka qarīban" }
+      ]
+    },
+    {
+      "id": "medial",
+      "examples": [
+        { "id": "e1", "ar": "سَأَلَنِي عَنْ عُنْوَانِكَ", "tl": "saʾalanī ʿan ʿunwānika" },
+        { "id": "e2", "ar": "اِسْأَلِ الْمُعَلِّمَ", "tl": "isʾali l-muʿallima" },
+        { "id": "e3", "ar": "يَسْأَلُ الْأَطْفَالُ أَسْئِلَةً كَثِيرَةً", "tl": "yasʾalu l-ʾaṭfālu ʾasʾilatan kathīratan" },
+        { "id": "e4", "ar": "سَئِمْتُ مِنَ الِانْتِظَارِ", "tl": "saʾimtu mina l-intiẓāri" }
+      ]
+    },
+    {
+      "id": "final",
+      "examples": [
+        { "id": "e1", "ar": "قَرَأْتُ الْجَرِيدَةَ صَبَاحًا", "tl": "qaraʾtu l-jarīdata ṣabāḥan" },
+        { "id": "e2", "ar": "الطُّلَّابُ يَقْرَؤُونَ بِصَوْتٍ عَالٍ", "tl": "aṭ-ṭullābu yaqraʾūna bi-ṣawtin ʿālin" },
+        { "id": "e3", "ar": "بَدَأَ الدَّرْسُ فِي الْمَوْعِدِ", "tl": "badaʾa d-darsu fi l-mawʿidi" },
+        { "id": "e4", "ar": "لَمْ يَبْدَأِ الْفِيلْمُ بَعْدُ", "tl": "lam yabdaʾi l-fīlmu baʿdu" },
+        { "id": "e5", "ar": "هَلْ قَرَأْتِ رِسَالَتِي؟", "tl": "hal qaraʾti risālatī?" }
+      ]
+    }
+  ]
+}

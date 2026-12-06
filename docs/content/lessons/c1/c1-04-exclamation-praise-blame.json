@@ -1,0 +1,40 @@
+{
+  "id": "c1-04-exclamation-praise-blame",
+  "level": "c1",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 37" },
+    { "ref": "ryding", "loc": "ch. 25 §9" },
+    { "ref": "beeston", "loc": "Queries, Commands and Exclamations" }
+  ],
+  "sections": [
+    {
+      "id": "ma-afala",
+      "examples": [
+        { "id": "e1", "ar": "مَا أَجْمَلَ السَّمَاءَ!", "tl": "mā ʾajmala s-samāʾa!" },
+        { "id": "e2", "ar": "مَا أَطْيَبَ هٰذَا الطَّعَامَ!", "tl": "mā ʾaṭyaba hādha ṭ-ṭaʿāma!" },
+        { "id": "e3", "ar": "مَا أَكْرَمَكَ!", "tl": "mā ʾakramaka!" },
+        { "id": "e4", "ar": "مَا أَشَدَّ الْبَرْدَ اللَّيْلَةَ!", "tl": "mā ʾashadda l-barda l-laylata!" },
+        { "id": "e5", "ar": "مَا أَحْسَنَ أَنْ يَصْدُقَ الْمَرْءُ!", "tl": "mā ʾaḥsana ʾan yaṣduqa l-marʾu!" }
+      ]
+    },
+    {
+      "id": "afil-bihi",
+      "examples": [
+        { "id": "e1", "ar": "أَجْمِلْ بِالسَّمَاءِ!", "tl": "ʾajmil bi-s-samāʾi!" },
+        { "id": "e2", "ar": "أَكْرِمْ بِهِ صَدِيقًا!", "tl": "ʾakrim bihi ṣadīqan!" },
+        { "id": "e3", "ar": "أَسْمِعْ بِهِمْ وَأَبْصِرْ!", "tl": "ʾasmiʿ bihim wa-ʾabṣir!" },
+        { "id": "e4", "ar": "أَحْسِنْ بِالصِّدْقِ!", "tl": "ʾaḥsin bi-ṣ-ṣidqi!" }
+      ]
+    },
+    {
+      "id": "nima-bisa",
+      "examples": [
+        { "id": "e1", "ar": "نِعْمَ الصَّدِيقُ الْكِتَابُ", "tl": "niʿma ṣ-ṣadīqu l-kitābu" },
+        { "id": "e2", "ar": "بِئْسَ الْخُلُقُ الْكَذِبُ", "tl": "biʾsa l-khuluqu l-kadhibu" },
+        { "id": "e3", "ar": "نِعْمَتِ الْأُمُّ فَاطِمَةُ", "tl": "niʿmati l-ʾummu fāṭimatu" },
+        { "id": "e4", "ar": "حَبَّذَا الْعِلْمُ", "tl": "ḥabbadha l-ʿilmu" },
+        { "id": "e5", "ar": "لَا حَبَّذَا الْكَسَلُ", "tl": "lā ḥabbadha l-kasalu" }
+      ]
+    }
+  ]
+}

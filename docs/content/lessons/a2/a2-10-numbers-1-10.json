@@ -1,0 +1,61 @@
+{
+  "id": "a2-10-numbers-1-10",
+  "level": "a2",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 34" },
+    { "ref": "ryding", "loc": "ch. 15 §1" },
+    { "ref": "samy", "loc": "unit 17" }
+  ],
+  "sections": [
+    {
+      "id": "one-two",
+      "tables": [
+        {
+          "id": "nums",
+          "columns": [
+            { "key": "n", "type": "text" },
+            { "key": "m", "type": "ar" },
+            { "key": "f", "type": "ar" }
+          ],
+          "rows": [
+            { "m": "وَاحِدٌ", "f": "وَاحِدَةٌ" },
+            { "m": "اِثْنَانِ", "f": "اِثْنَتَانِ" },
+            { "m": "ثَلَاثَةٌ", "f": "ثَلَاثٌ" },
+            { "m": "أَرْبَعَةٌ", "f": "أَرْبَعٌ" },
+            { "m": "خَمْسَةٌ", "f": "خَمْسٌ" },
+            { "m": "سِتَّةٌ", "f": "سِتٌّ" },
+            { "m": "سَبْعَةٌ", "f": "سَبْعٌ" },
+            { "m": "ثَمَانِيَةٌ", "f": "ثَمَانٍ" },
+            { "m": "تِسْعَةٌ", "f": "تِسْعٌ" },
+            { "m": "عَشَرَةٌ", "f": "عَشْرٌ" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "عِنْدِي أَخٌ وَاحِدٌ", "tl": "ʿindī ʾakhun wāḥidun" },
+        { "id": "e2", "ar": "لَهَا بِنْتٌ وَاحِدَةٌ", "tl": "lahā bintun wāḥidatun" },
+        { "id": "e3", "ar": "اِشْتَرَيْتُ كِتَابَيْنِ", "tl": "ishtaraytu kitābayni" },
+        { "id": "e4", "ar": "فِي الْفَصْلِ طَالِبَتَانِ اثْنَتَانِ فَقَطْ", "tl": "fi l-faṣli ṭālibatāni thnatāni faqaṭ" }
+      ]
+    },
+    {
+      "id": "three-ten",
+      "examples": [
+        { "id": "e1", "ar": "عِنْدِي ثَلَاثَةُ إِخْوَةٍ", "tl": "ʿindī thalāthatu ʾikhwatin" },
+        { "id": "e2", "ar": "فِي الْبَيْتِ أَرْبَعُ غُرَفٍ", "tl": "fi l-bayti ʾarbaʿu ghurafin" },
+        { "id": "e3", "ar": "دَرَسْتُ خَمْسَ سَنَوَاتٍ فِي لَنْدَنَ", "tl": "darastu khamsa sanawātin fī landana" },
+        { "id": "e4", "ar": "قَرَأْتُ سَبْعَةَ كُتُبٍ", "tl": "qaraʾtu sabʿata kutubin" },
+        { "id": "e5", "ar": "اِنْتَظَرْتُ عَشْرَ دَقَائِقَ", "tl": "intaẓartu ʿashra daqāʾiqa" }
+      ]
+    },
+    {
+      "id": "definite",
+      "examples": [
+        { "id": "e1", "ar": "قَرَأْتُ الْكُتُبَ الثَّلَاثَةَ", "tl": "qaraʾtu l-kutuba th-thalāthata" },
+        { "id": "e2", "ar": "نَجَحَتِ الطَّالِبَاتُ الْخَمْسُ", "tl": "najaḥati ṭ-ṭālibātu l-khamsu" },
+        { "id": "e3", "ar": "عِنْدِي ثَلَاثُ سَيَّارَاتٍ جَدِيدَةٍ", "tl": "ʿindī thalāthu sayyārātin jadīdatin" },
+        { "id": "e4", "ar": "زُرْنَا أَرْبَعَ مُدُنٍ عَرَبِيَّةٍ", "tl": "zurnā ʾarbaʿa mudunin ʿarabiyyatin" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Word endings: tanwīn, tāʾ marbūṭa, alif maqṣūra",
+  "summary": "Three endings you will see on almost every line: the -n of tanwīn that marks a word as indefinite, the feminine tāʾ marbūṭa, and the final ā written with a dotless yāʾ.",
+  "intro": "Arabic has no separate word for “a / an”. Instead, an indefinite noun is marked by its **ending**. Endings also carry gender and, as you will learn later, the grammatical role of the word in the sentence (its **case**). This lesson teaches you to read the three most common word-final features.",
+  "sections": {
+    "tanwin": {
+      "title": "Tanwīn: the indefinite ending -n",
+      "body": "**Tanwīn** (“nunation”) means adding the sound *-n* after the final short vowel. It is written by **doubling the vowel sign**: ـٌ *-un*, ـً *-an*, ـٍ *-in*. A noun with tanwīn is indefinite: كِتَابٌ means “**a** book”.\n\nWhich of the three you see depends on the word's case, the topic of a later lesson. For now, just remember the spelling rule: *-an* is normally written with an extra alif after the letter (كِتَابًا), except after ة and ـاء.",
+      "tables": {
+        "three": {
+          "headers": { "word": "Form", "tl": "Sound", "sign": "Sign", "use": "Typical use (case)" },
+          "rows": [
+            { "sign": "double ḍamma", "use": "Subject or predicate (nominative)" },
+            { "sign": "double fatḥa + alif", "use": "Object of a verb (accusative)" },
+            { "sign": "double kasra", "use": "After a preposition (genitive)" }
+          ]
+        }
+      },
+      "after": "> Tanwīn and the definite article never occur together: a word is either definite (“the”) or it has tanwīn (“a”). Compare examples 1 and 4.",
+      "examples": {
+        "e1": { "tr": "This is a book.", "note": "كِتَابٌ ends in *-un*: indefinite, “a book”. As the predicate of the sentence it is in the nominative." },
+        "e2": { "tr": "I saw a book.", "note": "كِتَابًا ends in *-an*, written with an extra silent alif. Here the book is the object of the verb “saw”." },
+        "e3": { "tr": "The picture is in a book.", "note": "After the preposition فِي the noun ends in *-in*: كِتَابٍ. The subject الصُّورَةُ is definite, so it has a single ḍamma and no tanwīn." },
+        "e4": { "tr": "The book is new.", "note": "With the article, الْكِتَابُ takes a single vowel (*-u*) and no *-n*. The predicate جَدِيدٌ is indefinite and keeps its tanwīn." },
+        "e5": { "tr": "I have a car.", "note": "Tanwīn on ة: سَيَّارَةٌ *sayyāratun*. After ة, *-an* is written without the extra alif (سَيَّارَةً)." }
+      }
+    },
+    "ta-marbuta": {
+      "title": "Tāʾ marbūṭa: the feminine ending",
+      "body": "**ة** (*tāʾ marbūṭa*, “tied t”) looks like a hāʾ with the two dots of a tāʾ. It appears only at the end of a word, and in most nouns and adjectives it marks the **feminine** (Lesson 6).\n\nIts pronunciation depends on what follows:\n\n- with a following vowel, it is a *t*: مَدِينَةٌ *madīnatun*;\n- at a pause (end of a phrase) it is just *-a*: *madīna*.\n\nWhen anything is attached after it, such as a pronoun ending, it is written as an ordinary ت (Lesson 11).",
+      "examples": {
+        "e1": { "tr": "A big city.", "note": "Both words end in ة with tanwīn: *madīnatun kabīratun*. The adjective is feminine because the noun is." },
+        "e2": { "tr": "The (female) teacher is in the school.", "note": "مُعَلِّمٌ is a male teacher; adding ة gives مُعَلِّمَةٌ, a female teacher. مَدْرَسَةٌ is simply a feminine noun." },
+        "e3": { "tr": "Samīr's car is new.", "note": "In سَيَّارَةُ سَمِيرٍ the *t* of ة is clearly pronounced because a vowel follows: *sayyāratu samīrin*." },
+        "e4": { "tr": "This is a room.", "note": "At the end of an utterance you would say *ghurfa*, dropping the ending; in fully vowelled reading you say *ghurfatun*." },
+        "e5": { "tr": "Fāṭima is a student.", "note": "Female names often end in ة. Names like فَاطِمَةُ take no tanwīn; a later lesson explains why." }
+      }
+    },
+    "alif-maqsura": {
+      "title": "Alif maqṣūra: final ā written with ى",
+      "body": "At the end of some words a long *ā* is written not with alif but with a **dotless yāʾ**: ى, called **alif maqṣūra**. It sounds exactly like a final alif. The letter before it carries a fatḥa, and ى itself carries no sign.\n\nDo not confuse ى (no dots, *ā*) with ي (two dots below, *y* or *ī*). Some printing styles, especially in Egypt, leave the dots off final ي too, so context helps.",
+      "examples": {
+        "e1": { "tr": "Muṣṭafā is a doctor.", "note": "مُصْطَفَى ends in *ā*, written with ى after a fatḥa." },
+        "e2": { "tr": "He went to school.", "note": "The very common preposition إِلَى “to” ends in alif maqṣūra: *ʾilā*." },
+        "e3": { "tr": "The book is on the table.", "note": "عَلَى “on” likewise: *ʿalā*. Before the article its long ā is shortened in speech: *ʿala ṭ-ṭāwilati*." },
+        "e4": { "tr": "Laylā is at home.", "note": "Female names in *-ā* such as لَيْلَى and سَلْمَى use alif maqṣūra." },
+        "e5": { "tr": "This is a big hospital.", "note": "مُسْتَشْفًى: when such a noun is indefinite, tanwīn *-an* goes on the letter before ى: *mustashfan*." }
+      }
+    }
+  },
+  "takeaways": [
+    "Tanwīn (doubled vowel sign, -un / -an / -in) marks an indefinite noun: “a…”.",
+    "A word has either the article or tanwīn, never both.",
+    "ة (tāʾ marbūṭa) usually marks the feminine; it is pronounced -at before a vowel and -a at a pause.",
+    "ى (alif maqṣūra) is a final long ā, written like a yāʾ without dots."
+  ]
+}

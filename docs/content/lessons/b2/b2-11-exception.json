@@ -1,0 +1,39 @@
+{
+  "id": "b2-11-exception",
+  "level": "b2",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 36" },
+    { "ref": "ryding", "loc": "ch. 37 §3" },
+    { "ref": "beeston", "loc": "Negatives" }
+  ],
+  "sections": [
+    {
+      "id": "illa",
+      "examples": [
+        { "id": "e1", "ar": "حَضَرَ الطُّلَّابُ إِلَّا طَالِبًا وَاحِدًا", "tl": "ḥaḍara ṭ-ṭullābu ʾillā ṭāliban wāḥidan" },
+        { "id": "e2", "ar": "مَا حَضَرَ إِلَّا طَالِبٌ وَاحِدٌ", "tl": "mā ḥaḍara ʾillā ṭālibun wāḥidun" },
+        { "id": "e3", "ar": "مَا رَأَيْتُ إِلَّا زَيْدًا", "tl": "mā raʾaytu ʾillā zaydan" },
+        { "id": "e4", "ar": "لَا أَشْرَبُ إِلَّا الْمَاءَ", "tl": "lā ʾashrabu ʾilla l-māʾa" },
+        { "id": "e5", "ar": "لَا إِلٰهَ إِلَّا اللّٰهُ", "tl": "lā ʾilāha ʾilla llāhu" }
+      ]
+    },
+    {
+      "id": "ghayr",
+      "examples": [
+        { "id": "e1", "ar": "حَضَرَ الطُّلَّابُ غَيْرَ طَالِبٍ وَاحِدٍ", "tl": "ḥaḍara ṭ-ṭullābu ghayra ṭālibin wāḥidin" },
+        { "id": "e2", "ar": "لَا أَعْرِفُ أَحَدًا هُنَا سِوَاكَ", "tl": "lā ʾaʿrifu ʾaḥadan hunā siwāka" },
+        { "id": "e3", "ar": "مَا عِنْدِي غَيْرُ هٰذَا", "tl": "mā ʿindī ghayru hādhā" },
+        { "id": "e4", "ar": "نَجَحَ الْجَمِيعُ مَا عَدَا اثْنَيْنِ", "tl": "najaḥa l-jamīʿu mā ʿada thnayni" }
+      ]
+    },
+    {
+      "id": "restriction",
+      "examples": [
+        { "id": "e1", "ar": "مَا أَنَا إِلَّا طَالِبٌ", "tl": "mā ʾanā ʾillā ṭālibun" },
+        { "id": "e2", "ar": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ", "tl": "ʾinnama l-ʾaʿmālu bi-n-niyyāti" },
+        { "id": "e3", "ar": "مَا هٰذَا إِلَّا حُلْمٌ", "tl": "mā hādhā ʾillā ḥulmun" },
+        { "id": "e4", "ar": "لَيْسَ لِي صَدِيقٌ إِلَّا أَنْتَ", "tl": "laysa lī ṣadīqun ʾillā ʾanta" }
+      ]
+    }
+  ]
+}

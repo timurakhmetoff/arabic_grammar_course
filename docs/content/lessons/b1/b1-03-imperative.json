@@ -1,0 +1,59 @@
+{
+  "id": "b1-03-imperative",
+  "level": "b1",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 35 §2" },
+    { "ref": "abuchacra", "loc": "ch. 28" },
+    { "ref": "samy", "loc": "unit 32" }
+  ],
+  "sections": [
+    {
+      "id": "formation",
+      "tables": [
+        {
+          "id": "forms",
+          "columns": [
+            { "key": "who", "type": "text" },
+            { "key": "u", "type": "ar" },
+            { "key": "i", "type": "ar" },
+            { "key": "a", "type": "ar" }
+          ],
+          "rows": [
+            { "u": "اُكْتُبْ", "i": "اِجْلِسْ", "a": "اِفْتَحْ" },
+            { "u": "اُكْتُبِي", "i": "اِجْلِسِي", "a": "اِفْتَحِي" },
+            { "u": "اُكْتُبُوا", "i": "اِجْلِسُوا", "a": "اِفْتَحُوا" },
+            { "u": "اُكْتُبْنَ", "i": "اِجْلِسْنَ", "a": "اِفْتَحْنَ" },
+            { "u": "اُكْتُبَا", "i": "اِجْلِسَا", "a": "اِفْتَحَا" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "اُكْتُبِ اسْمَكَ هُنَا", "tl": "ʾuktubi smaka hunā" },
+        { "id": "e2", "ar": "اُدْخُلُوا، مِنْ فَضْلِكُمْ", "tl": "ʾudkhulū, min faḍlikum" },
+        { "id": "e3", "ar": "اِجْلِسِي بِجَانِبِي", "tl": "ijlisī bi-jānibī" },
+        { "id": "e4", "ar": "اِفْتَحِ الْبَابَ", "tl": "iftaḥi l-bāba" },
+        { "id": "e5", "ar": "اِسْمَعَا جَيِّدًا", "tl": "ismaʿā jayyidan" }
+      ]
+    },
+    {
+      "id": "short",
+      "examples": [
+        { "id": "e1", "ar": "خُذْ هٰذَا الْكِتَابَ", "tl": "khudh hādha l-kitāba" },
+        { "id": "e2", "ar": "كُلْ جَيِّدًا", "tl": "kul jayyidan" },
+        { "id": "e3", "ar": "قُلِ الْحَقَّ", "tl": "quli l-ḥaqqa" },
+        { "id": "e4", "ar": "تَعَالَ إِلَى هُنَا", "tl": "taʿāla ʾilā hunā" },
+        { "id": "e5", "ar": "أَغْلِقِ النَّافِذَةَ", "tl": "ʾaghliqi n-nāfidhata" }
+      ]
+    },
+    {
+      "id": "negative-polite",
+      "examples": [
+        { "id": "e1", "ar": "لَا تَتَأَخَّرْ", "tl": "lā tataʾakhkhar" },
+        { "id": "e2", "ar": "مِنْ فَضْلِكَ، أَعْطِنِي الْمِلْحَ", "tl": "min faḍlika, ʾaʿṭini l-milḥa" },
+        { "id": "e3", "ar": "لَوْ سَمَحْتِ، اِفْتَحِي النَّافِذَةَ", "tl": "law samaḥti, iftaḥi n-nāfidhata" },
+        { "id": "e4", "ar": "لَا تَقْلَقِي، كُلُّ شَيْءٍ بِخَيْرٍ", "tl": "lā taqlaqī, kullu shayʾin bi-khayrin" },
+        { "id": "e5", "ar": "رَجَاءً، لَا تُدَخِّنُوا هُنَا", "tl": "rajāʾan, lā tudakhkhinū hunā" }
+      ]
+    }
+  ]
+}

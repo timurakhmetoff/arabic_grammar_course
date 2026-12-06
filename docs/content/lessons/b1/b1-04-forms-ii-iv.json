@@ -1,0 +1,58 @@
+{
+  "id": "b1-04-forms-ii-iv",
+  "level": "b1",
+  "sources": [
+    { "ref": "samy", "loc": "units 33, 35–37" },
+    { "ref": "ryding", "loc": "ch. 20, 23–25" },
+    { "ref": "abuchacra", "loc": "ch. 18" }
+  ],
+  "sections": [
+    {
+      "id": "form-ii",
+      "tables": [
+        {
+          "id": "overview",
+          "columns": [
+            { "key": "form", "type": "text" },
+            { "key": "past", "type": "ar" },
+            { "key": "pres", "type": "ar" },
+            { "key": "masdar", "type": "ar" },
+            { "key": "sense", "type": "text" }
+          ],
+          "rows": [
+            { "past": "فَعَّلَ", "pres": "يُفَعِّلُ", "masdar": "تَفْعِيلٌ" },
+            { "past": "فَاعَلَ", "pres": "يُفَاعِلُ", "masdar": "مُفَاعَلَةٌ" },
+            { "past": "أَفْعَلَ", "pres": "يُفْعِلُ", "masdar": "إِفْعَالٌ" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "دَرَّسَ الْأُسْتَاذُ الْعَرَبِيَّةَ سَنَوَاتٍ", "tl": "darrasa l-ʾustādhu l-ʿarabiyyata sanawātin" },
+        { "id": "e2", "ar": "عَلَّمَتْنِي أُمِّي الطَّبْخَ", "tl": "ʿallamatnī ʾummi ṭ-ṭabkha" },
+        { "id": "e3", "ar": "يُنَظِّفُ الْعُمَّالُ الشَّوَارِعَ كُلَّ صَبَاحٍ", "tl": "yunaẓẓifu l-ʿummālu sh-shawāriʿa kulla ṣabāḥin" },
+        { "id": "e4", "ar": "كَسَّرَ الطِّفْلُ أَلْعَابَهُ", "tl": "kassara ṭ-ṭiflu ʾalʿābahu" },
+        { "id": "e5", "ar": "سَنُغَيِّرُ الْخُطَّةَ", "tl": "sanughayyiru l-khuṭṭata" }
+      ]
+    },
+    {
+      "id": "form-iii",
+      "examples": [
+        { "id": "e1", "ar": "سَاعَدَنِي جَارِي فِي نَقْلِ الْأَثَاثِ", "tl": "sāʿadanī jārī fī naqli l-ʾathāthi" },
+        { "id": "e2", "ar": "قَابَلْتُ الْمُدِيرَ أَمْسِ", "tl": "qābaltu l-mudīra ʾamsi" },
+        { "id": "e3", "ar": "يُشَاهِدُ الْأَطْفَالُ التِّلْفَازَ", "tl": "yushāhidu l-ʾaṭfālu t-tilfāza" },
+        { "id": "e4", "ar": "نُحَاوِلُ أَنْ نَفْهَمَ الْمُشْكِلَةَ", "tl": "nuḥāwilu ʾan nafhama l-mushkilata" },
+        { "id": "e5", "ar": "سَافَرَتْ أُخْتِي إِلَى تُونِسَ", "tl": "sāfarat ʾukhtī ʾilā tūnisa" }
+      ]
+    },
+    {
+      "id": "form-iv",
+      "examples": [
+        { "id": "e1", "ar": "أَرْسَلْتُ رِسَالَةً إِلَى صَدِيقِي", "tl": "ʾarsaltu risālatan ʾilā ṣadīqī" },
+        { "id": "e2", "ar": "أَخْرَجَ الْمُعَلِّمُ الطَّالِبَ مِنَ الْفَصْلِ", "tl": "ʾakhraja l-muʿallimu ṭ-ṭāliba mina l-faṣli" },
+        { "id": "e3", "ar": "أَكْمَلْنَا الْعَمَلَ فِي الْوَقْتِ", "tl": "ʾakmalna l-ʿamala fi l-waqti" },
+        { "id": "e4", "ar": "تُعْلِنُ الْحُكُومَةُ النَّتَائِجَ غَدًا", "tl": "tuʿlinu l-ḥukūmatu n-natāʾija ghadan" },
+        { "id": "e5", "ar": "أَحْضِرْ مَعَكَ جَوَازَ السَّفَرِ", "tl": "ʾaḥḍir maʿaka jawāza s-safari" }
+      ]
+    }
+  ]
+}

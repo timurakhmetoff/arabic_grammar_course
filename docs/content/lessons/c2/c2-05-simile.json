@@ -1,0 +1,34 @@
+{
+  "id": "c2-05-simile",
+  "level": "c2",
+  "sources": [],
+  "sections": [
+    {
+      "id": "parts",
+      "examples": [
+        { "id": "e1", "ar": "الْعِلْمُ كَالنُّورِ فِي الْهِدَايَةِ", "tl": "al-ʿilmu ka-n-nūri fi l-hidāyati" },
+        { "id": "e2", "ar": "وَجْهُهُ كَالْبَدْرِ", "tl": "wajhuhu ka-l-badri" },
+        { "id": "e3", "ar": "أَنْتَ كَالْأَسَدِ شَجَاعَةً", "tl": "ʾanta ka-l-ʾasadi shajāʿatan" },
+        { "id": "e4", "ar": "كَأَنَّ الطَّالِبَاتِ زُهُورٌ فِي حَدِيقَةٍ", "tl": "kaʾanna ṭ-ṭālibāti zuhūrun fī ḥadīqatin" }
+      ]
+    },
+    {
+      "id": "types",
+      "examples": [
+        { "id": "e1", "ar": "أَنْتَ أَسَدٌ", "tl": "ʾanta ʾasadun" },
+        { "id": "e2", "ar": "الْعِلْمُ نُورٌ", "tl": "al-ʿilmu nūrun" },
+        { "id": "e3", "ar": "أَنْتَ نَجْمٌ فِي رِفْعَةٍ وَضِيَاءٍ", "tl": "ʾanta najmun fī rifʿatin wa-ḍiyāʾin" },
+        { "id": "e4", "ar": "وَهِيَ تَمُرُّ مَرَّ السَّحَابِ", "tl": "wa-hiya tamurru marra s-saḥābi" }
+      ]
+    },
+    {
+      "id": "tamthil",
+      "examples": [
+        { "id": "e1", "ar": "مَثَلُ الَّذِينَ يُنْفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللّٰهِ كَمَثَلِ حَبَّةٍ أَنْبَتَتْ سَبْعَ سَنَابِلَ", "tl": "mathalu lladhīna yunfiqūna ʾamwālahum fī sabīli llāhi ka-mathali ḥabbatin ʾanbatat sabʿa sanābila" },
+        { "id": "e2", "ar": "كَأَنَّ مُثَارَ النَّقْعِ فَوْقَ رُءُوسِنَا وَأَسْيَافَنَا لَيْلٌ تَهَاوَى كَوَاكِبُهُ", "tl": "kaʾanna muthāra n-naqʿi fawqa ruʾūsinā wa-ʾasyāfanā laylun tahāwā kawākibuh" },
+        { "id": "e3", "ar": "مَنْ يَهُنْ يَسْهُلِ الْهَوَانُ عَلَيْهِ، مَا لِجُرْحٍ بِمَيِّتٍ إِيلَامُ", "tl": "man yahun yashuli l-hawānu ʿalayhi, mā li-jurḥin bi-mayyitin ʾīlāmu" },
+        { "id": "e4", "ar": "وَبَدَا الصَّبَاحُ كَأَنَّ غُرَّتَهُ وَجْهُ الْخَلِيفَةِ حِينَ يُمْتَدَحُ", "tl": "wa-badā ṣ-ṣabāḥu kaʾanna ghurratahu wajhu l-khalīfati ḥīna yumtadaḥu" }
+      ]
+    }
+  ]
+}

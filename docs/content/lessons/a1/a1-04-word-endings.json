@@ -1,0 +1,57 @@
+{
+  "id": "a1-04-word-endings",
+  "level": "a1",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 5–6, 10" },
+    { "ref": "samy", "loc": "units 5, 16" },
+    { "ref": "ryding", "loc": "ch. 2 §8" }
+  ],
+  "sections": [
+    {
+      "id": "tanwin",
+      "tables": [
+        {
+          "id": "three",
+          "columns": [
+            { "key": "word", "type": "ar" },
+            { "key": "tl", "type": "tl" },
+            { "key": "sign", "type": "text" },
+            { "key": "use", "type": "text" }
+          ],
+          "rows": [
+            { "word": "كِتَابٌ", "tl": "kitābun" },
+            { "word": "كِتَابًا", "tl": "kitāban" },
+            { "word": "كِتَابٍ", "tl": "kitābin" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "هٰذَا كِتَابٌ", "tl": "hādhā kitābun" },
+        { "id": "e2", "ar": "رَأَيْتُ كِتَابًا", "tl": "raʾaytu kitāban" },
+        { "id": "e3", "ar": "الصُّورَةُ فِي كِتَابٍ", "tl": "aṣ-ṣūratu fī kitābin" },
+        { "id": "e4", "ar": "الْكِتَابُ جَدِيدٌ", "tl": "al-kitābu jadīdun" },
+        { "id": "e5", "ar": "عِنْدِي سَيَّارَةٌ", "tl": "ʿindī sayyāratun" }
+      ]
+    },
+    {
+      "id": "ta-marbuta",
+      "examples": [
+        { "id": "e1", "ar": "مَدِينَةٌ كَبِيرَةٌ", "tl": "madīnatun kabīratun" },
+        { "id": "e2", "ar": "الْمُعَلِّمَةُ فِي الْمَدْرَسَةِ", "tl": "al-muʿallimatu fī l-madrasati" },
+        { "id": "e3", "ar": "سَيَّارَةُ سَمِيرٍ جَدِيدَةٌ", "tl": "sayyāratu samīrin jadīdatun" },
+        { "id": "e4", "ar": "هٰذِهِ غُرْفَةٌ", "tl": "hādhihi ghurfatun" },
+        { "id": "e5", "ar": "فَاطِمَةُ طَالِبَةٌ", "tl": "fāṭimatu ṭālibatun" }
+      ]
+    },
+    {
+      "id": "alif-maqsura",
+      "examples": [
+        { "id": "e1", "ar": "مُصْطَفَى طَبِيبٌ", "tl": "muṣṭafā ṭabībun" },
+        { "id": "e2", "ar": "ذَهَبَ إِلَى الْمَدْرَسَةِ", "tl": "dhahaba ʾilā l-madrasati" },
+        { "id": "e3", "ar": "الْكِتَابُ عَلَى الطَّاوِلَةِ", "tl": "al-kitābu ʿalā ṭ-ṭāwilati" },
+        { "id": "e4", "ar": "لَيْلَى فِي الْبَيْتِ", "tl": "laylā fī l-bayti" },
+        { "id": "e5", "ar": "هٰذَا مُسْتَشْفًى كَبِيرٌ", "tl": "hādhā mustashfan kabīrun" }
+      ]
+    }
+  ]
+}

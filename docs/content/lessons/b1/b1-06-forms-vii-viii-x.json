@@ -1,0 +1,57 @@
+{
+  "id": "b1-06-forms-vii-viii-x",
+  "level": "b1",
+  "sources": [
+    { "ref": "samy", "loc": "units 40–41, 43" },
+    { "ref": "ryding", "loc": "ch. 28–29, 31" },
+    { "ref": "abuchacra", "loc": "ch. 18" }
+  ],
+  "sections": [
+    {
+      "id": "form-vii",
+      "tables": [
+        {
+          "id": "overview",
+          "columns": [
+            { "key": "form", "type": "text" },
+            { "key": "past", "type": "ar" },
+            { "key": "pres", "type": "ar" },
+            { "key": "masdar", "type": "ar" },
+            { "key": "sense", "type": "text" }
+          ],
+          "rows": [
+            { "past": "اِنْفَعَلَ", "pres": "يَنْفَعِلُ", "masdar": "اِنْفِعَالٌ" },
+            { "past": "اِفْتَعَلَ", "pres": "يَفْتَعِلُ", "masdar": "اِفْتِعَالٌ" },
+            { "past": "اِسْتَفْعَلَ", "pres": "يَسْتَفْعِلُ", "masdar": "اِسْتِفْعَالٌ" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "اِنْكَسَرَ الْكُوبُ", "tl": "inkasara l-kūbu" },
+        { "id": "e2", "ar": "اِنْقَطَعَتِ الْكَهْرَبَاءُ أَمْسِ", "tl": "inqaṭaʿati l-kahrabāʾu ʾamsi" },
+        { "id": "e3", "ar": "اِنْتَقَلْنَا إِلَى بَيْتٍ جَدِيدٍ", "tl": "intaqalnā ʾilā baytin jadīdin" },
+        { "id": "e4", "ar": "يَنْصَرِفُ الطُّلَّابُ فِي الثَّالِثَةِ", "tl": "yanṣarifu ṭ-ṭullābu fi th-thālithati" }
+      ]
+    },
+    {
+      "id": "form-viii",
+      "examples": [
+        { "id": "e1", "ar": "اِجْتَمَعَ الْوُزَرَاءُ أَمْسِ", "tl": "ijtamaʿa l-wuzarāʾu ʾamsi" },
+        { "id": "e2", "ar": "أَسْتَمِعُ إِلَى الْأَخْبَارِ كُلَّ صَبَاحٍ", "tl": "ʾastamiʿu ʾila l-ʾakhbāri kulla ṣabāḥin" },
+        { "id": "e3", "ar": "اِنْتَظَرْتُكَ سَاعَةً كَامِلَةً", "tl": "intaẓartuka sāʿatan kāmilatan" },
+        { "id": "e4", "ar": "اِتَّصَلْتُ بِهِ هَاتِفِيًّا", "tl": "ittaṣaltu bihi hātifiyyan" },
+        { "id": "e5", "ar": "اِزْدَحَمَ الشَّارِعُ بِالسَّيَّارَاتِ", "tl": "izdaḥama sh-shāriʿu bi-s-sayyārāti" }
+      ]
+    },
+    {
+      "id": "form-x",
+      "examples": [
+        { "id": "e1", "ar": "اِسْتَعْمَلْتُ الْقَامُوسَ", "tl": "istaʿmaltu l-qāmūsa" },
+        { "id": "e2", "ar": "يَسْتَخْدِمُ الْحَاسُوبَ كُلَّ يَوْمٍ", "tl": "yastakhdimu l-ḥāsūba kulla yawmin" },
+        { "id": "e3", "ar": "اِسْتَقْبَلَتِ الْعَائِلَةُ الضُّيُوفَ", "tl": "istaqbalati l-ʿāʾilatu ḍ-ḍuyūfa" },
+        { "id": "e4", "ar": "نَسْتَغْرِبُ هٰذَا الْقَرَارَ", "tl": "nastaghribu hādha l-qarāra" },
+        { "id": "e5", "ar": "اِسْتَحْسَنَ الْمُدِيرُ الْفِكْرَةَ", "tl": "istaḥsana l-mudīru l-fikrata" }
+      ]
+    }
+  ]
+}

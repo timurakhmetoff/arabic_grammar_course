@@ -1,0 +1,35 @@
+{
+  "id": "c2-09-capstone-text",
+  "level": "c2",
+  "sources": [],
+  "sections": [
+    {
+      "id": "asr",
+      "examples": [
+        { "id": "e1", "ar": "وَالْعَصْرِ", "tl": "wa-l-ʿaṣri" },
+        { "id": "e2", "ar": "إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ", "tl": "ʾinna l-ʾinsāna la-fī khusrin" },
+        { "id": "e3", "ar": "إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ", "tl": "ʾilla lladhīna ʾāmanū wa-ʿamilu ṣ-ṣāliḥāti" },
+        { "id": "e4", "ar": "وَتَوَاصَوْا بِالْحَقِّ", "tl": "wa-tawāṣaw bi-l-ḥaqqi" },
+        { "id": "e5", "ar": "وَتَوَاصَوْا بِالصَّبْرِ", "tl": "wa-tawāṣaw bi-ṣ-ṣabri" }
+      ]
+    },
+    {
+      "id": "hadith",
+      "examples": [
+        { "id": "e1", "ar": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ", "tl": "ʾinnama l-ʾaʿmālu bi-n-niyyāti" },
+        { "id": "e2", "ar": "وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى", "tl": "wa-ʾinnamā li-kulli mriʾin mā nawā" },
+        { "id": "e3", "ar": "الْمُسْلِمُ مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ", "tl": "al-muslimu man salima l-muslimūna min lisānihi wa-yadihi" },
+        { "id": "e4", "ar": "لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ", "tl": "lā yuʾminu ʾaḥadukum ḥattā yuḥibba li-ʾakhīhi mā yuḥibbu li-nafsihi" }
+      ]
+    },
+    {
+      "id": "mutanabbi",
+      "examples": [
+        { "id": "e1", "ar": "الْخَيْلُ وَاللَّيْلُ وَالْبَيْدَاءُ تَعْرِفُنِي", "tl": "al-khaylu wa-l-laylu wa-l-baydāʾu taʿrifunī" },
+        { "id": "e2", "ar": "وَالسَّيْفُ وَالرُّمْحُ وَالْقِرْطَاسُ وَالْقَلَمُ", "tl": "wa-s-sayfu wa-r-rumḥu wa-l-qirṭāsu wa-l-qalamu" },
+        { "id": "e3", "ar": "إِذَا رَأَيْتَ نُيُوبَ اللَّيْثِ بَارِزَةً", "tl": "ʾidhā raʾayta nuyūba l-laythi bārizatan" },
+        { "id": "e4", "ar": "فَلَا تَظُنَّنَّ أَنَّ اللَّيْثَ يَبْتَسِمُ", "tl": "fa-lā taẓunnanna ʾanna l-laytha yabtasimu" }
+      ]
+    }
+  ]
+}

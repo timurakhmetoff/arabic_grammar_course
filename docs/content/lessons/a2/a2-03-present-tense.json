@@ -1,0 +1,66 @@
+{
+  "id": "a2-03-present-tense",
+  "level": "a2",
+  "sources": [
+    { "ref": "samy", "loc": "units 31–32" },
+    { "ref": "abuchacra", "loc": "ch. 17" },
+    { "ref": "ryding", "loc": "ch. 21, 34" }
+  ],
+  "sections": [
+    {
+      "id": "affixes",
+      "tables": [
+        {
+          "id": "conj",
+          "columns": [
+            { "key": "pron", "type": "ar" },
+            { "key": "verb", "type": "ar" },
+            { "key": "tl", "type": "tl" },
+            { "key": "en", "type": "text" }
+          ],
+          "rows": [
+            { "pron": "أَنَا", "verb": "أَكْتُبُ", "tl": "ʾaktubu" },
+            { "pron": "أَنْتَ", "verb": "تَكْتُبُ", "tl": "taktubu" },
+            { "pron": "أَنْتِ", "verb": "تَكْتُبِينَ", "tl": "taktubīna" },
+            { "pron": "هُوَ", "verb": "يَكْتُبُ", "tl": "yaktubu" },
+            { "pron": "هِيَ", "verb": "تَكْتُبُ", "tl": "taktubu" },
+            { "pron": "نَحْنُ", "verb": "نَكْتُبُ", "tl": "naktubu" },
+            { "pron": "أَنْتُمْ", "verb": "تَكْتُبُونَ", "tl": "taktubūna" },
+            { "pron": "أَنْتُنَّ", "verb": "تَكْتُبْنَ", "tl": "taktubna" },
+            { "pron": "هُمْ", "verb": "يَكْتُبُونَ", "tl": "yaktubūna" },
+            { "pron": "هُنَّ", "verb": "يَكْتُبْنَ", "tl": "yaktubna" },
+            { "pron": "أَنْتُمَا", "verb": "تَكْتُبَانِ", "tl": "taktubāni" },
+            { "pron": "هُمَا", "verb": "يَكْتُبَانِ", "tl": "yaktubāni" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "أَكْتُبُ رِسَالَةً الْآنَ", "tl": "ʾaktubu risālatani l-ʾāna" },
+        { "id": "e2", "ar": "مَاذَا تَشْرَبِينَ؟", "tl": "mādhā tashrabīna?" },
+        { "id": "e3", "ar": "نَسْكُنُ فِي بَيْتٍ قَدِيمٍ", "tl": "naskunu fī baytin qadīmin" },
+        { "id": "e4", "ar": "هُمْ يَلْعَبُونَ كُرَةَ الْقَدَمِ", "tl": "hum yalʿabūna kurata l-qadami" },
+        { "id": "e5", "ar": "الْبَنَاتُ يَدْرُسْنَ فِي الْمَكْتَبَةِ", "tl": "al-banātu yadrusna fi l-maktabati" }
+      ]
+    },
+    {
+      "id": "stem-vowel",
+      "examples": [
+        { "id": "e1", "ar": "أَخْرُجُ مِنَ الْبَيْتِ صَبَاحًا", "tl": "ʾakhruju mina l-bayti ṣabāḥan" },
+        { "id": "e2", "ar": "يَجْلِسُ أَبِي هُنَا دَائِمًا", "tl": "yajlisu ʾabī hunā dāʾiman" },
+        { "id": "e3", "ar": "تَفْتَحُ الْمَكْتَبَةُ فِي التَّاسِعَةِ", "tl": "taftaḥu l-maktabatu fi t-tāsiʿati" },
+        { "id": "e4", "ar": "هَلْ تَعْرِفُ هٰذَا الرَّجُلَ؟", "tl": "hal taʿrifu hādhā r-rajula?" },
+        { "id": "e5", "ar": "نَفْهَمُ الْعَرَبِيَّةَ قَلِيلًا", "tl": "nafhamu l-ʿarabiyyata qalīlan" }
+      ]
+    },
+    {
+      "id": "uses",
+      "examples": [
+        { "id": "e1", "ar": "أَشْرَبُ الْقَهْوَةَ كُلَّ يَوْمٍ", "tl": "ʾashrabu l-qahwata kulla yawmin" },
+        { "id": "e2", "ar": "مَاذَا تَفْعَلُ الْآنَ؟ أَقْرَأُ", "tl": "mādhā tafʿalu l-ʾāna? ʾaqraʾu" },
+        { "id": "e3", "ar": "يَعْمَلُ أَخِي فِي بَنْكٍ", "tl": "yaʿmalu ʾakhī fī bankin" },
+        { "id": "e4", "ar": "تَطْلُعُ الشَّمْسُ مِنَ الشَّرْقِ", "tl": "taṭluʿu sh-shamsu mina sh-sharqi" },
+        { "id": "e5", "ar": "نَرْجِعُ غَدًا إِنْ شَاءَ اللّٰهُ", "tl": "narjiʿu ghadan ʾin shāʾa llāhu" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "c1-09-intensive-diminutive",
+  "level": "c1",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 5 §4–5, §8" },
+    { "ref": "abuchacra", "loc": "ch. 23, 25" },
+    { "ref": "beeston", "loc": "Intensified Adjectives and Similar Word Patterns" }
+  ],
+  "sections": [
+    {
+      "id": "intensive",
+      "examples": [
+        { "id": "e1", "ar": "إِنَّ اللّٰهَ غَفُورٌ رَحِيمٌ", "tl": "ʾinna llāha ghafūrun raḥīmun" },
+        { "id": "e2", "ar": "كَانَ ابْنُ بَطُّوطَةَ رَحَّالَةً مَشْهُورًا", "tl": "kāna bnu baṭṭūṭata raḥḥālatan mashhūran" },
+        { "id": "e3", "ar": "أُمِّي امْرَأَةٌ صَبُورٌ", "tl": "ʾummi mraʾatun ṣabūrun" },
+        { "id": "e4", "ar": "لَا تُصَدِّقْهُ، فَإِنَّهُ كَذَّابٌ", "tl": "lā tuṣaddiqhu, fa-ʾinnahu kadhdhābun" },
+        { "id": "e5", "ar": "كَانَ الْقَائِدُ مِقْدَامًا", "tl": "kāna l-qāʾidu miqdāman" }
+      ]
+    },
+    {
+      "id": "professions-tools",
+      "examples": [
+        { "id": "e1", "ar": "أَبِي نَجَّارٌ مَاهِرٌ", "tl": "ʾabī najjārun māhirun" },
+        { "id": "e2", "ar": "اِشْتَرَيْنَا ثَلَّاجَةً جَدِيدَةً", "tl": "ishtaraynā thallājatan jadīdatan" },
+        { "id": "e3", "ar": "اِفْتَحِ الْبَابَ بِالْمِفْتَاحِ", "tl": "iftaḥi l-bāba bi-l-miftāḥi" },
+        { "id": "e4", "ar": "يَبْدَأُ الْخَبَّازُ عَمَلَهُ قَبْلَ الْفَجْرِ", "tl": "yabdaʾu l-khabbāzu ʿamalahu qabla l-fajri" },
+        { "id": "e5", "ar": "قَصَصْتُ الْوَرَقَ بِالْمِقَصِّ", "tl": "qaṣaṣtu l-waraqa bi-l-miqaṣṣi" }
+      ]
+    },
+    {
+      "id": "diminutive",
+      "examples": [
+        { "id": "e1", "ar": "قَرَأْتُ كُتَيِّبًا عَنِ الصِّحَّةِ", "tl": "qaraʾtu kutayyiban ʿani ṣ-ṣiḥḥati" },
+        { "id": "e2", "ar": "يَا بُنَيَّ، اسْمَعْ نَصِيحَتِي", "tl": "yā bunayya, smaʿ naṣīḥatī" },
+        { "id": "e3", "ar": "نَزَلْنَا قُرْبَ نُهَيْرٍ صَغِيرٍ", "tl": "nazalnā qurba nuhayrin ṣaghīrin" },
+        { "id": "e4", "ar": "وَصَلْنَا قُبَيْلَ الْغُرُوبِ", "tl": "waṣalnā qubayla l-ghurūbi" },
+        { "id": "e5", "ar": "اِسْمُهُ حُسَيْنٌ", "tl": "ismuhu ḥusaynun" }
+      ]
+    }
+  ]
+}

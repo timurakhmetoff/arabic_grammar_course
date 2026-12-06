@@ -1,0 +1,40 @@
+{
+  "id": "c1-05-vocative",
+  "level": "c1",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 24" },
+    { "ref": "ryding", "loc": "ch. 7 §5.2.6" },
+    { "ref": "beeston", "loc": "Queries, Commands and Exclamations" }
+  ],
+  "sections": [
+    {
+      "id": "single",
+      "examples": [
+        { "id": "e1", "ar": "يَا مُحَمَّدُ، تَعَالَ", "tl": "yā muḥammadu, taʿāla" },
+        { "id": "e2", "ar": "يَا فَاطِمَةُ، أَيْنَ أَنْتِ؟", "tl": "yā fāṭimatu, ʾayna ʾanti?" },
+        { "id": "e3", "ar": "يَا رَجُلُ، انْتَبِهْ!", "tl": "yā rajulu, ntabih!" },
+        { "id": "e4", "ar": "يَا أُسْتَاذُ، عِنْدِي سُؤَالٌ", "tl": "yā ʾustādhu, ʿindī suʾālun" }
+      ]
+    },
+    {
+      "id": "mudaf",
+      "examples": [
+        { "id": "e1", "ar": "يَا عَبْدَ اللّٰهِ، اسْمَعْ", "tl": "yā ʿabda llāhi, smaʿ" },
+        { "id": "e2", "ar": "يَا طَالِبَ الْعِلْمِ، اصْبِرْ", "tl": "yā ṭāliba l-ʿilmi, ṣbir" },
+        { "id": "e3", "ar": "يَا أَصْدِقَائِي، شُكْرًا لَكُمْ", "tl": "yā ʾaṣdiqāʾī, shukran lakum" },
+        { "id": "e4", "ar": "يَا رَبِّ، اغْفِرْ لِي", "tl": "yā rabbi, ghfir lī" },
+        { "id": "e5", "ar": "يَا مُسَافِرًا إِلَى مَكَّةَ، اُدْعُ لَنَا", "tl": "yā musāfiran ʾilā makkata, udʿu lanā" }
+      ]
+    },
+    {
+      "id": "ayyuha",
+      "examples": [
+        { "id": "e1", "ar": "يَا أَيُّهَا النَّاسُ", "tl": "yā ʾayyuha n-nāsu" },
+        { "id": "e2", "ar": "يَا أَيَّتُهَا الطَّالِبَاتُ، اجْلِسْنَ", "tl": "yā ʾayyatuha ṭ-ṭālibātu, jlisna" },
+        { "id": "e3", "ar": "أَيُّهَا الْقُرَّاءُ الْكِرَامُ", "tl": "ʾayyuha l-qurrāʾu l-kirāmu" },
+        { "id": "e4", "ar": "اللّٰهُمَّ ارْحَمْنَا", "tl": "allāhumma rḥamnā" },
+        { "id": "e5", "ar": "وَا أَسَفَاهْ!", "tl": "wā ʾasafāh!" }
+      ]
+    }
+  ]
+}

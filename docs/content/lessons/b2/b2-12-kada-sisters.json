@@ -1,0 +1,39 @@
+{
+  "id": "b2-12-kada-sisters",
+  "level": "b2",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 21 §2.3" },
+    { "ref": "abuchacra", "loc": "ch. 26" },
+    { "ref": "beeston", "loc": "Verbs of Vague Application" }
+  ],
+  "sections": [
+    {
+      "id": "approximation",
+      "examples": [
+        { "id": "e1", "ar": "كَادَ الْقِطَارُ يَفُوتُنِي", "tl": "kāda l-qiṭāru yafūtunī" },
+        { "id": "e2", "ar": "كِدْتُ أَنْسَى مَوْعِدَنَا", "tl": "kidtu ʾansā mawʿidanā" },
+        { "id": "e3", "ar": "أَوْشَكَ الْعَامُ أَنْ يَنْتَهِيَ", "tl": "ʾawshaka l-ʿāmu ʾan yantahiya" },
+        { "id": "e4", "ar": "عَسَى أَنْ يَكُونَ الْخَبَرُ صَحِيحًا", "tl": "ʿasā ʾan yakūna l-khabaru ṣaḥīḥan" },
+        { "id": "e5", "ar": "كَادَتِ الدُّمُوعُ تَسِيلُ مِنْ عَيْنَيْهَا", "tl": "kādati d-dumūʿu tasīlu min ʿaynayhā" }
+      ]
+    },
+    {
+      "id": "beginning",
+      "examples": [
+        { "id": "e1", "ar": "بَدَأَ الطِّفْلُ يَمْشِي", "tl": "badaʾa ṭ-ṭiflu yamshī" },
+        { "id": "e2", "ar": "أَخَذَ الْوَلَدُ يَبْكِي", "tl": "ʾakhadha l-waladu yabkī" },
+        { "id": "e3", "ar": "جَعَلَ الْجُمْهُورُ يُصَفِّقُ", "tl": "jaʿala l-jumhūru yuṣaffiqu" },
+        { "id": "e4", "ar": "شَرَعَتِ الْحُكُومَةُ تَبْنِي جِسْرًا جَدِيدًا", "tl": "sharaʿati l-ḥukūmatu tabnī jisran jadīdan" }
+      ]
+    },
+    {
+      "id": "negated",
+      "examples": [
+        { "id": "e1", "ar": "مَا كِدْتُ أَصِلُ حَتَّى بَدَأَ الْمَطَرُ", "tl": "mā kidtu ʾaṣilu ḥattā badaʾa l-maṭaru" },
+        { "id": "e2", "ar": "لَا أَكَادُ أُصَدِّقُ عَيْنَيَّ", "tl": "lā ʾakādu ʾuṣaddiqu ʿaynayya" },
+        { "id": "e3", "ar": "لَمْ يَكَدْ يَخْرُجُ حَتَّى رَنَّ الْهَاتِفُ", "tl": "lam yakad yakhruju ḥattā ranna l-hātifu" },
+        { "id": "e4", "ar": "الصَّوْتُ لَا يَكَادُ يُسْمَعُ", "tl": "aṣ-ṣawtu lā yakādu yusmaʿu" }
+      ]
+    }
+  ]
+}

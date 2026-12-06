@@ -1,0 +1,56 @@
+{
+  "id": "b1-14-diptotes",
+  "level": "b1",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 22" },
+    { "ref": "ryding", "loc": "ch. 7 §5.4" },
+    { "ref": "samy", "loc": "unit 10" }
+  ],
+  "sections": [
+    {
+      "id": "names",
+      "examples": [
+        { "id": "e1", "ar": "ذَهَبْتُ إِلَى السُّوقِ مَعَ زَيْنَبَ", "tl": "dhahabtu ʾila s-sūqi maʿa zaynaba" },
+        { "id": "e2", "ar": "هٰذِهِ رِسَالَةٌ مِنْ فَاطِمَةَ", "tl": "hādhihi risālatun min fāṭimata" },
+        { "id": "e3", "ar": "تَكَلَّمْتُ مَعَ عُمَرَ وَأَحْمَدَ", "tl": "takallamtu maʿa ʿumara wa-ʾaḥmada" },
+        { "id": "e4", "ar": "زُرْتُ بَارِيسَ وَلَنْدَنَ", "tl": "zurtu bārīsa wa-landana" },
+        { "id": "e5", "ar": "سَافَرْنَا إِلَى مَكَّةَ", "tl": "sāfarnā ʾilā makkata" }
+      ]
+    },
+    {
+      "id": "patterns",
+      "tables": [
+        {
+          "id": "types",
+          "columns": [
+            { "key": "type", "type": "text" },
+            { "key": "ex", "type": "ar" }
+          ],
+          "rows": [
+            { "ex": "أَحْمَرُ، أَكْبَرُ" },
+            { "ex": "حَمْرَاءُ، صَحْرَاءُ" },
+            { "ex": "عَطْشَانُ، غَضْبَانُ" },
+            { "ex": "وُزَرَاءُ، أَصْدِقَاءُ" },
+            { "ex": "مَدَارِسُ، مَفَاتِيحُ" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "دَرَسْتُ فِي مَدَارِسَ كَثِيرَةٍ", "tl": "darastu fī madārisa kathīratin" },
+        { "id": "e2", "ar": "لِي أَصْدِقَاءُ فِي كُلِّ مَكَانٍ", "tl": "lī ʾaṣdiqāʾu fī kulli makānin" },
+        { "id": "e3", "ar": "عِنْدَهُ سَيَّارَةٌ زَرْقَاءُ", "tl": "ʿindahu sayyāratun zarqāʾu" },
+        { "id": "e4", "ar": "أَنَا عَطْشَانُ جِدًّا", "tl": "ʾanā ʿaṭshānu jiddan" },
+        { "id": "e5", "ar": "مَرَرْنَا بِشَوَارِعَ ضَيِّقَةٍ", "tl": "mararnā bi-shawāriʿa ḍayyiqatin" }
+      ]
+    },
+    {
+      "id": "full-endings",
+      "examples": [
+        { "id": "e1", "ar": "دَرَسْتُ فِي الْمَدَارِسِ الْحُكُومِيَّةِ", "tl": "darastu fi l-madārisi l-ḥukūmiyyati" },
+        { "id": "e2", "ar": "صَلَّيْنَا فِي مَسَاجِدِ الْقَاهِرَةِ", "tl": "ṣallaynā fī masājidi l-qāhirati" },
+        { "id": "e3", "ar": "عِشْتُ فِي أَكْبَرِ مَدِينَةٍ فِي الْبَلَدِ", "tl": "ʿishtu fī ʾakbari madīnatin fi l-baladi" },
+        { "id": "e4", "ar": "جَلَسْنَا فِي الْحَدَائِقِ الْعَامَّةِ", "tl": "jalasnā fi l-ḥadāʾiqi l-ʿāmmati" }
+      ]
+    }
+  ]
+}

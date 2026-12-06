@@ -1,0 +1,41 @@
+{
+  "id": "b2-13-connectives",
+  "level": "b2",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 18" },
+    { "ref": "beeston", "loc": "Connectives" },
+    { "ref": "kendall", "loc": "media vocabulary" },
+    { "ref": "sirhan", "loc": "ch. 1, 5" }
+  ],
+  "sections": [
+    {
+      "id": "sequence-contrast",
+      "examples": [
+        { "id": "e1", "ar": "دَخَلَ فَجَلَسَ", "tl": "dakhala fa-jalasa" },
+        { "id": "e2", "ar": "دَرَسَ الطِّبَّ ثُمَّ سَافَرَ إِلَى أَلْمَانِيَا", "tl": "darasa ṭ-ṭibba thumma sāfara ʾilā ʾalmāniyā" },
+        { "id": "e3", "ar": "لَيْسَ هٰذَا كِتَابِي بَلْ كِتَابُ أَخِي", "tl": "laysa hādhā kitābī bal kitābu ʾakhī" },
+        { "id": "e4", "ar": "الْبَيْتُ جَمِيلٌ، لٰكِنَّ السِّعْرَ مُرْتَفِعٌ", "tl": "al-baytu jamīlun, lākinna s-siʿra murtafiʿun" },
+        { "id": "e5", "ar": "حَاوَلْتُ كَثِيرًا، وَمَعَ ذٰلِكَ لَمْ أَنْجَحْ", "tl": "ḥāwaltu kathīran, wa-maʿa dhālika lam ʾanjaḥ" }
+      ]
+    },
+    {
+      "id": "explanation",
+      "examples": [
+        { "id": "e1", "ar": "أَمَّا أَنَا فَأُفَضِّلُ الشَّايَ", "tl": "ʾammā ʾanā fa-ʾufaḍḍilu sh-shāya" },
+        { "id": "e2", "ar": "تَأَخَّرْتُ لِأَنَّ الطَّرِيقَ كَانَ مُزْدَحِمًا", "tl": "taʾakhkhartu li-ʾanna ṭ-ṭarīqa kāna muzdaḥiman" },
+        { "id": "e3", "ar": "لَمْ يَحْضُرْ، إِذْ كَانَ مَرِيضًا", "tl": "lam yaḥḍur, ʾidh kāna marīḍan" },
+        { "id": "e4", "ar": "سَكَنْتُ حَيْثُ يَسْكُنُ أَخِي", "tl": "sakantu ḥaythu yaskunu ʾakhī" }
+      ]
+    },
+    {
+      "id": "media",
+      "examples": [
+        { "id": "e1", "ar": "بِالْإِضَافَةِ إِلَى ذٰلِكَ، ارْتَفَعَتِ الْأَسْعَارُ", "tl": "bi-l-ʾiḍāfati ʾilā dhālika, irtafaʿati l-ʾasʿāru" },
+        { "id": "e2", "ar": "وَمِنْ جِهَةٍ أُخْرَى، تَحَسَّنَ الِاقْتِصَادُ", "tl": "wa-min jihatin ʾukhrā, taḥassana l-iqtiṣādu" },
+        { "id": "e3", "ar": "وَأَضَافَ الْوَزِيرُ أَنَّ الْحُكُومَةَ سَتَدْعَمُ الْمَشْرُوعَ", "tl": "wa-ʾaḍāfa l-wazīru ʾanna l-ḥukūmata satadʿamu l-mashrūʿa" },
+        { "id": "e4", "ar": "وَفِي هٰذَا السِّيَاقِ، أَكَّدَ الْمُتَحَدِّثُ أَهَمِّيَّةَ الْحِوَارِ", "tl": "wa-fī hādha s-siyāqi, ʾakkada l-mutaḥaddithu ʾahammiyyata l-ḥiwāri" },
+        { "id": "e5", "ar": "وَبِالتَّالِي، يَجِبُ اتِّخَاذُ قَرَارٍ سَرِيعٍ", "tl": "wa-bi-t-tālī, yajibu ttikhādhu qarārin sarīʿin" }
+      ]
+    }
+  ]
+}

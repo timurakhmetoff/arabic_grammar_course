@@ -1,0 +1,34 @@
+{
+  "id": "c2-02-word-order-restriction",
+  "level": "c2",
+  "sources": [],
+  "sections": [
+    {
+      "id": "fronting",
+      "examples": [
+        { "id": "e1", "ar": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ", "tl": "ʾiyyāka naʿbudu wa-ʾiyyāka nastaʿīnu" },
+        { "id": "e2", "ar": "عَلَى اللّٰهِ تَوَكَّلْنَا", "tl": "ʿala llāhi tawakkalnā" },
+        { "id": "e3", "ar": "أَنَا كَتَبْتُ الرِّسَالَةَ", "tl": "ʾanā katabtu r-risālata" },
+        { "id": "e4", "ar": "أَزَيْدًا رَأَيْتَ أَمْ عَمْرًا؟", "tl": "ʾa-zaydan raʾayta ʾam ʿamran?" }
+      ]
+    },
+    {
+      "id": "tools",
+      "examples": [
+        { "id": "e1", "ar": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ", "tl": "wa-mā muḥammadun ʾillā rasūlun" },
+        { "id": "e2", "ar": "إِنَّمَا يَخْشَى اللّٰهَ مِنْ عِبَادِهِ الْعُلَمَاءُ", "tl": "ʾinnamā yakhsha llāha min ʿibādihi l-ʿulamāʾu" },
+        { "id": "e3", "ar": "الشَّاعِرُ زُهَيْرٌ لَا النَّابِغَةُ", "tl": "ash-shāʿiru zuhayrun la n-nābighatu" },
+        { "id": "e4", "ar": "مَا شَاعِرٌ إِلَّا زُهَيْرٌ", "tl": "mā shāʿirun ʾillā zuhayrun" }
+      ]
+    },
+    {
+      "id": "types",
+      "examples": [
+        { "id": "e1", "ar": "مَا زَيْدٌ إِلَّا كَاتِبٌ", "tl": "mā zaydun ʾillā kātibun" },
+        { "id": "e2", "ar": "مَا كَاتِبٌ إِلَّا زَيْدٌ", "tl": "mā kātibun ʾillā zaydun" },
+        { "id": "e3", "ar": "إِنَّمَا الْعِلْمُ بِالتَّعَلُّمِ", "tl": "ʾinnama l-ʿilmu bi-t-taʿallumi" },
+        { "id": "e4", "ar": "لَا فَتَى إِلَّا عَلِيٌّ", "tl": "lā fatā ʾillā ʿaliyyun" }
+      ]
+    }
+  ]
+}

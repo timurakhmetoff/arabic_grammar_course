@@ -1,0 +1,39 @@
+{
+  "id": "c1-10-advanced-conditionals",
+  "level": "c1",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 39 §2" },
+    { "ref": "abuchacra", "loc": "ch. 39" },
+    { "ref": "beeston", "loc": "Conditional Sentences and Similar Structures" }
+  ],
+  "sections": [
+    {
+      "id": "jazim",
+      "examples": [
+        { "id": "e1", "ar": "مَنْ يَجْتَهِدْ يَنْجَحْ", "tl": "man yajtahid yanjaḥ" },
+        { "id": "e2", "ar": "مَا تَزْرَعْ تَحْصُدْ", "tl": "mā tazraʿ taḥṣud" },
+        { "id": "e3", "ar": "مَهْمَا تَفْعَلْ فَلَنْ أَغْضَبَ مِنْكَ", "tl": "mahmā tafʿal fa-lan ʾaghḍaba minka" },
+        { "id": "e4", "ar": "أَيْنَمَا تَذْهَبْ أَذْهَبْ مَعَكَ", "tl": "ʾaynamā tadhhab ʾadhhab maʿaka" },
+        { "id": "e5", "ar": "مَتَى تَأْتِنِي أُكْرِمْكَ", "tl": "matā taʾtinī ʾukrimka" }
+      ]
+    },
+    {
+      "id": "non-jazim",
+      "examples": [
+        { "id": "e1", "ar": "كُلَّمَا قَرَأْتُ ازْدَدْتُ عِلْمًا", "tl": "kullamā qaraʾtu zdadtu ʿilman" },
+        { "id": "e2", "ar": "لَمَّا وَصَلْتُ إِلَى الْبَيْتِ نِمْتُ", "tl": "lammā waṣaltu ʾila l-bayti nimtu" },
+        { "id": "e3", "ar": "لَوْلَا أَنْتَ لَضِعْتُ", "tl": "lawlā ʾanta la-ḍiʿtu" },
+        { "id": "e4", "ar": "أَمَّا الْمُجْتَهِدُ فَيَنْجَحُ", "tl": "ʾamma l-mujtahidu fa-yanjaḥu" }
+      ]
+    },
+    {
+      "id": "implied",
+      "examples": [
+        { "id": "e1", "ar": "اُدْرُسْ تَنْجَحْ", "tl": "ʾudrus tanjaḥ" },
+        { "id": "e2", "ar": "زُرْنِي أُكْرِمْكَ", "tl": "zurnī ʾukrimka" },
+        { "id": "e3", "ar": "اِسْأَلْ تَعْرِفْ", "tl": "isʾal taʿrif" },
+        { "id": "e4", "ar": "هَلْ تَزُورُنَا نُكْرِمْكَ؟", "tl": "hal tazūrunā nukrimka?" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "a2-07-dual-sound-plurals",
+  "level": "a2",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 13" },
+    { "ref": "ryding", "loc": "ch. 7 §3" },
+    { "ref": "samy", "loc": "units 14, 16" }
+  ],
+  "sections": [
+    {
+      "id": "dual",
+      "tables": [
+        {
+          "id": "endings",
+          "columns": [
+            { "key": "type", "type": "text" },
+            { "key": "nom", "type": "ar" },
+            { "key": "acc", "type": "ar" },
+            { "key": "gen", "type": "ar" }
+          ],
+          "rows": [
+            { "nom": "مُعَلِّمَانِ", "acc": "مُعَلِّمَيْنِ", "gen": "مُعَلِّمَيْنِ" },
+            { "nom": "مُعَلِّمَتَانِ", "acc": "مُعَلِّمَتَيْنِ", "gen": "مُعَلِّمَتَيْنِ" },
+            { "nom": "مُعَلِّمُونَ", "acc": "مُعَلِّمِينَ", "gen": "مُعَلِّمِينَ" },
+            { "nom": "مُعَلِّمَاتٌ", "acc": "مُعَلِّمَاتٍ", "gen": "مُعَلِّمَاتٍ" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "عِنْدِي أَخَوَانِ", "tl": "ʿindī ʾakhawāni" },
+        { "id": "e2", "ar": "رَأَيْتُ طَالِبَيْنِ فِي الْمَكْتَبَةِ", "tl": "raʾaytu ṭālibayni fi l-maktabati" },
+        { "id": "e3", "ar": "جَلَسْتُ مَعَ صَدِيقَيْنِ", "tl": "jalastu maʿa ṣadīqayni" },
+        { "id": "e4", "ar": "الْمُدِيرَتَانِ فِي الِاجْتِمَاعِ", "tl": "al-mudīratāni fi l-ijtimāʿi" },
+        { "id": "e5", "ar": "كِتَابَا الطَّالِبِ عَلَى الطَّاوِلَةِ", "tl": "kitāba ṭ-ṭālibi ʿala ṭ-ṭāwilati" }
+      ]
+    },
+    {
+      "id": "masc-plural",
+      "examples": [
+        { "id": "e1", "ar": "الْمُعَلِّمُونَ فِي الْمَدْرَسَةِ", "tl": "al-muʿallimūna fi l-madrasati" },
+        { "id": "e2", "ar": "قَابَلْتُ الْمُهَنْدِسِينَ", "tl": "qābaltu l-muhandisīna" },
+        { "id": "e3", "ar": "تَكَلَّمْتُ مَعَ الْمُوَظَّفِينَ", "tl": "takallamtu maʿa l-muwaẓẓafīna" },
+        { "id": "e4", "ar": "مُعَلِّمُو الْمَدْرَسَةِ لُطَفَاءُ", "tl": "muʿallimu l-madrasati luṭafāʾu" },
+        { "id": "e5", "ar": "هُمْ لَاعِبُونَ مُمْتَازُونَ", "tl": "hum lāʿibūna mumtāzūna" }
+      ]
+    },
+    {
+      "id": "fem-plural",
+      "examples": [
+        { "id": "e1", "ar": "الطَّالِبَاتُ مُجْتَهِدَاتٌ", "tl": "aṭ-ṭālibātu mujtahidātun" },
+        { "id": "e2", "ar": "شَكَرْتُ الطَّالِبَاتِ", "tl": "shakartu ṭ-ṭālibāti" },
+        { "id": "e3", "ar": "قَرَأْتُ مَقَالَاتٍ كَثِيرَةً", "tl": "qaraʾtu maqālātin kathīratan" },
+        { "id": "e4", "ar": "هٰذِهِ سَيَّارَاتٌ جَدِيدَةٌ", "tl": "hādhihi sayyārātun jadīdatun" },
+        { "id": "e5", "ar": "الِامْتِحَانَاتُ صَعْبَةٌ هٰذَا الْعَامَ", "tl": "al-imtiḥānātu ṣaʿbatun hādha l-ʿāma" }
+      ]
+    }
+  ]
+}

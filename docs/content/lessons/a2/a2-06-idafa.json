@@ -1,0 +1,50 @@
+{
+  "id": "a2-06-idafa",
+  "level": "a2",
+  "sources": [
+    { "ref": "samy", "loc": "units 21–22" },
+    { "ref": "ryding", "loc": "ch. 8" },
+    { "ref": "abuchacra", "loc": "ch. 12" }
+  ],
+  "sections": [
+    {
+      "id": "structure",
+      "examples": [
+        { "id": "e1", "ar": "بَابُ الْبَيْتِ مَفْتُوحٌ", "tl": "bābu l-bayti maftūḥun" },
+        { "id": "e2", "ar": "هٰذَا كِتَابُ الطَّالِبِ", "tl": "hādhā kitābu ṭ-ṭālibi" },
+        { "id": "e3", "ar": "مَدِينَةُ الْقَاهِرَةِ كَبِيرَةٌ جِدًّا", "tl": "madīnatu l-qāhirati kabīratun jiddan" },
+        { "id": "e4", "ar": "فِنْجَانُ قَهْوَةٍ، مِنْ فَضْلِكَ", "tl": "finjānu qahwatin, min faḍlika" },
+        { "id": "e5", "ar": "مُدِيرُ الشَّرِكَةِ فِي مَكْتَبِهِ", "tl": "mudīru sh-sharikati fī maktabihi" }
+      ]
+    },
+    {
+      "id": "case-definiteness",
+      "examples": [
+        { "id": "e1", "ar": "قَرَأْتُ كِتَابَ الْأُسْتَاذِ", "tl": "qaraʾtu kitāba l-ʾustādhi" },
+        { "id": "e2", "ar": "سَكَنْتُ فِي بَيْتِ جَدِّي", "tl": "sakantu fī bayti jaddī" },
+        { "id": "e3", "ar": "هٰذَا بَيْتُ طَالِبٍ", "tl": "hādhā baytu ṭālibin" },
+        { "id": "e4", "ar": "جَامِعَةُ دِمَشْقَ قَدِيمَةٌ", "tl": "jāmiʿatu dimashqa qadīmatun" },
+        { "id": "e5", "ar": "رَأَيْتُ سَيَّارَةَ الْمُدِيرِ", "tl": "raʾaytu sayyārata l-mudīri" }
+      ]
+    },
+    {
+      "id": "adjectives",
+      "examples": [
+        { "id": "e1", "ar": "بَيْتُ الطَّالِبِ الْجَدِيدُ قَرِيبٌ", "tl": "baytu ṭ-ṭālibi l-jadīdu qarībun" },
+        { "id": "e2", "ar": "بَيْتُ الطَّالِبِ الْجَدِيدِ قَرِيبٌ", "tl": "baytu ṭ-ṭālibi l-jadīdi qarībun" },
+        { "id": "e3", "ar": "سَيَّارَةُ الْمُدِيرِ الْجَدِيدَةُ سَرِيعَةٌ", "tl": "sayyāratu l-mudīri l-jadīdatu sarīʿatun" },
+        { "id": "e4", "ar": "زُرْتُ مَدِينَةَ الْقُدْسِ الْقَدِيمَةَ", "tl": "zurtu madīnata l-qudsi l-qadīmata" },
+        { "id": "e5", "ar": "نَافِذَةُ الْغُرْفَةِ الْكَبِيرَةُ مَفْتُوحَةٌ", "tl": "nāfidhatu l-ghurfati l-kabīratu maftūḥatun" }
+      ]
+    },
+    {
+      "id": "chains",
+      "examples": [
+        { "id": "e1", "ar": "بَابُ بَيْتِ الْمُدِيرِ أَحْمَرُ", "tl": "bābu bayti l-mudīri ʾaḥmaru" },
+        { "id": "e2", "ar": "هُوَ رَئِيسُ قِسْمِ اللُّغَةِ الْعَرَبِيَّةِ", "tl": "huwa raʾīsu qismi l-lughati l-ʿarabiyyati" },
+        { "id": "e3", "ar": "مِفْتَاحُ بَابِ الشَّقَّةِ مَعِي", "tl": "miftāḥu bābi sh-shaqqati maʿī" },
+        { "id": "e4", "ar": "غَدًا يَوْمُ عِيدِ مِيلَادِي", "tl": "ghadan yawmu ʿīdi mīlādī" }
+      ]
+    }
+  ]
+}

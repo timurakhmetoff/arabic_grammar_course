@@ -1,0 +1,58 @@
+{
+  "id": "b2-03-hollow-verbs",
+  "level": "b2",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 32" },
+    { "ref": "ryding", "loc": "ch. 22 §6" },
+    { "ref": "samy", "loc": "unit 48" }
+  ],
+  "sections": [
+    {
+      "id": "past",
+      "tables": [
+        {
+          "id": "types",
+          "columns": [
+            { "key": "type", "type": "text" },
+            { "key": "he", "type": "ar" },
+            { "key": "i", "type": "ar" },
+            { "key": "pres", "type": "ar" },
+            { "key": "jus", "type": "ar" }
+          ],
+          "rows": [
+            { "he": "قَالَ", "i": "قُلْتُ", "pres": "يَقُولُ", "jus": "لَمْ يَقُلْ" },
+            { "he": "بَاعَ", "i": "بِعْتُ", "pres": "يَبِيعُ", "jus": "لَمْ يَبِعْ" },
+            { "he": "نَامَ", "i": "نِمْتُ", "pres": "يَنَامُ", "jus": "لَمْ يَنَمْ" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "قَالَتْ إِنَّهَا مَشْغُولَةٌ", "tl": "qālat ʾinnahā mashghūlatun" },
+        { "id": "e2", "ar": "قُلْتُ لَهُ الْحَقِيقَةَ", "tl": "qultu lahu l-ḥaqīqata" },
+        { "id": "e3", "ar": "بِعْنَا سَيَّارَتَنَا الْقَدِيمَةَ", "tl": "biʿnā sayyāratana l-qadīmata" },
+        { "id": "e4", "ar": "نِمْتُ مُبَكِّرًا أَمْسِ", "tl": "nimtu mubakkiran ʾamsi" },
+        { "id": "e5", "ar": "زَارُونَا فِي الْعِيدِ", "tl": "zārūnā fi l-ʿīdi" }
+      ]
+    },
+    {
+      "id": "imperfect",
+      "examples": [
+        { "id": "e1", "ar": "مَاذَا تَقُولُ؟", "tl": "mādhā taqūlu?" },
+        { "id": "e2", "ar": "يَبِيعُ الْخُضَارَ فِي السُّوقِ", "tl": "yabīʿu l-khuḍāra fi s-sūqi" },
+        { "id": "e3", "ar": "لَمْ أَنَمْ جَيِّدًا", "tl": "lam ʾanam jayyidan" },
+        { "id": "e4", "ar": "قُلْ لِي الْحَقِيقَةَ", "tl": "qul li l-ḥaqīqata" },
+        { "id": "e5", "ar": "لَمْ يَكُنْ هُنَاكَ أَحَدٌ", "tl": "lam yakun hunāka ʾaḥadun" }
+      ]
+    },
+    {
+      "id": "derived",
+      "examples": [
+        { "id": "e1", "ar": "أُرِيدُ أَنْ أَنَامَ قَلِيلًا", "tl": "ʾurīdu ʾan ʾanāma qalīlan" },
+        { "id": "e2", "ar": "اِخْتَرْتُ هٰذَا اللَّوْنَ", "tl": "ikhtartu hādha l-lawna" },
+        { "id": "e3", "ar": "لَا أَسْتَطِيعُ أَنْ أَحْضُرَ", "tl": "lā ʾastaṭīʿu ʾan ʾaḥḍura" },
+        { "id": "e4", "ar": "أَقَامَتِ الْجَامِعَةُ حَفْلًا كَبِيرًا", "tl": "ʾaqāmati l-jāmiʿatu ḥaflan kabīran" },
+        { "id": "e5", "ar": "الْبَائِعُ لَطِيفٌ", "tl": "al-bāʾiʿu laṭīfun" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "a1-13-questions",
+  "level": "a1",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 17" },
+    { "ref": "samy", "loc": "unit 27" },
+    { "ref": "abuchacra", "loc": "ch. 24" }
+  ],
+  "sections": [
+    {
+      "id": "yes-no",
+      "examples": [
+        { "id": "e1", "ar": "هَلْ أَنْتَ طَالِبٌ؟ نَعَمْ، أَنَا طَالِبٌ", "tl": "hal ʾanta ṭālibun? naʿam, ʾanā ṭālibun" },
+        { "id": "e2", "ar": "هَلِ الْبَيْتُ بَعِيدٌ؟ لَا، هُوَ قَرِيبٌ", "tl": "hali l-baytu baʿīdun? lā, huwa qarībun" },
+        { "id": "e3", "ar": "أَأَنْتِ مِنْ سُورِيَّةَ؟", "tl": "ʾa-ʾanti min sūriyyata?" },
+        { "id": "e4", "ar": "أَهٰذَا كِتَابُكَ؟", "tl": "ʾa-hādhā kitābuka?" },
+        { "id": "e5", "ar": "هَلْ عِنْدَكَ سَيَّارَةٌ؟", "tl": "hal ʿindaka sayyāratun?" }
+      ]
+    },
+    {
+      "id": "wh-words",
+      "tables": [
+        {
+          "id": "words",
+          "columns": [
+            { "key": "ar", "type": "ar" },
+            { "key": "tl", "type": "tl" },
+            { "key": "en", "type": "text" }
+          ],
+          "rows": [
+            { "ar": "مَنْ", "tl": "man" },
+            { "ar": "مَا", "tl": "mā" },
+            { "ar": "مَاذَا", "tl": "mādhā" },
+            { "ar": "أَيْنَ", "tl": "ʾayna" },
+            { "ar": "مَتَى", "tl": "matā" },
+            { "ar": "كَيْفَ", "tl": "kayfa" },
+            { "ar": "كَمْ", "tl": "kam" },
+            { "ar": "لِمَاذَا", "tl": "limādhā" },
+            { "ar": "أَيُّ", "tl": "ʾayyu" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "مَنْ هٰذِهِ؟ هٰذِهِ أُخْتِي", "tl": "man hādhihi? hādhihi ʾukhtī" },
+        { "id": "e2", "ar": "مَا هٰذَا؟ هٰذَا قَامُوسٌ", "tl": "mā hādhā? hādhā qāmūsun" },
+        { "id": "e3", "ar": "أَيْنَ الْمَحَطَّةُ؟", "tl": "ʾayna l-maḥaṭṭatu?" },
+        { "id": "e4", "ar": "كَيْفَ حَالُكَ؟", "tl": "kayfa ḥāluka?" },
+        { "id": "e5", "ar": "مَتَى الدَّرْسُ؟", "tl": "matā d-darsu?" }
+      ]
+    },
+    {
+      "id": "special",
+      "examples": [
+        { "id": "e1", "ar": "مَاذَا تَدْرُسُ؟", "tl": "mādhā tadrusu?" },
+        { "id": "e2", "ar": "كَمْ طَالِبًا فِي الْفَصْلِ؟", "tl": "kam ṭāliban fi l-faṣli?" },
+        { "id": "e3", "ar": "لِمَاذَا أَنْتَ هُنَا؟", "tl": "limādhā ʾanta hunā?" },
+        { "id": "e4", "ar": "مِنْ أَيْنَ أَنْتِ؟", "tl": "min ʾayna ʾanti?" },
+        { "id": "e5", "ar": "أَيُّ كِتَابٍ هٰذَا؟", "tl": "ʾayyu kitābin hādhā?" }
+      ]
+    }
+  ]
+}

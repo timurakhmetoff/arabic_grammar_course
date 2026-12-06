@@ -1,0 +1,49 @@
+{
+  "id": "c1-07-tawabi",
+  "level": "c1",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 8 §2, ch. 9, ch. 18" },
+    { "ref": "abuchacra", "loc": "ch. 16" },
+    { "ref": "beeston", "loc": "Qualifying Clauses" }
+  ],
+  "sections": [
+    {
+      "id": "nat",
+      "examples": [
+        { "id": "e1", "ar": "جَاءَ الرَّجُلُ الْكَرِيمُ", "tl": "jāʾa r-rajulu l-karīmu" },
+        { "id": "e2", "ar": "مَرَرْتُ بِرَجُلٍ كَرِيمٍ أَبُوهُ", "tl": "marartu bi-rajulin karīmin ʾabūhu" },
+        { "id": "e3", "ar": "رَأَيْتُ امْرَأَةً حَسَنًا خُلُقُهَا", "tl": "raʾaytu mraʾatan ḥasanan khuluquhā" },
+        { "id": "e4", "ar": "هٰذَا طَالِبٌ يُحِبُّ الْقِرَاءَةَ", "tl": "hādhā ṭālibun yuḥibbu l-qirāʾata" }
+      ]
+    },
+    {
+      "id": "tawkid",
+      "examples": [
+        { "id": "e1", "ar": "جَاءَ الْمُدِيرُ نَفْسُهُ", "tl": "jāʾa l-mudīru nafsuhu" },
+        { "id": "e2", "ar": "قَرَأْتُ الْكِتَابَ كُلَّهُ", "tl": "qaraʾtu l-kitāba kullahu" },
+        { "id": "e3", "ar": "حَضَرَ الطُّلَّابُ جَمِيعُهُمْ", "tl": "ḥaḍara ṭ-ṭullābu jamīʿuhum" },
+        { "id": "e4", "ar": "نَجَحَ الطَّالِبَانِ كِلَاهُمَا", "tl": "najaḥa ṭ-ṭālibāni kilāhumā" },
+        { "id": "e5", "ar": "قَابَلْتُ الْوَزِيرَ عَيْنَهُ", "tl": "qābaltu l-wazīra ʿaynahu" }
+      ]
+    },
+    {
+      "id": "badal",
+      "examples": [
+        { "id": "e1", "ar": "جَاءَ أَخُوكَ زَيْدٌ", "tl": "jāʾa ʾakhūka zaydun" },
+        { "id": "e2", "ar": "قَرَأْتُ الْكِتَابَ نِصْفَهُ", "tl": "qaraʾtu l-kitāba niṣfahu" },
+        { "id": "e3", "ar": "أَعْجَبَنِي الطَّالِبُ أَدَبُهُ", "tl": "ʾaʿjabani ṭ-ṭālibu ʾadabuhu" },
+        { "id": "e4", "ar": "رَوَى الْحَدِيثَ الصَّحَابِيُّ أَبُو هُرَيْرَةَ", "tl": "rawa l-ḥadītha ṣ-ṣaḥābiyyu ʾabū hurayrata" }
+      ]
+    },
+    {
+      "id": "atf",
+      "examples": [
+        { "id": "e1", "ar": "جَاءَ زَيْدٌ وَعَلِيٌّ", "tl": "jāʾa zaydun wa-ʿaliyyun" },
+        { "id": "e2", "ar": "أَتَشْرَبُ شَايًا أَمْ قَهْوَةً؟", "tl": "ʾa-tashrabu shāyan ʾam qahwatan?" },
+        { "id": "e3", "ar": "خُذْ هٰذَا أَوْ ذَاكَ", "tl": "khudh hādhā ʾaw dhāka" },
+        { "id": "e4", "ar": "مَا جَاءَ زَيْدٌ بَلْ عَلِيٌّ", "tl": "mā jāʾa zaydun bal ʿaliyyun" },
+        { "id": "e5", "ar": "قَرَأْتُ الْكِتَابَ لَا الْمَجَلَّةَ", "tl": "qaraʾtu l-kitāba la l-majallata" }
+      ]
+    }
+  ]
+}

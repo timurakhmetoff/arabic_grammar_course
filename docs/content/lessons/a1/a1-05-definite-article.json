@@ -1,0 +1,65 @@
+{
+  "id": "a1-05-definite-article",
+  "level": "a1",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 8–9" },
+    { "ref": "samy", "loc": "unit 23" },
+    { "ref": "ryding", "loc": "ch. 7 §4" },
+    { "ref": "beeston", "loc": "Nouns and Adjectives" }
+  ],
+  "sections": [
+    {
+      "id": "al",
+      "examples": [
+        { "id": "e1", "ar": "كِتَابٌ جَدِيدٌ", "tl": "kitābun jadīdun" },
+        { "id": "e2", "ar": "الْكِتَابُ جَدِيدٌ", "tl": "al-kitābu jadīdun" },
+        { "id": "e3", "ar": "هٰذَا قَلَمٌ، وَالْقَلَمُ أَزْرَقُ", "tl": "hādhā qalamun, wa-l-qalamu ʾazraqu" },
+        { "id": "e4", "ar": "الْمَدْرَسَةُ كَبِيرَةٌ", "tl": "al-madrasatu kabīratun" },
+        { "id": "e5", "ar": "الْحَيَاةُ جَمِيلَةٌ", "tl": "al-ḥayātu jamīlatun" }
+      ]
+    },
+    {
+      "id": "moon",
+      "tables": [
+        {
+          "id": "letters",
+          "columns": [
+            { "key": "group", "type": "text" },
+            { "key": "letters", "type": "ar-letter" }
+          ],
+          "rows": [
+            { "letters": "ء ب ج ح خ ع غ ف ق ك م ه و ي" },
+            { "letters": "ت ث د ذ ر ز س ش ص ض ط ظ ل ن" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "الْقَمَرُ جَمِيلٌ", "tl": "al-qamaru jamīlun" },
+        { "id": "e2", "ar": "الْبَابُ مَفْتُوحٌ", "tl": "al-bābu maftūḥun" },
+        { "id": "e3", "ar": "الْحَدِيقَةُ وَاسِعَةٌ", "tl": "al-ḥadīqatu wāsiʿatun" },
+        { "id": "e4", "ar": "الْأُمُّ فِي الْمَطْبَخِ", "tl": "al-ʾummu fī l-maṭbakhi" },
+        { "id": "e5", "ar": "الْيَوْمُ حَارٌّ", "tl": "al-yawmu ḥārrun" }
+      ]
+    },
+    {
+      "id": "sun",
+      "examples": [
+        { "id": "e1", "ar": "الشَّمْسُ حَارَّةٌ", "tl": "ash-shamsu ḥārratun" },
+        { "id": "e2", "ar": "الطَّالِبُ مُجْتَهِدٌ", "tl": "aṭ-ṭālibu mujtahidun" },
+        { "id": "e3", "ar": "الدَّرْسُ سَهْلٌ", "tl": "ad-darsu sahlun" },
+        { "id": "e4", "ar": "النَّهْرُ طَوِيلٌ", "tl": "an-nahru ṭawīlun" },
+        { "id": "e5", "ar": "اللَّيْلُ هَادِئٌ", "tl": "al-laylu hādiʾun" }
+      ]
+    },
+    {
+      "id": "wasla",
+      "examples": [
+        { "id": "e1", "ar": "الْوَلَدُ فِي الْبَيْتِ", "tl": "al-waladu fī l-bayti" },
+        { "id": "e2", "ar": "الْقَلَمُ وَالْكِتَابُ", "tl": "al-qalamu wa-l-kitābu" },
+        { "id": "e3", "ar": "ذَهَبْتُ إِلَى السُّوقِ", "tl": "dhahabtu ʾilā s-sūqi" },
+        { "id": "e4", "ar": "كَتَبْتُ بِالْقَلَمِ", "tl": "katabtu bi-l-qalami" },
+        { "id": "e5", "ar": "الْهَدِيَّةُ لِلْأُمِّ", "tl": "al-hadiyyatu li-l-ʾummi" }
+      ]
+    }
+  ]
+}

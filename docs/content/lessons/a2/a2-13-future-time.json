@@ -1,0 +1,60 @@
+{
+  "id": "a2-13-future-time",
+  "level": "a2",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 21 §2, ch. 11 §4" },
+    { "ref": "abuchacra", "loc": "ch. 17, 35" },
+    { "ref": "samy", "loc": "units 25, 45" }
+  ],
+  "sections": [
+    {
+      "id": "sa-sawfa",
+      "examples": [
+        { "id": "e1", "ar": "سَأَكْتُبُ الرِّسَالَةَ غَدًا", "tl": "saʾaktubu r-risālata ghadan" },
+        { "id": "e2", "ar": "سَوْفَ نُسَافِرُ فِي الصَّيْفِ", "tl": "sawfa nusāfiru fi ṣ-ṣayfi" },
+        { "id": "e3", "ar": "سَتَدْرُسُ سَلْمَى الطِّبَّ", "tl": "satadrusu salma ṭ-ṭibba" },
+        { "id": "e4", "ar": "مَتَى سَتَرْجِعُ؟", "tl": "matā satarjiʿu?" },
+        { "id": "e5", "ar": "سَيَصِلُ الْقِطَارُ بَعْدَ سَاعَةٍ", "tl": "sayaṣilu l-qiṭāru baʿda sāʿatin" }
+      ]
+    },
+    {
+      "id": "lan",
+      "examples": [
+        { "id": "e1", "ar": "لَنْ أَذْهَبَ إِلَى الْحَفْلَةِ", "tl": "lan ʾadhhaba ʾila l-ḥaflati" },
+        { "id": "e2", "ar": "لَنْ نَنْسَى هٰذَا الْيَوْمَ", "tl": "lan nansā hādha l-yawma" },
+        { "id": "e3", "ar": "لَنْ تَجِدَ مِثْلَهُ", "tl": "lan tajida mithlahu" },
+        { "id": "e4", "ar": "لَنْ يَحْضُرَ الْمُدِيرُ الِاجْتِمَاعَ", "tl": "lan yaḥḍura l-mudīru l-ijtimāʿa" }
+      ]
+    },
+    {
+      "id": "time",
+      "tables": [
+        {
+          "id": "words",
+          "columns": [
+            { "key": "ar", "type": "ar" },
+            { "key": "tl", "type": "tl" },
+            { "key": "en", "type": "text" }
+          ],
+          "rows": [
+            { "ar": "أَمْسِ", "tl": "ʾamsi" },
+            { "ar": "الْيَوْمَ", "tl": "al-yawma" },
+            { "ar": "غَدًا", "tl": "ghadan" },
+            { "ar": "الْآنَ", "tl": "al-ʾāna" },
+            { "ar": "صَبَاحًا", "tl": "ṣabāḥan" },
+            { "ar": "مَسَاءً", "tl": "masāʾan" },
+            { "ar": "قَبْلَ", "tl": "qabla" },
+            { "ar": "بَعْدَ", "tl": "baʿda" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "أَعْمَلُ مِنَ الصَّبَاحِ إِلَى الْمَسَاءِ", "tl": "ʾaʿmalu mina ṣ-ṣabāḥi ʾila l-masāʾi" },
+        { "id": "e2", "ar": "يَوْمُ الْجُمُعَةِ عُطْلَةٌ", "tl": "yawmu l-jumuʿati ʿuṭlatun" },
+        { "id": "e3", "ar": "رَجَعْتُ أَمْسِ، وَسَأُسَافِرُ بَعْدَ أُسْبُوعٍ", "tl": "rajaʿtu ʾamsi, wa-saʾusāfiru baʿda ʾusbūʿin" },
+        { "id": "e4", "ar": "أَشْرَبُ الْقَهْوَةَ كُلَّ صَبَاحٍ", "tl": "ʾashrabu l-qahwata kulla ṣabāḥin" },
+        { "id": "e5", "ar": "أَقْرَأُ قَلِيلًا قَبْلَ النَّوْمِ", "tl": "ʾaqraʾu qalīlan qabla n-nawmi" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "title": "The alphabet and letter joining",
+  "summary": "Arabic is written from right to left in a joined-up script of 28 letters. Once you know how the letters connect, every word on the page becomes readable.",
+  "intro": "Before any grammar, you need to see Arabic the way a reader does. Four facts carry you a long way:\n\n1. Arabic runs **from right to left**, and there are **no capital letters**.\n2. The script is **cursive**: inside a word, letters join to their neighbours, like joined-up handwriting.\n3. Because of this, most letters have **up to four shapes**, depending on where they sit in the word.\n4. Many letters share a basic body and are told apart **only by dots**.\n\nThe alphabet writes consonants and long vowels. Short vowels are added as small signs above or below the letters. In this course those signs are always printed in **red**. They are the subject of the next lesson; for now, focus on the black letters.",
+  "sections": {
+    "direction": {
+      "title": "Twenty-eight letters, right to left",
+      "body": "Here is the full alphabet in its traditional order, with the name of each letter and a rough guide to its sound. Several sounds have no English equivalent: the throat sounds ح and ع, and the four **emphatic** consonants ص ض ط ظ, which are pronounced with the back of the tongue raised so that neighbouring vowels sound darker. Learn them from audio; the descriptions below are only reminders.",
+      "tables": {
+        "alphabet": {
+          "headers": { "letter": "Letter", "name": "Name", "tl": "Transliteration", "sound": "Sound" },
+          "rows": [
+            { "sound": "Long *ā*; also a seat for hamza" },
+            { "sound": "*b* as in *bed*" },
+            { "sound": "*t* as in *ten*" },
+            { "sound": "*th* as in *think*" },
+            { "sound": "*j* as in *jam*" },
+            { "sound": "Breathy *h* squeezed from the throat" },
+            { "sound": "*kh* as in Scottish *loch*" },
+            { "sound": "*d* as in *door*" },
+            { "sound": "*th* as in *this*" },
+            { "sound": "Tapped or rolled *r*" },
+            { "sound": "*z* as in *zoo*" },
+            { "sound": "*s* as in *sun*" },
+            { "sound": "*sh* as in *shop*" },
+            { "sound": "Emphatic (heavy) *s*" },
+            { "sound": "Emphatic *d*" },
+            { "sound": "Emphatic *t*" },
+            { "sound": "Emphatic *th* as in *this*" },
+            { "sound": "Voiced constriction deep in the throat" },
+            { "sound": "Gargled *gh*, like a French *r*" },
+            { "sound": "*f* as in *far*" },
+            { "sound": "*q*: a *k* made at the very back of the mouth" },
+            { "sound": "*k* as in *kit*" },
+            { "sound": "*l* as in *lip*" },
+            { "sound": "*m* as in *man*" },
+            { "sound": "*n* as in *net*" },
+            { "sound": "*h* as in *hat*, also at the end of a syllable" },
+            { "sound": "*w* as in *wet*; also long *ū*" },
+            { "sound": "*y* as in *yes*; also long *ī*" }
+          ]
+        }
+      },
+      "after": "A twenty-ninth sign, **hamza** (ء), marks a glottal stop. It usually sits on a carrier letter and has a lesson of its own (Lesson 3). In the examples below, notice two things: the first word of each sentence is the one on the **right**, and letters inside a word are linked.",
+      "examples": {
+        "e1": { "tr": "This is a door.", "note": "Read from the right: هٰذَا comes first. In بَابٌ the first ب joins the alif, but alif never joins the letter after it, so the final ب has to stand alone." },
+        "e2": { "tr": "A beautiful house.", "note": "Every letter of بَيْتٌ connects to the next, giving one unbroken shape. This is the normal situation inside an Arabic word." },
+        "e3": { "tr": "I am a student.", "note": "Spaces separate words exactly as in English. Inside طَالِبٌ the alif breaks the chain, so the word is written in two connected pieces." },
+        "e4": { "tr": "The boy is in the house.", "note": "There are no capital letters, so a sentence simply begins with its first letter. The word for “the” is written joined to its noun: الْوَلَدُ is a single word on the page." },
+        "e5": { "tr": "Peace be upon you. (the everyday greeting)", "note": "In عَلَيْكُمْ four letters join in a row before the final م. Long chains like this are common; only six letters ever interrupt them (section 3)." }
+      }
+    },
+    "forms": {
+      "title": "One letter, four shapes",
+      "body": "A letter's shape depends on its neighbours. It can be **isolated** (no connection), **initial** (joined only to the following letter), **medial** (joined on both sides) or **final** (joined only to the preceding letter). The core of the letter stays recognisable; what changes is the tail or the connecting stroke. In the table, the short line (ـ) stands for the join to a neighbouring letter.",
+      "tables": {
+        "shapes": {
+          "headers": { "tl": "Letter", "iso": "Isolated", "ini": "Initial", "med": "Medial", "fin": "Final" }
+        }
+      },
+      "after": "> The two letters that change most are ع (an open hook at the start, a small closed loop in the middle) and ه (initial هـ and medial ـهـ look nothing like the isolated form). Give them extra attention.",
+      "examples": {
+        "e1": { "tr": "I have work.", "note": "Both words begin with ع in its initial shape (عـ), an open hook. Compare its final shape in the next example." },
+        "e2": { "tr": "Saʿīd is with Samīr.", "note": "ع appears in the middle of سَعِيدٌ (ـعـ, a small closed loop) and at the end of مَعَ (ـع, with a tail). Same letter, two very different shapes." },
+        "e3": { "tr": "He is here.", "note": "Both words start with ه in its initial shape (هـ). It joins the following letter, which is why it looks so different from the isolated ه in the table." },
+        "e4": { "tr": "His face is beautiful.", "note": "وَجْهُهُ contains ه twice: first in its medial shape (ـهـ), then in its final shape (ـه). The second one is the ending meaning “his” (Lesson 11)." },
+        "e5": { "tr": "Your book is big.", "note": "ك has its initial shape at the start of كِتَابُكَ and كَبِيرٌ (كـ), and its final shape at the end of كِتَابُكَ (ـك), where it means “your”." }
+      }
+    },
+    "non-connectors": {
+      "title": "The six letters that never join forward",
+      "body": "Six letters join to the letter **before** them but never to the letter **after** them: ا د ذ ر ز و. Whatever follows one of them starts a fresh cluster, in its initial or isolated shape. This is why Arabic words often look like a row of separate pieces. It is not a spacing error: these letters simply do not join forward.",
+      "tables": {
+        "six": {
+          "headers": { "letter": "Letter", "tl": "Name", "word": "In a word", "gloss": "Meaning" },
+          "rows": [
+            { "gloss": "a door" },
+            { "gloss": "a boy" },
+            { "gloss": "delicious" },
+            { "gloss": "cold (n.)" },
+            { "gloss": "bread" },
+            { "gloss": "a day" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "The lesson is easy.", "note": "In الدَّرْسُ both د and ر refuse to join forward, so the word falls into four pieces even though it is a single word." },
+        "e2": { "tr": "This is a rose.", "note": "وَرْدَةٌ is made only of non-connecting letters followed by ة, so not one of its letters touches the next." },
+        "e3": { "tr": "Zayd went to the house.", "note": "ذ ز د ا ر are all non-connectors. They still join the letter **before** them: in الدَّارِ the د is attached to the preceding لـ." },
+        "e4": { "tr": "Zayd's house is near.", "note": "In دَارُ, د does not join the alif and the alif does not join ر, so all three letters stand apart." },
+        "e5": { "tr": "I want paper.", "note": "After the non-connectors أ and ر in أُرِيدُ, the letter ي begins a new cluster in its initial shape (يـ) and joins the final د." }
+      }
+    },
+    "dots": {
+      "title": "Letters told apart by dots",
+      "body": "Many letters share a body and differ only in the **number and position of their dots**. Train your eye to check the dots every time; a single dot changes the word completely.",
+      "tables": {
+        "families": {
+          "headers": { "letters": "Letters", "tl": "Sounds", "how": "How to tell them apart" },
+          "rows": [
+            { "how": "One dot below, two above, three above, one above (taller tooth), two below" },
+            { "how": "One dot below, no dot, one dot above" },
+            { "how": "No dot, one dot above" },
+            { "how": "No dot, one dot above" },
+            { "how": "No dots, three dots above" },
+            { "how": "No dot, one dot above" },
+            { "how": "No dot, one dot above" },
+            { "how": "No dot, one dot above" },
+            { "how": "One dot above, two dots above (and a deeper tail)" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "This is a girl in a house.", "note": "بِنْتٌ (girl) and بَيْتٍ (house) are built from the same three letter-bodies; only the dots of the middle letter differ." },
+        "e2": { "tr": "The weather is hot.", "note": "ج (dot below) and ح (no dot) share one shape. With a dot above, the same shape is خ." },
+        "e3": { "tr": "Samīr drank the tea.", "note": "س has no dots and ش has three; otherwise the two letters are identical." },
+        "e4": { "tr": "I have a room.", "note": "ع and غ differ only by the single dot above غ." },
+        "e5": { "tr": "The cat is on the chair.", "note": "فَوْقَ (on top of) contains both ف (one dot) and ق (two dots) side by side, a handy pair to compare." }
+      }
+    }
+  },
+  "takeaways": [
+    "Arabic is read right to left; there are no capital letters.",
+    "Inside a word, letters join. Most letters have isolated, initial, medial and final shapes.",
+    "Six letters (ا د ذ ر ز و) never join the letter after them, so words often appear in several pieces.",
+    "Many letters differ only in their dots: always check the number and position of dots.",
+    "Short vowels are small signs added to the letters, printed in red in this course; they come next."
+  ]
+}

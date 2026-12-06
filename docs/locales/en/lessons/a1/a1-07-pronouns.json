@@ -1,0 +1,75 @@
+{
+  "title": "Personal pronouns",
+  "summary": "Arabic has twelve independent pronouns. It distinguishes masculine and feminine “you”, has separate forms for exactly two people (the dual), and uses “he” and “she” for things as well as people.",
+  "intro": "English gets by with seven subject pronouns (I, you, he, she, it, we, they). Arabic makes two extra distinctions:\n\n- **gender in the 2nd and 3rd person**: “you” addressed to a man (أَنْتَ) is different from “you” addressed to a woman (أَنْتِ), and there are separate masculine and feminine plurals;\n- **number: singular, dual, plural**: the dual is used for exactly two people or things.\n\nThese independent pronouns are mostly used as the **subject of a nominal sentence**, the topic of Lesson 8. With verbs they are usually unnecessary, because the verb ending already shows the person.",
+  "sections": {
+    "singular": {
+      "title": "The singular: I, you, he, she",
+      "body": "Here is the complete set for reference. This section practises the five singular pronouns; the plural and the dual follow. The 1st person (“I”, “we”) does not distinguish gender.",
+      "tables": {
+        "all": {
+          "headers": { "ar": "Pronoun", "tl": "Transliteration", "en": "Meaning" },
+          "rows": [
+            { "en": "I" },
+            { "en": "you (to one man)" },
+            { "en": "you (to one woman)" },
+            { "en": "he; it (masc.)" },
+            { "en": "she; it (fem.)" },
+            { "en": "we (two or more)" },
+            { "en": "you (men, or a mixed group)" },
+            { "en": "you (women only)" },
+            { "en": "they (men, or a mixed group)" },
+            { "en": "they (women only)" },
+            { "en": "you two (any gender)" },
+            { "en": "they two (any gender)" }
+          ]
+        }
+      },
+      "after": "> The final alif of أَنَا is written but pronounced short in normal speech: *ʾana*.",
+      "examples": {
+        "e1": { "tr": "I am a student. (said by a man)", "note": "أَنَا is the same for men and women; the noun after it shows the gender. A woman says أَنَا طَالِبَةٌ." },
+        "e2": { "tr": "You are an engineer. (to a man)", "note": "أَنْتَ with fatḥa is addressed to a man." },
+        "e3": { "tr": "You are a doctor. (to a woman)", "note": "أَنْتِ with kasra is addressed to a woman, and the noun is feminine to match: طَبِيبَةٌ." },
+        "e4": { "tr": "He is from Lebanon.", "note": "هُوَ *huwa*. Some country names, like لُبْنَانَ, take fatḥa rather than kasra after a preposition; the B1 lesson on [diptotes](lesson:b1-14-diptotes) explains why." },
+        "e5": { "tr": "She is a teacher.", "note": "هِيَ *hiya*, followed by the feminine noun مُعَلِّمَةٌ." }
+      }
+    },
+    "plural": {
+      "title": "The plural: we, you, they",
+      "body": "Plural pronouns refer to **three or more** people. The masculine forms (أَنْتُمْ, هُمْ) are used for groups of men **and for mixed groups**; the feminine forms (أَنْتُنَّ, هُنَّ) only for groups made up entirely of women.",
+      "examples": {
+        "e1": { "tr": "We are students.", "note": "نَحْنُ serves for any group including the speaker, male or female." },
+        "e2": { "tr": "You are friends. (to men or a mixed group)", "note": "أَنْتُمْ with a plural noun. أَصْدِقَاءُ is the plural of صَدِيقٌ “friend”." },
+        "e3": { "tr": "You are teachers. (to women)", "note": "أَنْتُنَّ is used only when every person addressed is a woman; the noun is the feminine plural مُعَلِّمَاتٌ." },
+        "e4": { "tr": "They are engineers. (men or mixed)", "note": "هُمْ with the masculine plural ending ـُونَ." },
+        "e5": { "tr": "They are students. (women)", "note": "هُنَّ with the feminine plural ending ـَاتٌ." }
+      }
+    },
+    "dual": {
+      "title": "The dual: exactly two",
+      "body": "When talking to or about **exactly two** people, Arabic uses the dual: أَنْتُمَا “you two” and هُمَا “they two”. These forms do not distinguish gender. There is no separate dual for “we”: نَحْنُ covers two as well. Nouns have dual endings too (ـَانِ), studied fully at A2.",
+      "examples": {
+        "e1": { "tr": "You two are students.", "note": "أَنْتُمَا with the dual noun طَالِبَانِ “two students”." },
+        "e2": { "tr": "They are two brothers.", "note": "هُمَا with أَخَوَانِ, the dual of أَخٌ “brother”." },
+        "e3": { "tr": "They are two girls.", "note": "The same هُمَا is used for two women: بِنْتَانِ." },
+        "e4": { "tr": "We are two friends.", "note": "There is no dual “we”: نَحْنُ is used, but the noun is dual: صَدِيقَانِ." }
+      }
+    },
+    "it": {
+      "title": "Saying “it”",
+      "body": "Arabic has no neuter pronoun. Because every noun is masculine or feminine, “it” is simply هُوَ for a masculine noun and هِيَ for a feminine one. Do not translate هُوَ as “he” when it refers to a thing.",
+      "examples": {
+        "e1": { "tr": "Where is the book? It is on the desk.", "note": "كِتَابٌ is masculine, so “it” is هُوَ." },
+        "e2": { "tr": "Where is the car? It is in front of the house.", "note": "سَيَّارَةٌ is feminine, so “it” is هِيَ." },
+        "e3": { "tr": "This is my house; it is small.", "note": "بَيْتٌ is masculine: هُوَ صَغِيرٌ." },
+        "e4": { "tr": "This is my city; it is old.", "note": "مَدِينَةٌ is feminine: هِيَ قَدِيمَةٌ." }
+      }
+    }
+  },
+  "takeaways": [
+    "There are twelve pronouns: 1st person أَنَا / نَحْنُ; 2nd and 3rd person each split by gender and number.",
+    "Masculine plural forms also cover mixed groups; feminine plurals are for women only.",
+    "أَنْتُمَا and هُمَا are dual forms for exactly two people, of any gender.",
+    "“It” is هُوَ or هِيَ depending on the gender of the noun."
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "b1-01-subjunctive",
+  "level": "b1",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 34 §2" },
+    { "ref": "abuchacra", "loc": "ch. 28" },
+    { "ref": "samy", "loc": "units 5, 32" }
+  ],
+  "sections": [
+    {
+      "id": "forms",
+      "tables": [
+        {
+          "id": "conj",
+          "columns": [
+            { "key": "pron", "type": "ar" },
+            { "key": "ind", "type": "ar" },
+            { "key": "subj", "type": "ar" }
+          ],
+          "rows": [
+            { "pron": "أَنَا", "ind": "أَكْتُبُ", "subj": "أَنْ أَكْتُبَ" },
+            { "pron": "أَنْتَ", "ind": "تَكْتُبُ", "subj": "أَنْ تَكْتُبَ" },
+            { "pron": "أَنْتِ", "ind": "تَكْتُبِينَ", "subj": "أَنْ تَكْتُبِي" },
+            { "pron": "هُوَ", "ind": "يَكْتُبُ", "subj": "أَنْ يَكْتُبَ" },
+            { "pron": "نَحْنُ", "ind": "نَكْتُبُ", "subj": "أَنْ نَكْتُبَ" },
+            { "pron": "أَنْتُمْ", "ind": "تَكْتُبُونَ", "subj": "أَنْ تَكْتُبُوا" },
+            { "pron": "هُمْ", "ind": "يَكْتُبُونَ", "subj": "أَنْ يَكْتُبُوا" },
+            { "pron": "هُنَّ", "ind": "يَكْتُبْنَ", "subj": "أَنْ يَكْتُبْنَ" },
+            { "pron": "هُمَا", "ind": "يَكْتُبَانِ", "subj": "أَنْ يَكْتُبَا" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "أُرِيدُ أَنْ أَشْرَبَ الْقَهْوَةَ", "tl": "ʾurīdu ʾan ʾashraba l-qahwata" },
+        { "id": "e2", "ar": "يَجِبُ أَنْ تَدْرُسِي كُلَّ يَوْمٍ", "tl": "yajibu ʾan tadrusī kulla yawmin" },
+        { "id": "e3", "ar": "يُرِيدُونَ أَنْ يَسْكُنُوا قُرْبَ الْبَحْرِ", "tl": "yurīdūna ʾan yaskunū qurba l-baḥri" },
+        { "id": "e4", "ar": "لَنْ يَفْهَمُوا هٰذَا", "tl": "lan yafhamū hādhā" },
+        { "id": "e5", "ar": "هَلْ تُحِبَّانِ أَنْ تَلْعَبَا مَعَنَا؟", "tl": "hal tuḥibbāni ʾan talʿabā maʿanā?" }
+      ]
+    },
+    {
+      "id": "particles",
+      "examples": [
+        { "id": "e1", "ar": "جِئْتُ إِلَى مِصْرَ لِأَتَعَلَّمَ الْعَرَبِيَّةَ", "tl": "jiʾtu ʾilā miṣra li-ʾataʿallama l-ʿarabiyyata" },
+        { "id": "e2", "ar": "أَدْرُسُ كَثِيرًا كَيْ أَنْجَحَ", "tl": "ʾadrusu kathīran kay ʾanjaḥa" },
+        { "id": "e3", "ar": "سَأَنْتَظِرُ حَتَّى تَرْجِعَ", "tl": "saʾantaẓiru ḥattā tarjiʿa" },
+        { "id": "e4", "ar": "لَنْ أَنْسَاكَ أَبَدًا", "tl": "lan ʾansāka ʾabadan" },
+        { "id": "e5", "ar": "يُمْكِنُكَ أَنْ تَجْلِسَ هُنَا", "tl": "yumkinuka ʾan tajlisa hunā" }
+      ]
+    },
+    {
+      "id": "an-clause",
+      "examples": [
+        { "id": "e1", "ar": "مِنَ الضَّرُورِيِّ أَنْ نَتَكَلَّمَ", "tl": "mina ḍ-ḍarūriyyi ʾan natakallama" },
+        { "id": "e2", "ar": "أَقْرَأُ قَلِيلًا قَبْلَ أَنْ أَنَامَ", "tl": "ʾaqraʾu qalīlan qabla ʾan ʾanāma" },
+        { "id": "e3", "ar": "خَرَجْنَا بَعْدَ أَنْ أَكَلْنَا", "tl": "kharajnā baʿda ʾan ʾakalnā" },
+        { "id": "e4", "ar": "أُحِبُّ أَنْ أَقْرَأَ، أَيْ أُحِبُّ الْقِرَاءَةَ", "tl": "ʾuḥibbu ʾan ʾaqraʾa, ʾay ʾuḥibbu l-qirāʾata" }
+      ]
+    }
+  ]
+}

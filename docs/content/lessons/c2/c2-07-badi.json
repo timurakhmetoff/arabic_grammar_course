@@ -1,0 +1,34 @@
+{
+  "id": "c2-07-badi",
+  "level": "c2",
+  "sources": [],
+  "sections": [
+    {
+      "id": "jinas",
+      "examples": [
+        { "id": "e1", "ar": "وَيَوْمَ تَقُومُ السَّاعَةُ يُقْسِمُ الْمُجْرِمُونَ مَا لَبِثُوا غَيْرَ سَاعَةٍ", "tl": "wa-yawma taqūmu s-sāʿatu yuqsimu l-mujrimūna mā labithū ghayra sāʿatin" },
+        { "id": "e2", "ar": "وَهُمْ يَنْهَوْنَ عَنْهُ وَيَنْأَوْنَ عَنْهُ", "tl": "wa-hum yanhawna ʿanhu wa-yanʾawna ʿanhu" },
+        { "id": "e3", "ar": "الْخَيْلُ مَعْقُودٌ فِي نَوَاصِيهَا الْخَيْرُ", "tl": "al-khaylu maʿqūdun fī nawāṣīha l-khayru" },
+        { "id": "e4", "ar": "فَأَمَّا الْيَتِيمَ فَلَا تَقْهَرْ، وَأَمَّا السَّائِلَ فَلَا تَنْهَرْ", "tl": "fa-ʾamma l-yatīma fa-lā taqhar, wa-ʾamma s-sāʾila fa-lā tanhar" }
+      ]
+    },
+    {
+      "id": "saj",
+      "examples": [
+        { "id": "e1", "ar": "مَنْ جَدَّ وَجَدَ، وَمَنْ زَرَعَ حَصَدَ", "tl": "man jadda wajada, wa-man zaraʿa ḥaṣada" },
+        { "id": "e2", "ar": "اللّٰهُمَّ أَعْطِ مُنْفِقًا خَلَفًا، وَأَعْطِ مُمْسِكًا تَلَفًا", "tl": "allāhumma ʾaʿṭi munfiqan khalafan, wa-ʾaʿṭi mumsikan talafan" },
+        { "id": "e3", "ar": "فِيهَا سُرُرٌ مَرْفُوعَةٌ، وَأَكْوَابٌ مَوْضُوعَةٌ", "tl": "fīhā sururun marfūʿatun, wa-ʾakwābun mawḍūʿatun" },
+        { "id": "e4", "ar": "الْحُرُّ إِذَا وَعَدَ وَفَى، وَإِذَا أَعَانَ كَفَى", "tl": "al-ḥurru ʾidhā waʿada wafā, wa-ʾidhā ʾaʿāna kafā" }
+      ]
+    },
+    {
+      "id": "meaning",
+      "examples": [
+        { "id": "e1", "ar": "وَتَحْسَبُهُمْ أَيْقَاظًا وَهُمْ رُقُودٌ", "tl": "wa-taḥsabuhum ʾayqāẓan wa-hum ruqūdun" },
+        { "id": "e2", "ar": "تُعِزُّ مَنْ تَشَاءُ وَتُذِلُّ مَنْ تَشَاءُ", "tl": "tuʿizzu man tashāʾu wa-tudhillu man tashāʾu" },
+        { "id": "e3", "ar": "فَلْيَضْحَكُوا قَلِيلًا وَلْيَبْكُوا كَثِيرًا", "tl": "fal-yaḍḥakū qalīlan wal-yabkū kathīran" },
+        { "id": "e4", "ar": "وَهُوَ الَّذِي يَتَوَفَّاكُمْ بِاللَّيْلِ وَيَعْلَمُ مَا جَرَحْتُمْ بِالنَّهَارِ", "tl": "wa-huwa lladhī yatawaffākum bi-l-layli wa-yaʿlamu mā jaraḥtum bi-n-nahāri" }
+      ]
+    }
+  ]
+}

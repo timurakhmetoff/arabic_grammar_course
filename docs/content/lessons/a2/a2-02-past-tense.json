@@ -1,0 +1,67 @@
+{
+  "id": "a2-02-past-tense",
+  "level": "a2",
+  "sources": [
+    { "ref": "samy", "loc": "units 29–30, 34" },
+    { "ref": "abuchacra", "loc": "ch. 14" },
+    { "ref": "ryding", "loc": "ch. 21–22" }
+  ],
+  "sections": [
+    {
+      "id": "singular",
+      "tables": [
+        {
+          "id": "conj",
+          "columns": [
+            { "key": "pron", "type": "ar" },
+            { "key": "verb", "type": "ar" },
+            { "key": "tl", "type": "tl" },
+            { "key": "en", "type": "text" }
+          ],
+          "rows": [
+            { "pron": "أَنَا", "verb": "كَتَبْتُ", "tl": "katabtu" },
+            { "pron": "أَنْتَ", "verb": "كَتَبْتَ", "tl": "katabta" },
+            { "pron": "أَنْتِ", "verb": "كَتَبْتِ", "tl": "katabti" },
+            { "pron": "هُوَ", "verb": "كَتَبَ", "tl": "kataba" },
+            { "pron": "هِيَ", "verb": "كَتَبَتْ", "tl": "katabat" },
+            { "pron": "نَحْنُ", "verb": "كَتَبْنَا", "tl": "katabnā" },
+            { "pron": "أَنْتُمْ", "verb": "كَتَبْتُمْ", "tl": "katabtum" },
+            { "pron": "أَنْتُنَّ", "verb": "كَتَبْتُنَّ", "tl": "katabtunna" },
+            { "pron": "هُمْ", "verb": "كَتَبُوا", "tl": "katabū" },
+            { "pron": "هُنَّ", "verb": "كَتَبْنَ", "tl": "katabna" },
+            { "pron": "أَنْتُمَا", "verb": "كَتَبْتُمَا", "tl": "katabtumā" },
+            { "pron": "هُمَا", "verb": "كَتَبَا", "tl": "katabā" },
+            { "pron": "هُمَا", "verb": "كَتَبَتَا", "tl": "katabatā" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "كَتَبْتُ رِسَالَةً طَوِيلَةً", "tl": "katabtu risālatan ṭawīlatan" },
+        { "id": "e2", "ar": "هَلْ قَرَأْتَ الْكِتَابَ؟", "tl": "hal qaraʾta l-kitāba?" },
+        { "id": "e3", "ar": "أَيْنَ سَكَنْتِ فِي الْقَاهِرَةِ؟", "tl": "ʾayna sakanti fi l-qāhirati?" },
+        { "id": "e4", "ar": "دَخَلَ الْأُسْتَاذُ الْفَصْلَ", "tl": "dakhala l-ʾustādhu l-faṣla" },
+        { "id": "e5", "ar": "ذَهَبَتْ سَلْمَى إِلَى الْجَامِعَةِ", "tl": "dhahabat salmā ʾila l-jāmiʿati" }
+      ]
+    },
+    {
+      "id": "plural-dual",
+      "examples": [
+        { "id": "e1", "ar": "رَجَعْنَا مِنَ السُّوقِ مُتَأَخِّرِينَ", "tl": "rajaʿnā mina s-sūqi mutaʾakhkhirīna" },
+        { "id": "e2", "ar": "هَلْ فَهِمْتُمُ الدَّرْسَ؟", "tl": "hal fahimtumu d-darsa?" },
+        { "id": "e3", "ar": "الطُّلَّابُ دَرَسُوا كَثِيرًا", "tl": "aṭ-ṭullābu darasū kathīran" },
+        { "id": "e4", "ar": "الْبَنَاتُ لَعِبْنَ فِي الْحَدِيقَةِ", "tl": "al-banātu laʿibna fi l-ḥadīqati" },
+        { "id": "e5", "ar": "الْوَلَدَانِ شَرِبَا الْعَصِيرَ", "tl": "al-waladāni shariba l-ʿaṣīra" }
+      ]
+    },
+    {
+      "id": "vowel-types",
+      "examples": [
+        { "id": "e1", "ar": "فَتَحَ الْحَارِسُ الْبَابَ", "tl": "fataḥa l-ḥārisu l-bāba" },
+        { "id": "e2", "ar": "عَلِمْتُ الْخَبَرَ مِنْ صَدِيقِي", "tl": "ʿalimtu l-khabara min ṣadīqī" },
+        { "id": "e3", "ar": "فَرِحَتِ الْأُمُّ بِالْهَدِيَّةِ", "tl": "fariḥati l-ʾummu bi-l-hadiyyati" },
+        { "id": "e4", "ar": "كَبُرَ الْأَطْفَالُ بِسُرْعَةٍ", "tl": "kabura l-ʾaṭfālu bi-surʿatin" },
+        { "id": "e5", "ar": "صَعُبَ الِامْتِحَانُ عَلَيْنَا", "tl": "ṣaʿuba l-imtiḥānu ʿalaynā" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "b2-05-doubled-verbs",
+  "level": "b2",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 29, 33" },
+    { "ref": "ryding", "loc": "ch. 22 §3, §8" },
+    { "ref": "samy", "loc": "unit 48" }
+  ],
+  "sections": [
+    {
+      "id": "doubled",
+      "examples": [
+        { "id": "e1", "ar": "رَدَّ عَلَى رِسَالَتِي بِسُرْعَةٍ", "tl": "radda ʿalā risālatī bi-surʿatin" },
+        { "id": "e2", "ar": "رَدَدْتُ عَلَيْهِ فَوْرًا", "tl": "radadtu ʿalayhi fawran" },
+        { "id": "e3", "ar": "أَظُنُّ أَنَّكَ عَلَى حَقٍّ", "tl": "ʾaẓunnu ʾannaka ʿalā ḥaqqin" },
+        { "id": "e4", "ar": "مَرَرْنَا بِالسُّوقِ فِي طَرِيقِنَا", "tl": "mararnā bi-s-sūqi fī ṭarīqinā" },
+        { "id": "e5", "ar": "لَمْ يَرُدَّ عَلَى الْهَاتِفِ", "tl": "lam yarudda ʿala l-hātifi" }
+      ]
+    },
+    {
+      "id": "derived",
+      "examples": [
+        { "id": "e1", "ar": "أُحِبُّ الْمُوسِيقَى الْعَرَبِيَّةَ", "tl": "ʾuḥibbu l-mūsīqa l-ʿarabiyyata" },
+        { "id": "e2", "ar": "اِسْتَمَرَّ الْمَطَرُ يَوْمَيْنِ", "tl": "istamarra l-maṭaru yawmayni" },
+        { "id": "e3", "ar": "أَحْبَبْتُ هٰذِهِ الْمَدِينَةَ مُنْذُ الْبِدَايَةِ", "tl": "ʾaḥbabtu hādhihi l-madīnata mundhu l-bidāyati" },
+        { "id": "e4", "ar": "يَحْتَلُّ الْفَرِيقُ الْمَرْكَزَ الْأَوَّلَ", "tl": "yaḥtallu l-farīqu l-markaza l-ʾawwala" }
+      ]
+    },
+    {
+      "id": "doubly-weak",
+      "examples": [
+        { "id": "e1", "ar": "رَأَيْتُ صَدِيقِي فِي الْمَطَارِ", "tl": "raʾaytu ṣadīqī fi l-maṭāri" },
+        { "id": "e2", "ar": "هَلْ تَرَى ذٰلِكَ الْجَبَلَ؟", "tl": "hal tarā dhālika l-jabala?" },
+        { "id": "e3", "ar": "لَمْ أَرَهُ مُنْذُ سَنَةٍ", "tl": "lam ʾarahu mundhu sanatin" },
+        { "id": "e4", "ar": "جَاءَ الضُّيُوفُ مُبَكِّرِينَ", "tl": "jāʾa ḍ-ḍuyūfu mubakkirīna" },
+        { "id": "e5", "ar": "سَيَأْتِي أَخِي غَدًا", "tl": "sayaʾtī ʾakhī ghadan" }
+      ]
+    }
+  ]
+}

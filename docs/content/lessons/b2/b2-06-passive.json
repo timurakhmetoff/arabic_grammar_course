@@ -1,0 +1,58 @@
+{
+  "id": "b2-06-passive",
+  "level": "b2",
+  "sources": [
+    { "ref": "samy", "loc": "units 50–51" },
+    { "ref": "ryding", "loc": "ch. 38" },
+    { "ref": "abuchacra", "loc": "ch. 19" }
+  ],
+  "sections": [
+    {
+      "id": "form",
+      "tables": [
+        {
+          "id": "pairs",
+          "columns": [
+            { "key": "form", "type": "text" },
+            { "key": "act", "type": "ar" },
+            { "key": "pass", "type": "ar" },
+            { "key": "ipass", "type": "ar" }
+          ],
+          "rows": [
+            { "act": "كَتَبَ", "pass": "كُتِبَ", "ipass": "يُكْتَبُ" },
+            { "act": "دَرَّسَ", "pass": "دُرِّسَ", "ipass": "يُدَرَّسُ" },
+            { "act": "أَرْسَلَ", "pass": "أُرْسِلَ", "ipass": "يُرْسَلُ" },
+            { "act": "اِسْتَخْدَمَ", "pass": "اُسْتُخْدِمَ", "ipass": "يُسْتَخْدَمُ" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "كُتِبَتِ الرِّسَالَةُ بِالْعَرَبِيَّةِ", "tl": "kutibati r-risālatu bi-l-ʿarabiyyati" },
+        { "id": "e2", "ar": "يُدَرَّسُ هٰذَا الْكِتَابُ فِي الْجَامِعَاتِ", "tl": "yudarrasu hādha l-kitābu fi l-jāmiʿāti" },
+        { "id": "e3", "ar": "سُرِقَتْ سَيَّارَتُهُ أَمْسِ", "tl": "suriqat sayyāratuhu ʾamsi" },
+        { "id": "e4", "ar": "تُفْتَحُ الْأَبْوَابُ فِي التَّاسِعَةِ", "tl": "tuftaḥu l-ʾabwābu fi t-tāsiʿati" },
+        { "id": "e5", "ar": "أُرْسِلَتِ الْبِضَاعَةُ صَبَاحَ الْيَوْمِ", "tl": "ʾursilati l-biḍāʿatu ṣabāḥa l-yawmi" }
+      ]
+    },
+    {
+      "id": "weak",
+      "examples": [
+        { "id": "e1", "ar": "قِيلَ إِنَّ الْوَزِيرَ اسْتَقَالَ", "tl": "qīla ʾinna l-wazīra staqāla" },
+        { "id": "e2", "ar": "يُقَالُ إِنَّهُ غَنِيٌّ جِدًّا", "tl": "yuqālu ʾinnahu ghaniyyun jiddan" },
+        { "id": "e3", "ar": "بِيعَ الْبَيْتُ بِسِعْرٍ مُرْتَفِعٍ", "tl": "bīʿa l-baytu bi-siʿrin murtafiʿin" },
+        { "id": "e4", "ar": "دُعِيتُ إِلَى حَفْلِ الزِّفَافِ", "tl": "duʿītu ʾilā ḥafli z-zifāfi" },
+        { "id": "e5", "ar": "تُعْطَى الْجَوَائِزُ لِلْفَائِزِينَ", "tl": "tuʿṭa l-jawāʾizu li-l-fāʾizīna" }
+      ]
+    },
+    {
+      "id": "usage",
+      "examples": [
+        { "id": "e1", "ar": "وُلِدْتُ فِي دِمَشْقَ", "tl": "wulidtu fī dimashqa" },
+        { "id": "e2", "ar": "اُسْتُخْدِمَتْ هٰذِهِ الطَّرِيقَةُ مِنْ قَبْلُ", "tl": "ustukhdimat hādhihi ṭ-ṭarīqatu min qablu" },
+        { "id": "e3", "ar": "تَمَّ افْتِتَاحُ الْمَتْحَفِ أَمْسِ", "tl": "tamma ftitāḥu l-matḥafi ʾamsi" },
+        { "id": "e4", "ar": "يُمْنَعُ التَّدْخِينُ فِي الْمَطَارِ", "tl": "yumnaʿu t-tadkhīnu fi l-maṭāri" },
+        { "id": "e5", "ar": "أُعْلِنَتِ النَّتَائِجُ مِنْ قِبَلِ الْوِزَارَةِ", "tl": "ʾuʿlinati n-natāʾiju min qibali l-wizārati" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "c2-04-khabar-insha",
+  "level": "c2",
+  "sources": [],
+  "sections": [
+    {
+      "id": "command",
+      "examples": [
+        { "id": "e1", "ar": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً", "tl": "rabbanā ʾātinā fi d-dunyā ḥasanatan" },
+        { "id": "e2", "ar": "اِعْمَلُوا مَا شِئْتُمْ", "tl": "iʿmalū mā shiʾtum" },
+        { "id": "e3", "ar": "فَأْتُوا بِسُورَةٍ مِنْ مِثْلِهِ", "tl": "fa-ʾtū bi-sūratin min mithlihi" },
+        { "id": "e4", "ar": "أَلَا أَيُّهَا اللَّيْلُ الطَّوِيلُ أَلَا انْجَلِي", "tl": "ʾalā ʾayyuha l-laylu ṭ-ṭawīlu ʾala njalī" }
+      ]
+    },
+    {
+      "id": "question",
+      "examples": [
+        { "id": "e1", "ar": "هَلْ جَزَاءُ الْإِحْسَانِ إِلَّا الْإِحْسَانُ؟", "tl": "hal jazāʾu l-ʾiḥsāni ʾilla l-ʾiḥsānu?" },
+        { "id": "e2", "ar": "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ؟", "tl": "ʾa-lam nashraḥ laka ṣadraka?" },
+        { "id": "e3", "ar": "كَيْفَ تَكْفُرُونَ بِاللّٰهِ؟", "tl": "kayfa takfurūna bi-llāhi?" },
+        { "id": "e4", "ar": "مَتَى نَصْرُ اللّٰهِ؟", "tl": "matā naṣru llāhi?" },
+        { "id": "e5", "ar": "أَتَأْمُرُونَ النَّاسَ بِالْبِرِّ وَتَنْسَوْنَ أَنْفُسَكُمْ؟", "tl": "ʾa-taʾmurūna n-nāsa bi-l-birri wa-tansawna ʾanfusakum?" }
+      ]
+    },
+    {
+      "id": "khabar-as-insha",
+      "examples": [
+        { "id": "e1", "ar": "رَحِمَهُ اللّٰهُ", "tl": "raḥimahu llāhu" },
+        { "id": "e2", "ar": "يَرْحَمُكَ اللّٰهُ", "tl": "yarḥamuka llāhu" },
+        { "id": "e3", "ar": "أَلَا لَيْتَ الشَّبَابَ يَعُودُ يَوْمًا", "tl": "ʾalā layta sh-shabāba yaʿūdu yawman" },
+        { "id": "e4", "ar": "لَعَلِّي أَبْلُغُ الْأَسْبَابَ", "tl": "laʿallī ʾablughu l-ʾasbāba" },
+        { "id": "e5", "ar": "وَالْمُطَلَّقَاتُ يَتَرَبَّصْنَ بِأَنْفُسِهِنَّ", "tl": "wa-l-muṭallaqātu yatarabbaṣna bi-ʾanfusihinna" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "a2-09-case-system",
+  "level": "a2",
+  "sources": [
+    { "ref": "samy", "loc": "units 9–11" },
+    { "ref": "ryding", "loc": "ch. 7 §5" },
+    { "ref": "abuchacra", "loc": "ch. 5, 22" },
+    { "ref": "beeston", "loc": "Terminal Variations in Nouns" }
+  ],
+  "sections": [
+    {
+      "id": "nominative",
+      "tables": [
+        {
+          "id": "overview",
+          "columns": [
+            { "key": "type", "type": "text" },
+            { "key": "nom", "type": "ar" },
+            { "key": "acc", "type": "ar" },
+            { "key": "gen", "type": "ar" }
+          ],
+          "rows": [
+            { "nom": "بَيْتٌ", "acc": "بَيْتًا", "gen": "بَيْتٍ" },
+            { "nom": "الْبَيْتُ", "acc": "الْبَيْتَ", "gen": "الْبَيْتِ" },
+            { "nom": "بَيْتَانِ", "acc": "بَيْتَيْنِ", "gen": "بَيْتَيْنِ" },
+            { "nom": "مُعَلِّمُونَ", "acc": "مُعَلِّمِينَ", "gen": "مُعَلِّمِينَ" },
+            { "nom": "سَاعَاتٌ", "acc": "سَاعَاتٍ", "gen": "سَاعَاتٍ" },
+            { "nom": "مَدَارِسُ", "acc": "مَدَارِسَ", "gen": "مَدَارِسَ" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "الطَّالِبُ مُجْتَهِدٌ", "tl": "aṭ-ṭālibu mujtahidun" },
+        { "id": "e2", "ar": "وَصَلَ الْقِطَارُ مُتَأَخِّرًا", "tl": "waṣala l-qiṭāru mutaʾakhkhiran" },
+        { "id": "e3", "ar": "الْمُعَلِّمُونَ مَشْغُولُونَ", "tl": "al-muʿallimūna mashghūlūna" },
+        { "id": "e4", "ar": "حَضَرَ الضَّيْفَانِ", "tl": "ḥaḍara ḍ-ḍayfāni" }
+      ]
+    },
+    {
+      "id": "accusative",
+      "examples": [
+        { "id": "e1", "ar": "شَرِبْتُ الْمَاءَ", "tl": "sharibtu l-māʾa" },
+        { "id": "e2", "ar": "رَأَيْتُ رَجُلًا فِي الشَّارِعِ", "tl": "raʾaytu rajulan fi sh-shāriʿi" },
+        { "id": "e3", "ar": "وَصَلْنَا لَيْلًا", "tl": "waṣalnā laylan" },
+        { "id": "e4", "ar": "شُكْرًا جَزِيلًا", "tl": "shukran jazīlan" },
+        { "id": "e5", "ar": "قَابَلْتُ الْمُهَنْدِسِينَ وَالْمُهَنْدِسَاتِ", "tl": "qābaltu l-muhandisīna wa-l-muhandisāti" }
+      ]
+    },
+    {
+      "id": "genitive",
+      "examples": [
+        { "id": "e1", "ar": "ذَهَبْتُ إِلَى الطَّبِيبِ", "tl": "dhahabtu ʾila ṭ-ṭabībi" },
+        { "id": "e2", "ar": "قَرَأْتُ كِتَابَ أَحْمَدَ", "tl": "qaraʾtu kitāba ʾaḥmada" },
+        { "id": "e3", "ar": "تَكَلَّمْتُ مَعَ الْمُدِيرَيْنِ", "tl": "takallamtu maʿa l-mudīrayni" },
+        { "id": "e4", "ar": "سَكَنْتُ فِي مَدِينَةٍ جَمِيلَةٍ", "tl": "sakantu fī madīnatin jamīlatin" },
+        { "id": "e5", "ar": "بَيْتُ الْعَائِلَةِ قَرِيبٌ مِنَ الْبَحْرِ", "tl": "baytu l-ʿāʾilati qarībun mina l-baḥri" }
+      ]
+    }
+  ]
+}

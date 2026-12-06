@@ -1,0 +1,57 @@
+{
+  "id": "a1-02-short-vowels",
+  "level": "a1",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 4–5" },
+    { "ref": "samy", "loc": "units 4–5" },
+    { "ref": "ryding", "loc": "ch. 2 §4" }
+  ],
+  "sections": [
+    {
+      "id": "harakat",
+      "tables": [
+        {
+          "id": "vowels",
+          "columns": [
+            { "key": "sign", "type": "ar-letter" },
+            { "key": "name", "type": "ar" },
+            { "key": "tl", "type": "tl" },
+            { "key": "sound", "type": "text" }
+          ],
+          "rows": [
+            { "sign": "بَ", "name": "فَتْحَةٌ", "tl": "fatḥa" },
+            { "sign": "بِ", "name": "كَسْرَةٌ", "tl": "kasra" },
+            { "sign": "بُ", "name": "ضَمَّةٌ", "tl": "ḍamma" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "كَتَبَ الدَّرْسَ", "tl": "kataba d-darsa" },
+        { "id": "e2", "ar": "شَرِبَ الْمَاءَ", "tl": "shariba l-māʾa" },
+        { "id": "e3", "ar": "كُتُبٌ جَدِيدَةٌ", "tl": "kutubun jadīdatun" },
+        { "id": "e4", "ar": "هُوَ مِنْ مِصْرَ", "tl": "huwa min miṣra" },
+        { "id": "e5", "ar": "عُمَرُ وَلَدٌ صَغِيرٌ", "tl": "ʿumaru waladun ṣaghīrun" }
+      ]
+    },
+    {
+      "id": "sukun",
+      "examples": [
+        { "id": "e1", "ar": "هِيَ فِي الْمَكْتَبِ", "tl": "hiya fī l-maktabi" },
+        { "id": "e2", "ar": "قَلْبُهُ كَبِيرٌ", "tl": "qalbuhu kabīrun" },
+        { "id": "e3", "ar": "أَنْتَ مِنْ تُونِسَ", "tl": "ʾanta min tūnisa" },
+        { "id": "e4", "ar": "لَمْ أَكْتُبْ", "tl": "lam ʾaktub" },
+        { "id": "e5", "ar": "بِنْتٌ ذَكِيَّةٌ", "tl": "bintun dhakiyyatun" }
+      ]
+    },
+    {
+      "id": "shadda",
+      "examples": [
+        { "id": "e1", "ar": "دَرَسَ الطَّالِبُ وَدَرَّسَ الْأُسْتَاذُ", "tl": "darasa ṭ-ṭālibu wa-darrasa l-ʾustādhu" },
+        { "id": "e2", "ar": "أُمِّي مُعَلِّمَةٌ", "tl": "ʾummī muʿallimatun" },
+        { "id": "e3", "ar": "مُحَمَّدٌ طَبِيبٌ", "tl": "muḥammadun ṭabībun" },
+        { "id": "e4", "ar": "هٰذَا سُكَّرٌ", "tl": "hādhā sukkarun" },
+        { "id": "e5", "ar": "الْقِطُّ صَغِيرٌ", "tl": "al-qiṭṭu ṣaghīrun" }
+      ]
+    }
+  ]
+}

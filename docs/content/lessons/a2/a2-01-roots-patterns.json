@@ -1,0 +1,77 @@
+{
+  "id": "a2-01-roots-patterns",
+  "level": "a2",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 3" },
+    { "ref": "abuchacra", "loc": "ch. 14, 23" },
+    { "ref": "samy", "loc": "units 2, 33" }
+  ],
+  "sections": [
+    {
+      "id": "roots",
+      "tables": [
+        {
+          "id": "ktb",
+          "columns": [
+            { "key": "ar", "type": "ar" },
+            { "key": "tl", "type": "tl" },
+            { "key": "en", "type": "text" }
+          ],
+          "rows": [
+            { "ar": "كَتَبَ", "tl": "kataba" },
+            { "ar": "كِتَابٌ", "tl": "kitābun" },
+            { "ar": "كَاتِبٌ", "tl": "kātibun" },
+            { "ar": "مَكْتُوبٌ", "tl": "maktūbun" },
+            { "ar": "مَكْتَبٌ", "tl": "maktabun" },
+            { "ar": "مَكْتَبَةٌ", "tl": "maktabatun" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "كَتَبَ الْكَاتِبُ كِتَابًا", "tl": "kataba l-kātibu kitāban" },
+        { "id": "e2", "ar": "الْمَكْتَبُ فِي الْمَكْتَبَةِ", "tl": "al-maktabu fi l-maktabati" },
+        { "id": "e3", "ar": "دَرَسَ الطَّالِبُ الدَّرْسَ فِي الْمَدْرَسَةِ", "tl": "darasa ṭ-ṭālibu d-darsa fi l-madrasati" },
+        { "id": "e4", "ar": "الْمُعَلِّمُ عَالِمٌ كَبِيرٌ", "tl": "al-muʿallimu ʿālimun kabīrun" },
+        { "id": "e5", "ar": "جَلَسَ الضُّيُوفُ فِي الْمَجْلِسِ", "tl": "jalasa ḍ-ḍuyūfu fi l-majlisi" }
+      ]
+    },
+    {
+      "id": "patterns",
+      "tables": [
+        {
+          "id": "pats",
+          "columns": [
+            { "key": "pat", "type": "ar" },
+            { "key": "tl", "type": "tl" },
+            { "key": "meaning", "type": "text" },
+            { "key": "ex", "type": "ar" }
+          ],
+          "rows": [
+            { "pat": "فَاعِلٌ", "tl": "fāʿil", "ex": "لَاعِبٌ" },
+            { "pat": "مَفْعُولٌ", "tl": "mafʿūl", "ex": "مَفْتُوحٌ" },
+            { "pat": "مَفْعَلٌ", "tl": "mafʿal", "ex": "مَطْعَمٌ" },
+            { "pat": "فِعَالَةٌ", "tl": "fiʿāla", "ex": "تِجَارَةٌ" },
+            { "pat": "فَعِيلٌ", "tl": "faʿīl", "ex": "كَبِيرٌ" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "الْبَابُ مَفْتُوحٌ", "tl": "al-bābu maftūḥun" },
+        { "id": "e2", "ar": "هُوَ لَاعِبٌ مَشْهُورٌ", "tl": "huwa lāʿibun mashhūrun" },
+        { "id": "e3", "ar": "أَكَلْنَا فِي مَطْعَمٍ صَغِيرٍ", "tl": "ʾakalnā fī maṭʿamin ṣaghīrin" },
+        { "id": "e4", "ar": "الرِّسَالَةُ مَكْتُوبَةٌ بِالْعَرَبِيَّةِ", "tl": "ar-risālatu maktūbatun bi-l-ʿarabiyyati" },
+        { "id": "e5", "ar": "الْمَلْعَبُ قَرِيبٌ مِنْ بَيْتِنَا", "tl": "al-malʿabu qarībun min baytinā" }
+      ]
+    },
+    {
+      "id": "dictionary",
+      "examples": [
+        { "id": "e1", "ar": "الْمُسْتَشْفَى بَعِيدٌ", "tl": "al-mustashfā baʿīdun" },
+        { "id": "e2", "ar": "اِسْتَقْبَلَنَا الْمُدِيرُ", "tl": "istaqbalanā l-mudīru" },
+        { "id": "e3", "ar": "التَّعْلِيمُ مُهِمٌّ", "tl": "at-taʿlīmu muhimmun" },
+        { "id": "e4", "ar": "عِنْدَنَا مُشْكِلَةٌ", "tl": "ʿindanā mushkilatun" },
+        { "id": "e5", "ar": "الْمُتَرْجِمُ مَاهِرٌ", "tl": "al-mutarjimu māhirun" }
+      ]
+    }
+  ]
+}

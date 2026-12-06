@@ -1,0 +1,57 @@
+{
+  "id": "a1-06-gender",
+  "level": "a1",
+  "sources": [
+    { "ref": "abuchacra", "loc": "ch. 10" },
+    { "ref": "ryding", "loc": "ch. 7 §1" },
+    { "ref": "samy", "loc": "units 13–16" }
+  ],
+  "sections": [
+    {
+      "id": "ta-marbuta",
+      "tables": [
+        {
+          "id": "pairs",
+          "columns": [
+            { "key": "m", "type": "ar" },
+            { "key": "f", "type": "ar" },
+            { "key": "gloss", "type": "text" }
+          ],
+          "rows": [
+            { "m": "طَالِبٌ", "f": "طَالِبَةٌ" },
+            { "m": "مُعَلِّمٌ", "f": "مُعَلِّمَةٌ" },
+            { "m": "كَبِيرٌ", "f": "كَبِيرَةٌ" },
+            { "m": "جَدِيدٌ", "f": "جَدِيدَةٌ" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "سَمِيرٌ طَالِبٌ، وَسَمِيرَةُ طَالِبَةٌ", "tl": "samīrun ṭālibun, wa-samīratu ṭālibatun" },
+        { "id": "e2", "ar": "الْمُدِيرَةُ مَشْغُولَةٌ", "tl": "al-mudīratu mashghūlatun" },
+        { "id": "e3", "ar": "هٰذِهِ سَيَّارَةٌ جَدِيدَةٌ", "tl": "hādhihi sayyāratun jadīdatun" },
+        { "id": "e4", "ar": "الْمَطْبَخُ نَظِيفٌ", "tl": "al-maṭbakhu naẓīfun" },
+        { "id": "e5", "ar": "جَدَّتِي طَبَّاخَةٌ مَاهِرَةٌ", "tl": "jaddatī ṭabbākhatun māhiratun" }
+      ]
+    },
+    {
+      "id": "no-ending",
+      "examples": [
+        { "id": "e1", "ar": "أُمِّي طَيِّبَةٌ", "tl": "ʾummī ṭayyibatun" },
+        { "id": "e2", "ar": "الشَّمْسُ كَبِيرَةٌ", "tl": "ash-shamsu kabīratun" },
+        { "id": "e3", "ar": "مِصْرُ جَمِيلَةٌ", "tl": "miṣru jamīlatun" },
+        { "id": "e4", "ar": "يَدُهُ مَكْسُورَةٌ", "tl": "yaduhu maksūratun" },
+        { "id": "e5", "ar": "الْأَرْضُ وَاسِعَةٌ", "tl": "al-ʾarḍu wāsiʿatun" }
+      ]
+    },
+    {
+      "id": "other",
+      "examples": [
+        { "id": "e1", "ar": "الصَّحْرَاءُ وَاسِعَةٌ", "tl": "aṣ-ṣaḥrāʾu wāsiʿatun" },
+        { "id": "e2", "ar": "الذِّكْرَى جَمِيلَةٌ", "tl": "adh-dhikrā jamīlatun" },
+        { "id": "e3", "ar": "الْحُمَّى شَدِيدَةٌ", "tl": "al-ḥummā shadīdatun" },
+        { "id": "e4", "ar": "حَمْزَةُ رَجُلٌ شُجَاعٌ", "tl": "ḥamzatu rajulun shujāʿun" },
+        { "id": "e5", "ar": "الْخَلِيفَةُ عَادِلٌ", "tl": "al-khalīfatu ʿādilun" }
+      ]
+    }
+  ]
+}

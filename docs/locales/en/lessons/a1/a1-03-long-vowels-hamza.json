@@ -1,0 +1,80 @@
+{
+  "title": "Long vowels, diphthongs, hamza and madda",
+  "summary": "Three letters do double duty as long vowels; the same two letters with a sukūn make the diphthongs aw and ay. Hamza, the glottal stop, sits on a seat letter that depends on the vowels around it.",
+  "intro": "Arabic distinguishes **short** and **long** vowels, and the difference changes meaning: كَتَبَ *kataba* “he wrote” but كَاتِبٌ *kātibun* “writer”. Long vowels, unlike short ones, are written with full letters, so you can see them even in unvowelled print.",
+  "sections": {
+    "long-vowels": {
+      "title": "Long vowels: ā, ī, ū",
+      "body": "A long vowel is a short vowel **stretched by a matching letter**: fatḥa + alif = *ā*, kasra + yāʾ = *ī*, ḍamma + wāw = *ū*. The letter after the vowel sign carries no sign of its own. In transliteration, long vowels get a line on top: ā, ī, ū.",
+      "tables": {
+        "long": {
+          "headers": { "spelling": "Spelling", "tl": "Sound", "how": "How it is built" },
+          "rows": [
+            { "how": "fatḥa + alif" },
+            { "how": "kasra + yāʾ" },
+            { "how": "ḍamma + wāw" }
+          ]
+        }
+      },
+      "after": "Hold a long vowel for roughly twice as long as a short one. Getting the length right matters as much as getting the consonants right.",
+      "examples": {
+        "e1": { "tr": "A big door.", "note": "بَابٌ has a long *ā* (fatḥa + alif); كَبِيرٌ has a long *ī* (kasra + yāʾ). The ي here is a vowel letter, so it carries no sign." },
+        "e2": { "tr": "I am in the market.", "note": "السُّوقِ has a long *ū* (ḍamma + wāw). The long *ī* of فِي is shortened in speech before the article: *fi s-sūqi*." },
+        "e3": { "tr": "The student is happy.", "note": "Both kinds of long vowel in one sentence: *ā* in الطَّالِبُ and *ī* in سَعِيدٌ." },
+        "e4": { "tr": "My book is new.", "note": "كِتَابِي: *ki-tā-bī*. The final *-ī* is the ending “my” (Lesson 11): long-vowel letters are often grammatical endings." },
+        "e5": { "tr": "He says: yes.", "note": "يَقُولُ: *ya-qū-lu*. The same و is a consonant *w* at the start of a word (وَلَدٌ) but a vowel here, after ḍamma." }
+      }
+    },
+    "diphthongs": {
+      "title": "Diphthongs: aw and ay",
+      "body": "When و or ي follows a **fatḥa** and carries a **sukūn**, the result is a diphthong: ـَوْ = *aw* (as in *cow*, often closer to *ow*), ـَيْ = *ay* (as in *eye*, often closer to *ay* in *day*).\n\nSo the same letter can be a consonant (with its own vowel), a long vowel (with no sign, after ḍamma or kasra), or part of a diphthong (with sukūn, after fatḥa). The red signs tell you which.",
+      "examples": {
+        "e1": { "tr": "The house is far.", "note": "In الْبَيْتُ the ي has a sukūn after fatḥa: *bay-tu*. Compare the long *ī* in بَعِيدٌ, where the ي carries no sign at all." },
+        "e2": { "tr": "A beautiful day.", "note": "يَوْمٌ: the first ي is a consonant (with fatḥa); the و after it, with sukūn, completes the diphthong *aw*: *yaw-mun*." },
+        "e3": { "tr": "Its colour is blue.", "note": "لَوْنُهُ: *law-nu-hu*. The ending ـهُ (“its”) refers to a masculine noun." },
+        "e4": { "tr": "Where is Zayd?", "note": "Two diphthongs: أَيْنَ *ʾay-na* and زَيْدٌ *zay-dun*." },
+        "e5": { "tr": "The weather is hot in summer.", "note": "الصَّيْفِ contains *ay*. In الْجَوُّ the و has a shadda instead of a sukūn: a doubled *w*, *jaw-wu*." }
+      }
+    },
+    "hamza": {
+      "title": "Hamza: the glottal stop",
+      "body": "**Hamza** (ء) is a full consonant: the catch in the throat you hear in English *uh-oh*. In transliteration it is written ʾ. It is usually written on a **seat** (alif, wāw or yāʾ), chosen by the vowels around it:\n\n- at the start of a word it always sits on alif: above (أ) with fatḥa or ḍamma, below (إ) with kasra;\n- inside a word, kasra pulls it onto yāʾ without dots (ئ), ḍamma onto wāw (ؤ), fatḥa onto alif (أ). Kasra is strongest, then ḍamma, then fatḥa;\n- after a long vowel at the end of a word it sits on the line, with no seat (ء).\n\nThe seat letter is silent: only the hamza is pronounced. The full rules come at B2; for now, learn to recognise all five shapes.",
+      "tables": {
+        "seats": {
+          "headers": { "seat": "Seat", "word": "Example", "tl": "Transliteration", "when": "Why this seat" },
+          "rows": [
+            { "when": "Word-initial, with fatḥa or ḍamma" },
+            { "when": "Word-initial, with kasra" },
+            { "when": "Inside the word, ḍamma before it" },
+            { "when": "Inside the word, kasra on it" },
+            { "when": "Word-final, after a long vowel" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "My brother is at home.", "note": "أَخِي begins with hamza on alif carrying fatḥa: *ʾa-khī*. Every Arabic word that seems to start with a vowel actually starts with this hamza." },
+        "e2": { "tr": "Ibrāhīm is a student.", "note": "إِبْرَاهِيمُ: with kasra, the hamza is written **below** the alif." },
+        "e3": { "tr": "An easy question.", "note": "سُؤَالٌ: the ḍamma before the hamza pulls it onto wāw. The wāw itself is silent: *su-ʾā-lun*." },
+        "e4": { "tr": "He is the head of the company.", "note": "رَئِيسُ: the hamza has a kasra, so it sits on a dotless yāʾ: *ra-ʾī-su*." },
+        "e5": { "tr": "The sky is blue.", "note": "Both السَّمَاءُ and زَرْقَاءُ end in a long *ā* followed by hamza, which then sits on the line without a seat." }
+      }
+    },
+    "madda": {
+      "title": "Madda: hamza + long ā",
+      "body": "When a hamza would be followed by a long *ā* (ءَا), Arabic writes one alif with a wavy **madda** sign on top: آ, pronounced *ʾā*. Note that madda is just a spelling convention, not an extra sound.",
+      "examples": {
+        "e1": { "tr": "I am sorry.", "note": "آسِفٌ begins with *ʾā*: hamza followed by a long vowel, written with one alif and the madda." },
+        "e2": { "tr": "Ādam is a boy.", "note": "آدَمُ *ʾā-da-mu*. Many names with initial *ʾā* use madda." },
+        "e3": { "tr": "This is a mirror.", "note": "مِرْآةٌ: madda in the middle of the word, *mir-ʾā-tun*." },
+        "e4": { "tr": "I am at home now.", "note": "الْآنَ “now”: the article followed by آ, *al-ʾāna*." },
+        "e5": { "tr": "I read the Qurʾān.", "note": "الْقُرْآنَ: *al-qur-ʾā-na*. Also notice the hamza with sukūn in قَرَأْتُ, sitting on alif after a fatḥa." }
+      }
+    }
+  },
+  "takeaways": [
+    "Long vowels: fatḥa + ا = ā, kasra + ي = ī, ḍamma + و = ū.",
+    "و and ي with sukūn after a fatḥa make the diphthongs aw and ay.",
+    "Hamza (ʾ) is a consonant written on a seat: أ إ ؤ ئ, or ء on the line. The seat is silent.",
+    "آ (madda) is a shorthand for hamza + long ā."
+  ]
+}

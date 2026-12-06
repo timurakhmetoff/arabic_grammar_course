@@ -1,0 +1,14 @@
+{
+  "name": "arabic-grammar-course",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Static, fully vocalised Arabic grammar course (CEFR A1–C2) for GitHub Pages.",
+  "scripts": {
+    "serve": "node scripts/serve.mjs",
+    "test": "node --test scripts/test.mjs",
+    "validate": "node scripts/validate-content.mjs",
+    "check": "npm run validate && npm test",
+    "check:shaping": "python scripts/shaping-check.py"
+  },
+  "engines": { "node": ">=18" }
+}

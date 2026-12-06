@@ -1,0 +1,63 @@
+{
+  "id": "a2-05-negation",
+  "level": "a2",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 37" },
+    { "ref": "samy", "loc": "unit 28" },
+    { "ref": "abuchacra", "loc": "ch. 17, 37" },
+    { "ref": "beeston", "loc": "Negatives" }
+  ],
+  "sections": [
+    {
+      "id": "la",
+      "examples": [
+        { "id": "e1", "ar": "لَا أَفْهَمُ هٰذَا السُّؤَالَ", "tl": "lā ʾafhamu hādhā s-suʾāla" },
+        { "id": "e2", "ar": "لَا يَشْرَبُ أَبِي الْقَهْوَةَ", "tl": "lā yashrabu ʾabī l-qahwata" },
+        { "id": "e3", "ar": "لَا تَعْمَلُ أُمِّي يَوْمَ الْجُمُعَةِ", "tl": "lā taʿmalu ʾummī yawma l-jumuʿati" },
+        { "id": "e4", "ar": "نَحْنُ لَا نَسْكُنُ هُنَا", "tl": "naḥnu lā naskunu hunā" },
+        { "id": "e5", "ar": "لَا، لَا أَعْرِفُ الْجَوَابَ", "tl": "lā, lā ʾaʿrifu l-jawāba" }
+      ]
+    },
+    {
+      "id": "past",
+      "examples": [
+        { "id": "e1", "ar": "مَا ذَهَبْتُ إِلَى الْعَمَلِ أَمْسِ", "tl": "mā dhahabtu ʾila l-ʿamali ʾamsi" },
+        { "id": "e2", "ar": "مَا فَهِمَ الطَّالِبُ السُّؤَالَ", "tl": "mā fahima ṭ-ṭālibu s-suʾāla" },
+        { "id": "e3", "ar": "لَمْ أَذْهَبْ إِلَى الْعَمَلِ أَمْسِ", "tl": "lam ʾadhhab ʾila l-ʿamali ʾamsi" },
+        { "id": "e4", "ar": "لَمْ تَكْتُبْ سَلْمَى الرِّسَالَةَ", "tl": "lam taktub salma r-risālata" },
+        { "id": "e5", "ar": "لَمْ نَأْكُلْ شَيْئًا", "tl": "lam naʾkul shayʾan" }
+      ]
+    },
+    {
+      "id": "laysa",
+      "tables": [
+        {
+          "id": "conj",
+          "columns": [
+            { "key": "pron", "type": "ar" },
+            { "key": "form", "type": "ar" },
+            { "key": "tl", "type": "tl" }
+          ],
+          "rows": [
+            { "pron": "أَنَا", "form": "لَسْتُ", "tl": "lastu" },
+            { "pron": "أَنْتَ", "form": "لَسْتَ", "tl": "lasta" },
+            { "pron": "أَنْتِ", "form": "لَسْتِ", "tl": "lasti" },
+            { "pron": "هُوَ", "form": "لَيْسَ", "tl": "laysa" },
+            { "pron": "هِيَ", "form": "لَيْسَتْ", "tl": "laysat" },
+            { "pron": "نَحْنُ", "form": "لَسْنَا", "tl": "lasnā" },
+            { "pron": "أَنْتُمْ", "form": "لَسْتُمْ", "tl": "lastum" },
+            { "pron": "هُمْ", "form": "لَيْسُوا", "tl": "laysū" },
+            { "pron": "هُنَّ", "form": "لَسْنَ", "tl": "lasna" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "لَسْتُ طَالِبًا", "tl": "lastu ṭāliban" },
+        { "id": "e2", "ar": "الْبَيْتُ لَيْسَ كَبِيرًا", "tl": "al-baytu laysa kabīran" },
+        { "id": "e3", "ar": "لَيْسَتْ هٰذِهِ سَيَّارَتِي", "tl": "laysat hādhihi sayyāratī" },
+        { "id": "e4", "ar": "لَسْنَا مِنْ هُنَا", "tl": "lasnā min hunā" },
+        { "id": "e5", "ar": "لَيْسُوا مُهَنْدِسِينَ", "tl": "laysū muhandisīna" }
+      ]
+    }
+  ]
+}

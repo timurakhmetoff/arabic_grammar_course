@@ -1,0 +1,71 @@
+{
+  "id": "a1-09-demonstratives",
+  "level": "a1",
+  "sources": [
+    { "ref": "samy", "loc": "unit 8" },
+    { "ref": "abuchacra", "loc": "ch. 16" },
+    { "ref": "ryding", "loc": "ch. 13" }
+  ],
+  "sections": [
+    {
+      "id": "near",
+      "tables": [
+        {
+          "id": "forms",
+          "columns": [
+            { "key": "ar", "type": "ar" },
+            { "key": "tl", "type": "tl" },
+            { "key": "use", "type": "text" }
+          ],
+          "rows": [
+            { "ar": "هٰذَا", "tl": "hādhā" },
+            { "ar": "هٰذِهِ", "tl": "hādhihi" },
+            { "ar": "ذٰلِكَ", "tl": "dhālika" },
+            { "ar": "تِلْكَ", "tl": "tilka" },
+            { "ar": "هٰذَانِ", "tl": "hādhāni" },
+            { "ar": "هَاتَانِ", "tl": "hātāni" },
+            { "ar": "هٰؤُلَاءِ", "tl": "hāʾulāʾi" },
+            { "ar": "أُولٰئِكَ", "tl": "ʾulāʾika" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "هٰذَا قَلَمٌ", "tl": "hādhā qalamun" },
+        { "id": "e2", "ar": "هٰذِهِ مَدْرَسَةٌ", "tl": "hādhihi madrasatun" },
+        { "id": "e3", "ar": "هٰذَا أُسْتَاذِي", "tl": "hādhā ʾustādhī" },
+        { "id": "e4", "ar": "هٰذِهِ صَدِيقَتِي سَلْمَى", "tl": "hādhihi ṣadīqatī salmā" },
+        { "id": "e5", "ar": "مَنْ هٰذَا؟", "tl": "man hādhā?" }
+      ]
+    },
+    {
+      "id": "far",
+      "examples": [
+        { "id": "e1", "ar": "ذٰلِكَ بَيْتٌ قَدِيمٌ", "tl": "dhālika baytun qadīmun" },
+        { "id": "e2", "ar": "تِلْكَ سَيَّارَةُ أَبِي", "tl": "tilka sayyāratu ʾabī" },
+        { "id": "e3", "ar": "ذٰلِكَ الرَّجُلُ طَبِيبٌ", "tl": "dhālika r-rajulu ṭabībun" },
+        { "id": "e4", "ar": "تِلْكَ الْجَامِعَةُ مَشْهُورَةٌ", "tl": "tilka l-jāmiʿatu mashhūratun" },
+        { "id": "e5", "ar": "مَا ذٰلِكَ؟", "tl": "mā dhālika?" }
+      ]
+    },
+    {
+      "id": "this-is-vs-this",
+      "examples": [
+        { "id": "e1", "ar": "هٰذَا كِتَابٌ", "tl": "hādhā kitābun" },
+        { "id": "e2", "ar": "هٰذَا الْكِتَابُ جَدِيدٌ", "tl": "hādhā l-kitābu jadīdun" },
+        { "id": "e3", "ar": "هٰذَا هُوَ الْكِتَابُ", "tl": "hādhā huwa l-kitābu" },
+        { "id": "e4", "ar": "هٰذِهِ الْغُرْفَةُ وَاسِعَةٌ", "tl": "hādhihi l-ghurfatu wāsiʿatun" },
+        { "id": "e5", "ar": "هٰذِهِ هِيَ الْغُرْفَةُ", "tl": "hādhihi hiya l-ghurfatu" }
+      ]
+    },
+    {
+      "id": "dual-plural",
+      "examples": [
+        { "id": "e1", "ar": "هٰذَانِ طَالِبَانِ", "tl": "hādhāni ṭālibāni" },
+        { "id": "e2", "ar": "هَاتَانِ بِنْتَانِ", "tl": "hātāni bintāni" },
+        { "id": "e3", "ar": "هٰؤُلَاءِ مُهَنْدِسُونَ", "tl": "hāʾulāʾi muhandisūna" },
+        { "id": "e4", "ar": "أُولٰئِكَ الطُّلَّابُ مِنَ الْمَغْرِبِ", "tl": "ʾulāʾika ṭ-ṭullābu mina l-maghribi" },
+        { "id": "e5", "ar": "هٰذِهِ كُتُبٌ مُفِيدَةٌ", "tl": "hādhihi kutubun mufīdatun" }
+      ]
+    }
+  ]
+}

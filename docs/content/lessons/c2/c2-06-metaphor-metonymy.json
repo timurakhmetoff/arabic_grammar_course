@@ -1,0 +1,35 @@
+{
+  "id": "c2-06-metaphor-metonymy",
+  "level": "c2",
+  "sources": [],
+  "sections": [
+    {
+      "id": "istiara",
+      "examples": [
+        { "id": "e1", "ar": "رَأَيْتُ أَسَدًا يَخْطُبُ", "tl": "raʾaytu ʾasadan yakhṭubu" },
+        { "id": "e2", "ar": "لِتُخْرِجَ النَّاسَ مِنَ الظُّلُمَاتِ إِلَى النُّورِ", "tl": "li-tukhrija n-nāsa mina ẓ-ẓulumāti ʾila n-nūri" },
+        { "id": "e3", "ar": "وَاشْتَعَلَ الرَّأْسُ شَيْبًا", "tl": "wa-shtaʿala r-raʾsu shayban" },
+        { "id": "e4", "ar": "وَإِذَا الْمَنِيَّةُ أَنْشَبَتْ أَظْفَارَهَا", "tl": "wa-ʾidha l-maniyyatu ʾanshabat ʾaẓfārahā" },
+        { "id": "e5", "ar": "وَاخْفِضْ لَهُمَا جَنَاحَ الذُّلِّ مِنَ الرَّحْمَةِ", "tl": "wa-khfiḍ lahumā janāḥa dh-dhulli mina r-raḥmati" }
+      ]
+    },
+    {
+      "id": "majaz-mursal",
+      "examples": [
+        { "id": "e1", "ar": "رَعَتِ الْمَاشِيَةُ الْغَيْثَ", "tl": "raʿati l-māshiyatu l-ghaytha" },
+        { "id": "e2", "ar": "يَجْعَلُونَ أَصَابِعَهُمْ فِي آذَانِهِمْ", "tl": "yajʿalūna ʾaṣābiʿahum fī ʾādhānihim" },
+        { "id": "e3", "ar": "فَتَحْرِيرُ رَقَبَةٍ مُؤْمِنَةٍ", "tl": "fa-taḥrīru raqabatin muʾminatin" },
+        { "id": "e4", "ar": "لِهٰذَا الرَّجُلِ عِنْدِي يَدٌ", "tl": "li-hādha r-rajuli ʿindī yadun" }
+      ]
+    },
+    {
+      "id": "kinaya",
+      "examples": [
+        { "id": "e1", "ar": "هُوَ طَوِيلُ النِّجَادِ رَفِيعُ الْعِمَادِ", "tl": "huwa ṭawīlu n-nijādi rafīʿu l-ʿimādi" },
+        { "id": "e2", "ar": "هِيَ بَعِيدَةُ مَهْوَى الْقُرْطِ", "tl": "hiya baʿīdatu mahwa l-qurṭi" },
+        { "id": "e3", "ar": "فَأَصْبَحَ يُقَلِّبُ كَفَّيْهِ عَلَى مَا أَنْفَقَ فِيهَا", "tl": "fa-ʾaṣbaḥa yuqallibu kaffayhi ʿalā mā ʾanfaqa fīhā" },
+        { "id": "e4", "ar": "الْمَجْدُ يَمْشِي فِي رِكَابِهِ", "tl": "al-majdu yamshī fī rikābihi" }
+      ]
+    }
+  ]
+}

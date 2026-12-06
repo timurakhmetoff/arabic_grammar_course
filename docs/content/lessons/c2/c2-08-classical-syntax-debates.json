@@ -1,0 +1,36 @@
+{
+  "id": "c2-08-classical-syntax-debates",
+  "level": "c2",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 1 §3" }
+  ],
+  "sections": [
+    {
+      "id": "ishtighal",
+      "examples": [
+        { "id": "e1", "ar": "زَيْدًا رَأَيْتُهُ", "tl": "zaydan raʾaytuhu" },
+        { "id": "e2", "ar": "الْكِتَابَ قَرَأْتُهُ أَمْسِ", "tl": "al-kitāba qaraʾtuhu ʾamsi" },
+        { "id": "e3", "ar": "وَالْقَمَرَ قَدَّرْنَاهُ مَنَازِلَ", "tl": "wa-l-qamara qaddarnāhu manāzila" },
+        { "id": "e4", "ar": "أَزَيْدًا مَرَرْتَ بِهِ؟", "tl": "ʾa-zaydan mararta bihi?" }
+      ]
+    },
+    {
+      "id": "tanazu",
+      "examples": [
+        { "id": "e1", "ar": "قَامَ وَقَعَدَ زَيْدٌ", "tl": "qāma wa-qaʿada zaydun" },
+        { "id": "e2", "ar": "آتُونِي أُفْرِغْ عَلَيْهِ قِطْرًا", "tl": "ʾātūnī ʾufrigh ʿalayhi qiṭran" },
+        { "id": "e3", "ar": "هَاؤُمُ اقْرَءُوا كِتَابِيَهْ", "tl": "hāʾumu qraʾū kitābiyah" },
+        { "id": "e4", "ar": "أَكْرَمْتُ وَأَكْرَمَنِي زَيْدٌ", "tl": "ʾakramtu wa-ʾakramanī zaydun" }
+      ]
+    },
+    {
+      "id": "khilaf",
+      "examples": [
+        { "id": "e1", "ar": "كُنْتُ أَظُنُّ أَنَّ الْعَقْرَبَ أَشَدُّ لَسْعَةً مِنَ الزُّنْبُورِ فَإِذَا هُوَ هِيَ", "tl": "kuntu ʾaẓunnu ʾanna l-ʿaqraba ʾashaddu lasʿatan mina z-zunbūri fa-ʾidhā huwa hiya" },
+        { "id": "e2", "ar": "نِعْمَ الرَّجُلُ زَيْدٌ", "tl": "niʿma r-rajulu zaydun" },
+        { "id": "e3", "ar": "مَا أَحْسَنَ زَيْدًا!", "tl": "mā ʾaḥsana zaydan!" },
+        { "id": "e4", "ar": "إِنَّ زَيْدًا قَائِمٌ وَبَكْرٌ", "tl": "ʾinna zaydan qāʾimun wa-bakrun" }
+      ]
+    }
+  ]
+}

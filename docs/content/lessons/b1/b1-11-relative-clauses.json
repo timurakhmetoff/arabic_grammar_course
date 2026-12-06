@@ -1,0 +1,58 @@
+{
+  "id": "b1-11-relative-clauses",
+  "level": "b1",
+  "sources": [
+    { "ref": "ryding", "loc": "ch. 14" },
+    { "ref": "abuchacra", "loc": "ch. 27" },
+    { "ref": "beeston", "loc": "Qualifying Clauses" }
+  ],
+  "sections": [
+    {
+      "id": "definite",
+      "tables": [
+        {
+          "id": "forms",
+          "columns": [
+            { "key": "ar", "type": "ar" },
+            { "key": "tl", "type": "tl" },
+            { "key": "use", "type": "text" }
+          ],
+          "rows": [
+            { "ar": "الَّذِي", "tl": "alladhī" },
+            { "ar": "الَّتِي", "tl": "allatī" },
+            { "ar": "اللَّذَانِ", "tl": "alladhāni" },
+            { "ar": "اللَّتَانِ", "tl": "allatāni" },
+            { "ar": "الَّذِينَ", "tl": "alladhīna" },
+            { "ar": "اللَّوَاتِي", "tl": "allawātī" }
+          ]
+        }
+      ],
+      "examples": [
+        { "id": "e1", "ar": "الرَّجُلُ الَّذِي يَعْمَلُ هُنَا مِصْرِيٌّ", "tl": "ar-rajulu lladhī yaʿmalu hunā miṣriyyun" },
+        { "id": "e2", "ar": "قَرَأْتُ الْكِتَابَ الَّذِي اشْتَرَيْتَهُ", "tl": "qaraʾtu l-kitāba lladhi shtaraytahu" },
+        { "id": "e3", "ar": "الْبِنْتُ الَّتِي رَأَيْتُهَا أُخْتُ سَمِيرٍ", "tl": "al-bintu llatī raʾaytuhā ʾukhtu samīrin" },
+        { "id": "e4", "ar": "الطُّلَّابُ الَّذِينَ نَجَحُوا فَرِحُونَ", "tl": "aṭ-ṭullābu lladhīna najaḥū fariḥūna" },
+        { "id": "e5", "ar": "الْمَدِينَةُ الَّتِي وُلِدْتُ فِيهَا جَمِيلَةٌ", "tl": "al-madīnatu llatī wulidtu fīhā jamīlatun" }
+      ]
+    },
+    {
+      "id": "indefinite",
+      "examples": [
+        { "id": "e1", "ar": "لِي صَدِيقٌ يَسْكُنُ فِي بَارِيسَ", "tl": "lī ṣadīqun yaskunu fī bārīsa" },
+        { "id": "e2", "ar": "قَرَأْتُ كِتَابًا أَعْجَبَنِي كَثِيرًا", "tl": "qaraʾtu kitāban ʾaʿjabanī kathīran" },
+        { "id": "e3", "ar": "هٰذِهِ مُشْكِلَةٌ لَا حَلَّ لَهَا", "tl": "hādhihi mushkilatun lā ḥalla lahā" },
+        { "id": "e4", "ar": "أَبْحَثُ عَنْ شَقَّةٍ فِيهَا ثَلَاثُ غُرَفٍ", "tl": "ʾabḥathu ʿan shaqqatin fīhā thalāthu ghurafin" }
+      ]
+    },
+    {
+      "id": "man-ma",
+      "examples": [
+        { "id": "e1", "ar": "لَا أَعْرِفُ مَنْ كَتَبَ هٰذَا", "tl": "lā ʾaʿrifu man kataba hādhā" },
+        { "id": "e2", "ar": "فَهِمْتُ مَا قُلْتَ", "tl": "fahimtu mā qulta" },
+        { "id": "e3", "ar": "خُذْ مَا تُرِيدُ", "tl": "khudh mā turīdu" },
+        { "id": "e4", "ar": "أَشْكُرُ كُلَّ مَنْ سَاعَدَنِي", "tl": "ʾashkuru kulla man sāʿadanī" },
+        { "id": "e5", "ar": "مِنَ الطُّلَّابِ مَنْ يَدْرُسُ لَيْلًا", "tl": "mina ṭ-ṭullābi man yadrusu laylan" }
+      ]
+    }
+  ]
+}
