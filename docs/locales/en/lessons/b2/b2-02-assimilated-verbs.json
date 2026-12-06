@@ -1,0 +1,57 @@
+{
+  "title": "Assimilated verbs (initial w / y)",
+  "summary": "In most Form I verbs beginning with و, the wāw disappears in the imperfect and the imperative: وَصَلَ → يَصِلُ, صِلْ. The past tense is regular.",
+  "intro": "**Assimilated verbs** (الْمِثَالُ) have و (rarely ي) as their first root letter. Their one irregularity is easy to state: in Form I, the **wāw drops out of the imperfect** when the stem vowel is i (and in a few verbs with a), and therefore also out of the jussive and imperative. The imperfect stem becomes very short, which can make the root hard to recognise: يَضَعُ has only two visible root letters.",
+  "sections": {
+    "imperfect": {
+      "title": "The imperfect drops the wāw",
+      "body": "Form I verbs with initial و and imperfect vowel i lose the و: وَصَلَ / يَصِلُ, وَجَدَ / يَجِدُ. A few with a do too: وَضَعَ / يَضَعُ. Verbs with initial ي keep it (يَئِسَ / يَيْأَسُ), as do a few with و and vowel a (وَجِلَ / يَوْجَلُ).",
+      "tables": {
+        "verbs": {
+          "headers": { "past": "Past", "pres": "Present", "imp": "Imperative", "en": "Meaning" },
+          "rows": [
+            { "en": "arrive" },
+            { "en": "find" },
+            { "en": "stand, stop" },
+            { "en": "put, place" },
+            { "en": "promise" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "The train arrives at six.", "note": "يَصِلُ from وَصَلَ: the root is و ص ل, but no wāw appears." },
+        "e2": { "tr": "I can't find my key.", "note": "أَجِدُ from وَجَدَ. لَا + present expresses inability here." },
+        "e3": { "tr": "My mother puts the food on the table.", "note": "تَضَعُ from وَضَعَ (imperfect vowel a, yet the و still drops)." },
+        "e4": { "tr": "We stand here and wait.", "note": "نَقِفُ from وَقَفَ." },
+        "e5": { "tr": "I promise you I'll come back.", "note": "أَعِدُ from وَعَدَ, with object ـكَ; وَعَدَ بِـ “promise something”." }
+      }
+    },
+    "past-imperative": {
+      "title": "Regular past, very short imperative",
+      "body": "The **past tense is completely regular**: وَصَلْتُ, وَجَدْنَا. The **imperative**, built from the short imperfect stem, needs no helping vowel because it already starts with a consonant + vowel: قِفْ, ضَعْ, صِلْ.",
+      "examples": {
+        "e1": { "tr": "Stop here, please.", "note": "قِفْ: two letters only. Feminine قِفِي, plural قِفُوا." },
+        "e2": { "tr": "Put the book on the shelf. (to a woman)", "note": "ضَعِي; its long ī is shortened before the article." },
+        "e3": { "tr": "I finally found the solution.", "note": "Past وَجَدْتُ: the wāw is there." },
+        "e4": { "tr": "We arrived at the hotel at night.", "note": "Past وَصَلْنَا, regular." },
+        "e5": { "tr": "Promise me you'll visit us.", "note": "Imperative عِدْ + ـنِي “me”." }
+      }
+    },
+    "derived": {
+      "title": "Derived forms",
+      "body": "In the derived forms the wāw is kept, but notice:\n\n- **Form IV** imperfect: يُوصِلُ (و after ḍamma = long ū);\n- **Form VIII**: the و assimilates to the infixed t: وَصَلَ → اِتَّصَلَ, وَفِقَ → اِتَّفَقَ;\n- Forms II, III, V, VI are regular: تَوَقَّفَ.",
+      "examples": {
+        "e1": { "tr": "My friend took me home.", "note": "Form IV أَوْصَلَ “cause to arrive, deliver”." },
+        "e2": { "tr": "The father drives his children to school.", "note": "Imperfect يُوصِلُ, with long ū from the root wāw." },
+        "e3": { "tr": "I called you (f.) yesterday.", "note": "Form VIII اِتَّصَلَ بِـ “contact”: و + ت → تّ." },
+        "e4": { "tr": "The rain suddenly stopped.", "note": "Form V تَوَقَّفَ “come to a stop”: regular." },
+        "e5": { "tr": "Everyone agrees on that.", "note": "Form VIII يَتَّفِقُ “agree”, from the root و ف ق." }
+      }
+    }
+  },
+  "takeaways": [
+    "Form I verbs with initial و usually drop it in the imperfect, jussive and imperative: يَصِلُ، صِلْ.",
+    "The past tense is regular.",
+    "Form IV: يُوصِلُ (long ū); Form VIII: و + ت → تّ (اِتَّصَلَ)."
+  ]
+}

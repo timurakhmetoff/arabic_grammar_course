@@ -1,0 +1,50 @@
+{
+  "title": "The jussive mood",
+  "summary": "The jussive (al-majzūm) ends in sukūn. It follows لَمْ “did not”, the prohibitive لَا “don't!”, and the lām of command “let…”, and it is also used in conditional sentences.",
+  "intro": "The third mood of the imperfect is the **jussive**. Its form is easy if you know the subjunctive: replace the final vowel with **sukūn**, and drop the nūn of the five verbs exactly as in the subjunctive. Its meaning depends entirely on the particle in front of it:\n\n| Particle | Meaning |\n|---|---|\n| لَمْ | did not (past negative) |\n| لَمَّا | has not yet |\n| لَا (prohibitive) | don't! |\n| لِـ / فَلْـ (lām of command) | let…! |\n\nThe jussive is also used in both halves of conditional sentences with إِنْ (B2).",
+  "sections": {
+    "lam": {
+      "title": "lam: the written past negative",
+      "body": "You met لَمْ at A2. Notice that its meaning is **past** even though the verb is an imperfect form. Two practical points:\n\n- a final sukūn becomes **kasra** before hamzat al-waṣl: لَمْ أَفْهَمِ السُّؤَالَ;\n- **لَمَّا** + jussive means “not yet”, implying the event is still expected.\n\nWeak verbs shorten their long vowel in the jussive (يَكُونُ → لَمْ يَكُنْ); this is covered at B2.",
+      "tables": {
+        "conj": {
+          "headers": { "pron": "Pronoun", "jus": "Jussive after لَمْ", "tl": "Transliteration" }
+        }
+      },
+      "examples": {
+        "e1": { "tr": "I didn't understand the question.", "note": "The sukūn of أَفْهَمْ turns into kasra before the article: *ʾafhami s-suʾāla*." },
+        "e2": { "tr": "They didn't attend the meeting.", "note": "One of the five verbs: يَحْضُرُونَ → يَحْضُرُوا." },
+        "e3": { "tr": "Why didn't you (f.) do the homework?", "note": "تَكْتُبِينَ → تَكْتُبِي; its long ī is shortened in speech before the article." },
+        "e4": { "tr": "We didn't hear anything.", "note": "نَسْمَعْ with sukūn." },
+        "e5": { "tr": "The guests haven't arrived yet.", "note": "لَمَّا “not yet” + jussive يَصِلْ, with helping kasra before the article." }
+      }
+    },
+    "prohibition": {
+      "title": "lā + jussive: “don't!”",
+      "body": "A negative command uses **لَا + jussive** in the 2nd person. This is different from لَا + indicative, which is a plain statement: لَا تَذْهَبُ “you don't go” vs لَا تَذْهَبْ “don't go!”. Verbs in ـَى lose their final alif: تَنْسَى → لَا تَنْسَ.",
+      "examples": {
+        "e1": { "tr": "Don't go alone.", "note": "لَا + تَذْهَبْ (sukūn): a prohibition. وَحْدَكَ “by yourself”." },
+        "e2": { "tr": "Don't write with the red pen. (to a woman)", "note": "تَكْتُبِينَ → تَكْتُبِي." },
+        "e3": { "tr": "Don't play in the street! (to a group)", "note": "تَلْعَبُونَ → تَلْعَبُوا." },
+        "e4": { "tr": "Don't go out at night! (to women)", "note": "The feminine plural ـْنَ never changes." },
+        "e5": { "tr": "Don't forget your key.", "note": "تَنْسَى → تَنْسَ: the final alif drops in the jussive." }
+      }
+    },
+    "command": {
+      "title": "The lām of command: “let…!”",
+      "body": "**لِـ** + jussive, usually in the 3rd person or 1st person plural, expresses an indirect command or exhortation: “let him…”, “let us…”. After وَ or فَ its kasra is dropped and the lām takes sukūn: فَلْنَبْدَأْ.",
+      "examples": {
+        "e1": { "tr": "Let the students come in.", "note": "لِـ + يَدْخُلْ (helping kasra before the article)." },
+        "e2": { "tr": "So let's begin with the first lesson.", "note": "فَـ + لْـ + نَبْدَأْ: “let us begin”." },
+        "e3": { "tr": "Let each student write his name.", "note": "A formal instruction. The tanwīn of طَالِبٍ takes a helping vowel before اسْمَهُ: *ṭālibini smahu*." },
+        "e4": { "tr": "Let whoever wants to, come.", "note": "فَلْيَحْضُرْ + the relative مَنْ يُرِيدُ “whoever wants”." }
+      }
+    }
+  },
+  "takeaways": [
+    "Jussive = sukūn ending; the five verbs drop their nūn.",
+    "لَمْ + jussive = did not; لَمَّا + jussive = not yet.",
+    "لَا + jussive = negative command (don't!).",
+    "لِـ / فَلْـ + jussive = let… (indirect command)."
+  ]
+}

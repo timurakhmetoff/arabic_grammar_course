@@ -1,0 +1,63 @@
+{
+  "title": "Asking questions",
+  "summary": "Put هَلْ or أَ in front of a statement to make a yes/no question; use a question word for everything else. Word order hardly changes, and no helper like English “do” is needed.",
+  "intro": "Arabic questions are refreshingly simple. There is no inversion (English “is he…?”) and no auxiliary (“do you…?”). You take an ordinary sentence and **add a question word at the front**. In writing, Arabic uses its own question mark, which faces the other way: ؟",
+  "sections": {
+    "yes-no": {
+      "title": "Yes/no questions: hal and a-",
+      "body": "Two particles turn a statement into a yes/no question:\n\n- **هَلْ** is the everyday choice. Before the article its sukūn becomes kasra: هَلِ الْبَيْتُ…؟\n- **أَ** is a single letter written joined to the next word. It is slightly more formal and is common before negatives and demonstratives.\n\nAnswer with نَعَمْ “yes” or لَا “no”.",
+      "examples": {
+        "e1": { "tr": "Are you a student? Yes, I am a student.", "note": "The statement أَنْتَ طَالِبٌ becomes a question just by adding هَلْ in front." },
+        "e2": { "tr": "Is the house far? No, it is near.", "note": "هَلْ + article → هَلِ الْـ, with a helping kasra (*hali l-baytu*), just like مِنَ before the article." },
+        "e3": { "tr": "Are you (f.) from Syria?", "note": "أَ + أَنْتِ = أَأَنْتِ. The question particle is a single hamza with fatḥa, written as part of the next word." },
+        "e4": { "tr": "Is this your book?", "note": "أَ + هٰذَا = أَهٰذَا." },
+        "e5": { "tr": "Do you have a car?", "note": "No verb “do”: the possession phrase عِنْدَكَ سَيَّارَةٌ (Lesson 14) is simply preceded by هَلْ." }
+      }
+    },
+    "wh-words": {
+      "title": "Question words",
+      "body": "Content questions start with a question word. Note the difference between the two words for “what”: **مَا** before nouns and pronouns (no verb), **مَاذَا** before verbs.",
+      "tables": {
+        "words": {
+          "headers": { "ar": "Word", "tl": "Transliteration", "en": "Meaning" },
+          "rows": [
+            { "en": "who?" },
+            { "en": "what? (before a noun or pronoun)" },
+            { "en": "what? (before a verb)" },
+            { "en": "where?" },
+            { "en": "when?" },
+            { "en": "how?" },
+            { "en": "how many? how much?" },
+            { "en": "why?" },
+            { "en": "which? (+ genitive noun)" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "Who is this? This is my sister.", "note": "مَنْ + demonstrative. The feminine هٰذِهِ already tells you a woman is meant." },
+        "e2": { "tr": "What is this? This is a dictionary.", "note": "مَا before a demonstrative, with no verb." },
+        "e3": { "tr": "Where is the station?", "note": "أَيْنَ + definite noun: a complete nominal question." },
+        "e4": { "tr": "How are you? (to a man)", "note": "Literally “How is your condition?”. To a woman: كَيْفَ حَالُكِ؟" },
+        "e5": { "tr": "When is the lesson?", "note": "مَتَى + noun." }
+      }
+    },
+    "special": {
+      "title": "Mādhā, kam, limādhā, min ayna, ayy",
+      "body": "A few question words have their own grammar:\n\n- **مَاذَا** is followed by a verb: مَاذَا تَدْرُسُ؟ “What do you study?”\n- **كَمْ** “how many” is followed by a **singular** noun in the **accusative** with *-an*: كَمْ طَالِبًا؟ “how many students?”\n- **لِمَاذَا** “why” is لِـ “for” + مَاذَا, literally “for what?”.\n- Prepositions come **before** question words: مِنْ أَيْنَ؟ “from where?”\n- **أَيُّ** “which” is followed by a noun in the **genitive**: أَيُّ كِتَابٍ؟",
+      "examples": {
+        "e1": { "tr": "What do you study?", "note": "مَاذَا because a verb follows. تَدْرُسُ “you study” is a present-tense verb (A2)." },
+        "e2": { "tr": "How many students are in the class?", "note": "After كَمْ the noun is singular and accusative: طَالِبًا, not طُلَّابٌ." },
+        "e3": { "tr": "Why are you here?", "note": "لِمَاذَا at the head of a verbless sentence." },
+        "e4": { "tr": "Where are you (f.) from?", "note": "Unlike English, the preposition cannot be left at the end: it must come first, مِنْ أَيْنَ." },
+        "e5": { "tr": "Which book is this?", "note": "أَيُّ + genitive: كِتَابٍ. The two words form a possessive-type construction (iḍāfa, A2)." }
+      }
+    }
+  },
+  "takeaways": [
+    "Yes/no: put هَلْ (or أَ) before the statement. Answer نَعَمْ or لَا.",
+    "مَا “what” before nouns; مَاذَا “what” before verbs.",
+    "كَمْ + singular accusative noun; أَيُّ + genitive noun.",
+    "Prepositions go before the question word: مِنْ أَيْنَ؟",
+    "The Arabic question mark faces left: ؟"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Emphasis and assertion",
+  "summary": "Arabic stacks particles to strengthen a statement: قَدْ / لَقَدْ with the past, the lām of emphasis, إِنَّ, oaths, and the energetic nūn on verbs (لَأَفْعَلَنَّ “I shall certainly do”).",
+  "intro": "Classical rhetoric holds that a statement should be emphasised in proportion to the listener's doubt (C2.1). Grammar provides the tools (أَدَوَاتُ التَّوْكِيدِ). From weakest to strongest they combine: نَجَحَ زَيْدٌ → قَدْ نَجَحَ → لَقَدْ نَجَحَ → وَاللّٰهِ لَقَدْ نَجَحَ. This lesson covers the particles; emphasis by repetition and by نَفْسٌ / عَيْنٌ / كُلٌّ is part of the next lesson.",
+  "sections": {
+    "qad": {
+      "title": "qad and laqad",
+      "body": "- **قَدْ + past**: confirms that the action has (really) happened, often with present relevance (“has already”); لَقَدْ is stronger still.\n- **قَدْ + imperfect**: the opposite effect, possibility: “may, might, sometimes”.\n\nNothing may come between قَدْ and its verb except an oath.",
+      "examples": {
+        "e1": { "tr": "The guests have (indeed) arrived.", "note": "قَدْ + past: a confirmed, completed event." },
+        "e2": { "tr": "Now I truly understand.", "note": "لَقَدْ = لَـ (emphasis) + قَدْ: strong assertion." },
+        "e3": { "tr": "Successful indeed are the believers. (Qurʾān 23:1)", "note": "The opening of Sūrat al-Muʾminūn: قَدْ gives the statement certainty." },
+        "e4": { "tr": "The train may be late.", "note": "قَدْ + imperfect: possibility, not certainty." }
+      }
+    },
+    "lam": {
+      "title": "The lām of emphasis",
+      "body": "A prefixed **لَـ** (لَامُ الِابْتِدَاءِ) can emphasise the subject of a nominal sentence. After **إِنَّ** it moves to the predicate (اللَّامُ الْمُزَحْلَقَةُ, “the displaced lām”), since two emphatic particles may not stand together: إِنَّهُ لَصَادِقٌ. It has no effect on case.",
+      "examples": {
+        "e1": { "tr": "You are certainly cleverer than you think.", "note": "لَـ on the subject pronoun أَنْتَ. مِمَّا = مِنْ + مَا." },
+        "e2": { "tr": "He is truly honest.", "note": "إِنَّ + suffix, then لَـ on the predicate: double emphasis." },
+        "e3": { "tr": "My Lord is indeed the Hearer of prayer. (Qurʾān 14:39)", "note": "The lām is pushed onto the predicate سَمِيعُ because of إِنَّ." },
+        "e4": { "tr": "Knowledge is surely better than wealth.", "note": "لَـ + the article: لَلْعِلْمُ." }
+      }
+    },
+    "nun-oath": {
+      "title": "The energetic nūn and oaths",
+      "body": "The **energetic** (نُونُ التَّوْكِيدِ) adds ـَنَّ (heavy) or ـَنْ (light) to the imperfect or imperative, with fatḥa before it: يَفْعَلَنَّ. It is mainly used:\n\n- in the **answer to an oath** about the future, with لَـ: وَاللّٰهِ لَأَفْعَلَنَّ;\n- after لَا in emphatic prohibitions, and in strong requests.\n\nOath particles: وَ, تَ (only with اللّٰهِ), بِـ, or a verb such as أُقْسِمُ.",
+      "examples": {
+        "e1": { "tr": "I will certainly visit you tomorrow.", "note": "لَـ + أَزُورَنَّ (energetic) + ـكَ: an implied oath." },
+        "e2": { "tr": "By God, I will surely do that!", "note": "Oath with وَ; answer with لَـ + energetic." },
+        "e3": { "tr": "Don't you ever forget your promise!", "note": "Emphatic prohibition: تَنْسَى + نَّ → تَنْسَيَنَّ, the alif becoming yāʾ." },
+        "e4": { "tr": "By God, I will surely plot against your idols! (Qurʾān 21:57)", "note": "Abraham's oath with تَاللّٰهِ, a particle reserved for the name of God." },
+        "e5": { "tr": "I swear by God that he is innocent.", "note": "A verb of swearing, then إِنَّ … لَـ for the content." }
+      }
+    }
+  },
+  "takeaways": [
+    "قَدْ / لَقَدْ + past = certainty; قَدْ + imperfect = possibility.",
+    "The lām of emphasis goes on the subject, or on the predicate after إِنَّ.",
+    "Oath (وَاللّٰهِ، تَاللّٰهِ) + لَـ + energetic nūn (ـَنَّ) for strong future assertions."
+  ]
+}

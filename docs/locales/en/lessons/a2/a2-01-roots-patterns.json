@@ -1,0 +1,70 @@
+{
+  "title": "Roots and patterns",
+  "summary": "Most Arabic words are built from a root of three consonants that carries a core meaning, poured into a pattern of vowels and extra letters that carries a grammatical meaning.",
+  "intro": "This is the single most useful idea in Arabic morphology. The consonants ك ت ب carry the idea of *writing*. Put them into different **patterns** and you get “he wrote”, “book”, “writer”, “written”, “office”, “library”. Once you know a root and a handful of patterns, you can often guess the meaning of a word you have never seen.\n\nGrammarians use the root ف ع ل (*f-ʿ-l*, “doing”) as a template: the pattern فَاعِلٌ means “the shape *CāCiC*”, with the three root consonants in the three slots.",
+  "sections": {
+    "roots": {
+      "title": "The root: a family of meaning",
+      "body": "A root is an abstract set of (usually three) consonants in a fixed order. It is never a word by itself; it becomes one only when combined with a pattern. All the words below share the root ك ت ب.",
+      "tables": {
+        "ktb": {
+          "headers": { "ar": "Word", "tl": "Transliteration", "en": "Meaning" },
+          "rows": [
+            { "en": "he wrote" },
+            { "en": "book" },
+            { "en": "writer" },
+            { "en": "written; letter" },
+            { "en": "office, desk (place of writing)" },
+            { "en": "library, bookshop" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "The writer wrote a book.", "note": "Three words, one root: كَتَبَ (verb), الْكَاتِبُ (doer), كِتَابًا (thing)." },
+        "e2": { "tr": "The desk is in the library.", "note": "مَكْتَبٌ and مَكْتَبَةٌ share the root and the place pattern; the second adds ة." },
+        "e3": { "tr": "The student studied the lesson at school.", "note": "Root د ر س “study”: دَرَسَ studied, الدَّرْسَ the lesson, الْمَدْرَسَةِ the school (place of studying)." },
+        "e4": { "tr": "The teacher is a great scholar.", "note": "Root ع ل م “knowledge”: مُعَلِّمٌ one who teaches, عَالِمٌ one who knows." },
+        "e5": { "tr": "The guests sat in the reception room.", "note": "Root ج ل س “sitting”: جَلَسَ sat, الْمَجْلِسِ the place of sitting (also “council”)." }
+      }
+    },
+    "patterns": {
+      "title": "The pattern: a mould of meaning",
+      "body": "A pattern is a template of vowels, and sometimes extra consonants, around the root slots. Many patterns carry a predictable meaning:",
+      "tables": {
+        "pats": {
+          "headers": { "pat": "Pattern", "tl": "Shape", "meaning": "Typical meaning", "ex": "Example" },
+          "rows": [
+            { "meaning": "the one who does (active participle): *player*" },
+            { "meaning": "the one done to (passive participle): *opened*" },
+            { "meaning": "place of the action: *place of eating = restaurant*" },
+            { "meaning": "profession or activity: *trade*" },
+            { "meaning": "an adjective of quality: *big*" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "The door is open.", "note": "مَفْتُوحٌ = root ف ت ح “open” in the pattern مَفْعُولٌ: “opened”." },
+        "e2": { "tr": "He is a famous player.", "note": "لَاعِبٌ = root ل ع ب “play” in فَاعِلٌ: “one who plays”. مَشْهُورٌ is a مَفْعُولٌ form too: “made known”." },
+        "e3": { "tr": "We ate in a small restaurant.", "note": "مَطْعَمٌ = root ط ع م “food” in مَفْعَلٌ: “place of food”." },
+        "e4": { "tr": "The letter is written in Arabic.", "note": "مَكْتُوبَةٌ = the مَفْعُولٌ pattern of ك ت ب with feminine ة, agreeing with الرِّسَالَةُ." },
+        "e5": { "tr": "The stadium is near our house.", "note": "مَلْعَبٌ: the place pattern of ل ع ب, “place of playing”. Compare لَاعِبٌ in example 2." }
+      }
+    },
+    "dictionary": {
+      "title": "Finding the root to use a dictionary",
+      "body": "Most Arabic dictionaries (including the standard Hans Wehr) are arranged **by root**, not by spelling. To look up a word, strip away the pattern:\n\n- remove prefixes such as مُـ, مَـ, تَـ, اِسْتَـ, and the article;\n- remove endings such as ة, ـَات, ـُونَ and pronoun suffixes;\n- remove long vowels added by the pattern (ا, و, ي).\n\nWhat remains is usually three consonants. Weak letters (و ي) and hamza can disguise a root; those are covered at B2.",
+      "examples": {
+        "e1": { "tr": "The hospital is far.", "note": "مُسْتَشْفًى “hospital”: strip مُسْتَـ and you reach ش ف ي “cure”, so it is literally a “place of seeking a cure”." },
+        "e2": { "tr": "The director received us.", "note": "اِسْتَقْبَلَنَا: remove اِسْتَـ and ـنَا (“us”) to find ق ب ل “meet, receive”." },
+        "e3": { "tr": "Education is important.", "note": "التَّعْلِيمُ: remove the article, تَـ and the long ī to find ع ل م, the same root as عَالِمٌ." },
+        "e4": { "tr": "We have a problem.", "note": "مُشْكِلَةٌ: remove مُـ and ة to find ش ك ل “form, ambiguity”." },
+        "e5": { "tr": "The translator is skilled.", "note": "مُتَرْجِمٌ has a four-consonant root, ت ر ج م. Quadriliteral roots exist but are much rarer than triliteral ones." }
+      }
+    }
+  },
+  "takeaways": [
+    "A root (usually 3 consonants) carries the core meaning; a pattern carries the grammatical meaning.",
+    "Common patterns: فَاعِلٌ doer, مَفْعُولٌ done-to, مَفْعَلٌ place, فَعِيلٌ quality.",
+    "Dictionaries are ordered by root: strip prefixes, suffixes and pattern vowels to find it."
+  ]
+}

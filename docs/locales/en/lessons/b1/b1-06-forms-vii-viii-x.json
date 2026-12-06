@@ -1,0 +1,55 @@
+{
+  "title": "Derived verbs: Forms VII, VIII and X",
+  "summary": "Three forms that begin with a helping vowel: Form VII (in-) is passive-like, Form VIII (-t- after the first root letter) is reflexive or general, and Form X (ista-) means seeking or considering.",
+  "intro": "These three forms all begin with **hamzat al-waṣl**, a silent alif that is pronounced *i-* only at the start of an utterance, as in the imperative and the article. Their imperfects have the prefix vowel **a**: يَنْفَعِلُ, يَفْتَعِلُ, يَسْتَفْعِلُ. Form IX (colours and defects) is rare and is treated at C1.",
+  "sections": {
+    "form-vii": {
+      "title": "Form VII: infaʿala, things that happen",
+      "body": "Form VII adds نْ before the root. Its meaning is almost always **passive or intransitive**: the subject undergoes the action without a named agent. كَسَرَ “break (something)” → اِنْكَسَرَ “break, get broken”. It cannot take a direct object.",
+      "tables": {
+        "overview": {
+          "headers": { "form": "Form", "past": "Past", "pres": "Present", "masdar": "Verbal noun", "sense": "Typical meaning" },
+          "rows": [
+            { "form": "VII", "sense": "passive / intransitive" },
+            { "form": "VIII", "sense": "reflexive, or a general meaning" },
+            { "form": "X", "sense": "seek, ask for, consider X" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "The cup broke.", "note": "اِنْكَسَرَ: no one is said to have broken it." },
+        "e2": { "tr": "The electricity was cut off yesterday.", "note": "اِنْقَطَعَ “be cut off”, from قَطَعَ “cut”. الْكَهْرَبَاءُ is feminine." },
+        "e3": { "tr": "We moved to a new house.", "note": "اِنْتَقَلَ “move (oneself)”, from نَقَلَ “transport”." },
+        "e4": { "tr": "The students leave at three.", "note": "Imperfect يَنْصَرِفُ, with the prefix vowel a and kasra before the last root letter." }
+      }
+    },
+    "form-viii": {
+      "title": "Form VIII: iftaʿala, the infixed t",
+      "body": "Form VIII inserts تَ **after the first root letter**: جَمَعَ “gather (something)” → اِجْتَمَعَ “gather, meet”. Its meaning is often reflexive, but many Form VIII verbs simply have their own meaning (اِنْتَظَرَ “wait”).\n\nThe infixed t **assimilates** to certain first root letters:\n\n- after و it becomes تّ: وَصَلَ → اِتَّصَلَ “contact”;\n- after ز it becomes د: زَحَمَ → اِزْدَحَمَ “be crowded”;\n- after ص ض ط ظ it becomes ط: صَبَرَ → اِصْطَبَرَ.",
+      "examples": {
+        "e1": { "tr": "The ministers met yesterday.", "note": "اِجْتَمَعَ: a reflexive “gather together”, from جَمَعَ. Its verbal noun اِجْتِمَاعٌ means “meeting”." },
+        "e2": { "tr": "I listen to the news every morning.", "note": "اِسْتَمَعَ إِلَى “listen to”, from سَمِعَ “hear”. The t follows the س." },
+        "e3": { "tr": "I waited for you for a whole hour.", "note": "اِنْتَظَرَ “wait for”, from نَظَرَ “look”: here n is the first root letter, not the Form VII prefix." },
+        "e4": { "tr": "I contacted him by phone.", "note": "وَصَلَ → اِتَّصَلَ بِـ: the و assimilates to the t, giving a doubled تّ." },
+        "e5": { "tr": "The street was crowded with cars.", "note": "زَحَمَ → اِزْدَحَمَ: after ز the infixed t becomes د." }
+      }
+    },
+    "form-x": {
+      "title": "Form X: istafʿala, seeking and considering",
+      "body": "Form X adds اِسْتَـ. Its typical meanings are **seeking or asking for** something (عَلِمَ know → اِسْتَعْلَمَ inquire) and **considering something to have a quality** (حَسَنٌ good → اِسْتَحْسَنَ approve; غَرِيبٌ strange → اِسْتَغْرَبَ find strange). Many common verbs of use belong here: اِسْتَعْمَلَ, اِسْتَخْدَمَ “use”.",
+      "examples": {
+        "e1": { "tr": "I used the dictionary.", "note": "اِسْتَعْمَلَ “use”, from عَمِلَ “work”: “put to work”." },
+        "e2": { "tr": "He uses the computer every day.", "note": "يَسْتَخْدِمُ, from خَدَمَ “serve”: “make serve”." },
+        "e3": { "tr": "The family received the guests.", "note": "اِسْتَقْبَلَ “receive, welcome”, from قَبِلَ “accept”." },
+        "e4": { "tr": "We find this decision strange.", "note": "اِسْتَغْرَبَ: “consider strange”, from غَرِيبٌ." },
+        "e5": { "tr": "The director approved of the idea.", "note": "اِسْتَحْسَنَ: “consider good”, from حَسَنٌ." }
+      }
+    }
+  },
+  "takeaways": [
+    "VII اِنْفَعَلَ / يَنْفَعِلُ: passive or intransitive.",
+    "VIII اِفْتَعَلَ / يَفْتَعِلُ: t after the first root letter; it assimilates after و ز and the emphatics.",
+    "X اِسْتَفْعَلَ / يَسْتَفْعِلُ: seeking, considering, using.",
+    "All three begin with hamzat al-waṣl and have the prefix vowel a in the imperfect."
+  ]
+}

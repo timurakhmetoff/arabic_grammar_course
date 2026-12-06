@@ -1,0 +1,44 @@
+{
+  "title": "Doubled and doubly weak verbs",
+  "summary": "Verbs whose 2nd and 3rd root letters are identical contract them into one letter with shadda (رَدَّ), but separate them before consonant endings (رَدَدْتُ). A handful of very common verbs combine two irregularities.",
+  "intro": "**Doubled** (geminate) verbs (الْمُضَعَّفُ) have identical 2nd and 3rd root letters: ر د د → رَدَّ “reply, return”. The rule mirrors the hollow verbs:\n\n- before a **vowel** the two letters merge with shadda: رَدَّ, يَرُدُّ, رَدُّوا;\n- before a **consonant ending** they separate: رَدَدْتُ, رَدَدْنَا, يَرْدُدْنَ.\n\nThe lesson ends with **doubly weak** verbs, the small set of high-frequency verbs with two weak features.",
+  "sections": {
+    "doubled": {
+      "title": "Form I doubled verbs",
+      "body": "In the imperfect the vowel moves onto the 1st root letter: يَرُدُّ, يَظُنُّ, يَمُرُّ. In the jussive both the contracted form (لَمْ يَرُدَّ, with fatḥa added for pronunciation) and the separated form (لَمْ يَرْدُدْ) are correct; the contracted one is more common in modern texts.",
+      "examples": {
+        "e1": { "tr": "He replied to my message quickly.", "note": "رَدَّ عَلَى “reply to”: the two dāls merge under a shadda." },
+        "e2": { "tr": "I replied to him immediately.", "note": "رَدَدْتُ: before the consonant ending ـتُ the letters separate." },
+        "e3": { "tr": "I think you are right.", "note": "ظَنَّ / يَظُنُّ “think, suppose”, followed by أَنَّ." },
+        "e4": { "tr": "We passed by the market on our way.", "note": "مَرَّ بِـ “pass by”: مَرَرْنَا with separated letters." },
+        "e5": { "tr": "He didn't answer the phone.", "note": "Jussive لَمْ يَرُدَّ (contracted form with fatḥa)." }
+      }
+    },
+    "derived": {
+      "title": "Doubled verbs in the derived forms",
+      "body": "The same rule applies in Forms IV, VII, VIII and X: أَحَبَّ / يُحِبُّ “love” (IV), اِحْتَلَّ “occupy” (VIII), اِسْتَمَرَّ “continue” (X). Before consonant endings: أَحْبَبْتُ, اِسْتَمْرَرْنَا.",
+      "examples": {
+        "e1": { "tr": "I love Arabic music.", "note": "Form IV يُحِبُّ, one of the most common verbs in the language." },
+        "e2": { "tr": "The rain continued for two days.", "note": "Form X اِسْتَمَرَّ; يَوْمَيْنِ is an accusative of duration." },
+        "e3": { "tr": "I loved this city from the start.", "note": "أَحْبَبْتُ: the two bāʾs separate before ـتُ." },
+        "e4": { "tr": "The team occupies first place.", "note": "Form VIII يَحْتَلُّ, from ح ل ل." }
+      }
+    },
+    "doubly-weak": {
+      "title": "Doubly weak verbs: raʾā, jāʾa, atā",
+      "body": "A few essential verbs combine irregularities:\n\n- **رَأَى / يَرَى** “see”: hamzated + defective; the hamza disappears in the imperfect, and the jussive is very short: لَمْ يَرَ, imperative رَ (rare);\n- **جَاءَ / يَجِيءُ** “come”: hollow + hamzated;\n- **أَتَى / يَأْتِي** “come”: hamzated + defective;\n- **وَقَى / يَقِي** “protect”: assimilated + defective (imperative قِ!).",
+      "examples": {
+        "e1": { "tr": "I saw my friend at the airport.", "note": "رَأَيْتُ: in the past رَأَى behaves like رَمَى." },
+        "e2": { "tr": "Do you see that mountain?", "note": "تَرَى: the hamza of the root has vanished." },
+        "e3": { "tr": "I haven't seen him for a year.", "note": "Jussive أَرَ + ـهُ: only the r of the root remains visible." },
+        "e4": { "tr": "The guests came early.", "note": "جَاءَ: hollow verb with final hamza." },
+        "e5": { "tr": "My brother will come tomorrow.", "note": "يَأْتِي from أَتَى, inflected like يَرْمِي." }
+      }
+    }
+  },
+  "takeaways": [
+    "Doubled verbs merge before vowels (رَدَّ، يَرُدُّ) and separate before consonant endings (رَدَدْتُ).",
+    "The same rule holds in Forms IV, VII, VIII, X: يُحِبُّ / أَحْبَبْتُ.",
+    "Learn the doubly weak verbs individually: رَأَى / يَرَى، جَاءَ / يَجِيءُ، أَتَى / يَأْتِي."
+  ]
+}

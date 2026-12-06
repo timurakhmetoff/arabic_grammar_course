@@ -1,0 +1,44 @@
+{
+  "title": "Rare verb forms and quadriliterals",
+  "summary": "Form IX expresses colours and physical defects (اِحْمَرَّ “turn red”); Forms XI–XV are rare intensives found mostly in classical texts; quadriliteral roots have four forms of their own.",
+  "intro": "Beyond the ten common forms lie a few patterns that every advanced reader eventually meets. Form IX is frequent in descriptive writing; Forms XI–XV are rare enough that Ryding treats them as curiosities, but they appear in classical literature and dictionaries. Quadriliteral verbs, with four root letters, include common modern words such as تَرْجَمَ “translate”.",
+  "sections": {
+    "form-ix": {
+      "title": "Form IX: iFʿaLLa, colours and defects",
+      "body": "Form IX (اِفْعَلَّ / يَفْعَلُّ) is built on the same roots as the colour and defect adjectives (أَحْمَرُ red, أَصْفَرُ yellow, أَعْوَرُ one-eyed) and means **“to become / turn X”**. It is a doubled verb: before consonant endings the last letter splits, اِحْمَرَرْتُ. Its maṣdar is اِفْعِلَالٌ (اِحْمِرَارٌ “redness, blushing”).",
+      "examples": {
+        "e1": { "tr": "His face turned red with embarrassment.", "note": "اِحْمَرَّ from أَحْمَرُ. خَجَلًا is an object of cause (B2.9)." },
+        "e2": { "tr": "The leaves turned yellow in autumn.", "note": "Feminine اِصْفَرَّتْ for a non-human plural." },
+        "e3": { "tr": "The earth turned green after the rain.", "note": "اِخْضَرَّ from أَخْضَرُ “green”." },
+        "e4": { "tr": "My grandfather's hair turned white.", "note": "اِبْيَضَّ from أَبْيَضُ “white”." },
+        "e5": { "tr": "The horizon reddens at sunset.", "note": "Imperfect يَحْمَرُّ: fatḥa before the doubled letter." }
+      }
+    },
+    "xi-xv": {
+      "title": "Forms XI–XV",
+      "body": "| Form | Pattern | Meaning |\n|---|---|---|\n| XI | اِفْعَالَّ | intensive of IX: اِحْمَارَّ “turn deep red” |\n| XII | اِفْعَوْعَلَ | intensive quality: اِخْشَوْشَنَ “become very rough” |\n| XIII | اِفْعَوَّلَ | very rare: اِجْلَوَّذَ “hurry” |\n| XIV–XV | اِفْعَنْلَلَ / اِفْعَنْلَى | extremely rare |\n\nRecognising the pattern is usually enough: look up the triliteral root.",
+      "examples": {
+        "e1": { "tr": "His eyes turned crimson with anger.", "note": "Form XI اِحْمَارَّ: more intense than اِحْمَرَّ." },
+        "e2": { "tr": "The man grew hardened in the desert.", "note": "Form XII from خَشُنَ “be rough”. A saying attributed to ʿUmar uses the imperative اِخْشَوْشِنُوا “toughen up!”." },
+        "e3": { "tr": "The land became covered with grass in spring.", "note": "Form XII from عُشْبٌ “grass”." },
+        "e4": { "tr": "The old man's back became hunched.", "note": "Form XII from حَدِبَ “be humpbacked”." }
+      }
+    },
+    "quadriliteral": {
+      "title": "Quadriliteral verbs",
+      "body": "Roots with four consonants have four forms:\n\n| Form | Pattern | Example |\n|---|---|---|\n| I | فَعْلَلَ / يُفَعْلِلُ | تَرْجَمَ translate, زَلْزَلَ shake |\n| II | تَفَعْلَلَ / يَتَفَعْلَلُ | تَزَلْزَلَ quake, تَدَحْرَجَ roll |\n| III | اِفْعَنْلَلَ | اِحْرَنْجَمَ crowd together (rare) |\n| IV | اِفْعَلَلَّ / يَفْعَلِلُّ | اِطْمَأَنَّ be at peace, اِقْشَعَرَّ shiver |\n\nForm I behaves like a Form II triliteral (prefix with u), Form II like Form V.",
+      "examples": {
+        "e1": { "tr": "He translated the book into Arabic.", "note": "Quadriliteral Form I تَرْجَمَ; participle مُتَرْجِمٌ, maṣdar تَرْجَمَةٌ." },
+        "e2": { "tr": "The earth quaked.", "note": "Form II تَزَلْزَلَ from the reduplicated root ز ل ز ل." },
+        "e3": { "tr": "The ball rolled towards the goal.", "note": "Form II تَدَحْرَجَ, the reflexive of دَحْرَجَ “roll (something)”." },
+        "e4": { "tr": "My heart was at peace.", "note": "Form IV اِطْمَأَنَّ (root ط م أ ن): a doubled last letter, like Form IX." },
+        "e5": { "tr": "My skin crawled with fear.", "note": "Form IV اِقْشَعَرَّ “shudder, get goosebumps”." }
+      }
+    }
+  },
+  "takeaways": [
+    "Form IX اِفْعَلَّ: becoming a colour or defect; doubled verb.",
+    "Forms XI–XV are rare intensives: recognise the pattern, look up the root.",
+    "Quadriliterals: I فَعْلَلَ, II تَفَعْلَلَ, III اِفْعَنْلَلَ, IV اِفْعَلَلَّ."
+  ]
+}

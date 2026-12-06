@@ -1,0 +1,45 @@
+{
+  "title": "Implied and positional case",
+  "summary": "Some words cannot show their case ending: it is “estimated” (taqdīrī) on a final alif or yāʾ. Others, and whole clauses, have only a case “position” (maḥallī).",
+  "intro": "Classical theory holds that every noun in a sentence has a case, even when no ending is visible. Two mechanisms explain the invisible ones:\n\n- **implied** (تَقْدِيرِيٌّ) iʿrāb: the word is declinable, but its ending cannot be pronounced on its final letter, so the vowel is “estimated” (مُقَدَّرٌ);\n- **positional** (مَحَلِّيٌّ) iʿrāb: the word is indeclinable (mabnī), or is a whole clause, and simply occupies the place of a case.",
+  "sections": {
+    "maqsur": {
+      "title": "Nouns ending in -ā (al-ism al-maqṣūr)",
+      "body": "A noun ending in a long **alif** (written ا or ى) cannot carry any vowel on it, so **all three cases are implied**: مُصْطَفَى, الْهُدَى, الْعَصَا. The parsing formula says: مُقَدَّرَةٌ عَلَى الْأَلِفِ لِلتَّعَذُّرِ “implied on the alif because it is impossible (to pronounce)”. When indefinite, it takes tanwīn *-an* in all cases: مُسْتَشْفًى.",
+      "examples": {
+        "e1": { "tr": "Muṣṭafā came.", "note": "مُصْطَفَى: فَاعِلٌ مَرْفُوعٌ وَعَلَامَةُ رَفْعِهِ الضَّمَّةُ الْمُقَدَّرَةُ عَلَى الْأَلِفِ لِلتَّعَذُّرِ." },
+        "e2": { "tr": "I saw Muṣṭafā.", "note": "The same form as object: الْفَتْحَةُ الْمُقَدَّرَةُ عَلَى الْأَلِفِ." },
+        "e3": { "tr": "I greeted Muṣṭafā.", "note": "And as genitive after عَلَى: الْكَسْرَةُ الْمُقَدَّرَةُ. The word itself never changes." },
+        "e4": { "tr": "Guidance is light.", "note": "الْهُدَى: مُبْتَدَأٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ عَلَى الْأَلِفِ." },
+        "e5": { "tr": "This is a modern hospital.", "note": "Indefinite maqṣūr: tanwīn on the letter before ى, in every case: مُسْتَشْفًى." }
+      }
+    },
+    "manqus": {
+      "title": "Nouns ending in -ī (al-ism al-manqūṣ)",
+      "body": "A noun ending in **ـِي** (often an active participle of a defective verb, like الْقَاضِي “the judge”) can show fatḥa, but ḍamma and kasra are too “heavy” on the yāʾ:\n\n| | Definite | Indefinite |\n|---|---|---|\n| Nom. | الْقَاضِي (implied) | قَاضٍ |\n| Acc. | الْقَاضِيَ (visible) | قَاضِيًا |\n| Gen. | الْقَاضِي (implied) | قَاضٍ |\n\nThe formula: مُقَدَّرَةٌ عَلَى الْيَاءِ لِلثِّقَلِ “implied on the yāʾ because of heaviness”. The indefinite form drops the yāʾ and takes *-in*.",
+      "examples": {
+        "e1": { "tr": "The judge ruled with justice.", "note": "الْقَاضِي: فَاعِلٌ مَرْفُوعٌ وَعَلَامَةُ رَفْعِهِ الضَّمَّةُ الْمُقَدَّرَةُ عَلَى الْيَاءِ لِلثِّقَلِ." },
+        "e2": { "tr": "I saw the judge in court.", "note": "Accusative: the fatḥa is visible, الْقَاضِيَ." },
+        "e3": { "tr": "I went to the judge.", "note": "Genitive after إِلَى: implied kasra, so the form is unchanged." },
+        "e4": { "tr": "This is a famous lawyer.", "note": "Indefinite nominative مُحَامٍ: the yāʾ drops and tanwīn *-in* appears, although the case is nominative." },
+        "e5": { "tr": "I met a lawyer.", "note": "Indefinite accusative: the yāʾ returns with *-an*, مُحَامِيًا." }
+      }
+    },
+    "positional": {
+      "title": "Positional case: clauses and indeclinables",
+      "body": "A **sentence** can fill the slot of a single word: a predicate, an adjective, a ḥāl, an object of “say”. It then has a case **position** (جُمْلَةٌ فِي مَحَلِّ…). The same applies to mabnī words such as demonstratives. A noun with the suffix ـِي “my” is a special case of implied iʿrāb: its case vowel is displaced by the kasra that the yāʾ requires (لِاشْتِغَالِ الْمَحَلِّ بِحَرَكَةِ الْمُنَاسَبَةِ).",
+      "examples": {
+        "e1": { "tr": "The student is studying.", "note": "The verbal clause يَدْرُسُ is the predicate: جُمْلَةٌ فِعْلِيَّةٌ فِي مَحَلِّ رَفْعٍ خَبَرٌ." },
+        "e2": { "tr": "I saw a man crying.", "note": "يَبْكِي describes an indefinite noun: جُمْلَةٌ فِي مَحَلِّ نَصْبٍ صِفَةٌ (its case follows رَجُلًا)." },
+        "e3": { "tr": "He came laughing.", "note": "وَهُوَ يَضْحَكُ: جُمْلَةٌ اِسْمِيَّةٌ فِي مَحَلِّ نَصْبٍ حَالٌ." },
+        "e4": { "tr": "My book is new.", "note": "كِتَابِي: مُبْتَدَأٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ مَنَعَ مِنْ ظُهُورِهَا اشْتِغَالُ الْمَحَلِّ بِحَرَكَةِ الْمُنَاسَبَةِ." },
+        "e5": { "tr": "These are students.", "note": "هٰؤُلَاءِ: اِسْمُ إِشَارَةٍ مَبْنِيٌّ عَلَى الْكَسْرِ فِي مَحَلِّ رَفْعٍ مُبْتَدَأٌ." }
+      }
+    }
+  },
+  "takeaways": [
+    "Maqṣūr nouns (-ā): all cases implied (لِلتَّعَذُّرِ); indefinite -an throughout.",
+    "Manqūṣ nouns (-ī): nominative and genitive implied (لِلثِّقَلِ), accusative visible; indefinite قَاضٍ / قَاضِيًا.",
+    "Clauses and mabnī words have a positional case (فِي مَحَلِّ رَفْعٍ / نَصْبٍ / جَرٍّ)."
+  ]
+}

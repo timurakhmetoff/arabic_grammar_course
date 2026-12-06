@@ -1,0 +1,60 @@
+{
+  "title": "The future and time expressions",
+  "summary": "Put سَـ or سَوْفَ before a present-tense verb to make it future. Negate the future with لَنْ, which changes the verb's ending to -a.",
+  "intro": "Arabic has no separate future tense. The future is the **imperfect** with a future marker in front of it, and its negative uses a special particle that triggers a different mood. This lesson also gathers the most useful words for talking about time.",
+  "sections": {
+    "sa-sawfa": {
+      "title": "sa- and sawfa",
+      "body": "- **سَـ** is written joined to the verb: سَأَكْتُبُ “I will write”;\n- **سَوْفَ** is a separate word, slightly more formal, and sometimes felt as more distant or emphatic: سَوْفَ أَكْتُبُ.\n\nThe verb keeps its normal indicative ending (*-u*).",
+      "examples": {
+        "e1": { "tr": "I will write the letter tomorrow.", "note": "سَـ + أَكْتُبُ. The prefix adds nothing else to the verb." },
+        "e2": { "tr": "We will travel in the summer.", "note": "سَوْفَ as a separate word. نُسَافِرُ is a Form III verb (B1); its prefix has ḍamma." },
+        "e3": { "tr": "Salmā will study medicine.", "note": "سَـ + تَدْرُسُ, then the subject: VSO order." },
+        "e4": { "tr": "When will you come back?", "note": "Question word + future verb." },
+        "e5": { "tr": "The train will arrive in an hour.", "note": "بَعْدَ سَاعَةٍ “after an hour” = “in an hour”. يَصِلُ comes from وَصَلَ (B2: initial-wāw verbs)." }
+      }
+    },
+    "lan": {
+      "title": "lan: “will not”",
+      "body": "To negate the future, replace سَـ / سَوْفَ with **لَنْ**. لَنْ puts the verb in the **subjunctive** mood: the final ḍamma becomes a **fatḥa**: أَذْهَبُ → لَنْ أَذْهَبَ. Verbs ending in ـَى show no change.",
+      "examples": {
+        "e1": { "tr": "I will not go to the party.", "note": "لَنْ + أَذْهَبَ: final fatḥa instead of ḍamma." },
+        "e2": { "tr": "We will never forget this day.", "note": "نَنْسَى ends in alif maqṣūra, so the subjunctive looks the same." },
+        "e3": { "tr": "You won't find anyone like him.", "note": "تَجِدَ, subjunctive. مِثْلَهُ “his like”." },
+        "e4": { "tr": "The director will not attend the meeting.", "note": "VSO after لَنْ, with the verb in the subjunctive." }
+      }
+    },
+    "time": {
+      "title": "Talking about time",
+      "body": "Many time words are nouns in the **accusative** used as adverbs. Useful patterns:\n\n- **كُلَّ** + indefinite genitive = “every”: كُلَّ يَوْمٍ;\n- **قَبْلَ / بَعْدَ** + genitive = “before / after”;\n- **مِنْ … إِلَى** = “from … to”;\n- days of the week are iḍāfas with يَوْمُ: يَوْمُ الْجُمُعَةِ “Friday”.",
+      "tables": {
+        "words": {
+          "headers": { "ar": "Word", "tl": "Transliteration", "en": "Meaning" },
+          "rows": [
+            { "en": "yesterday" },
+            { "en": "today" },
+            { "en": "tomorrow" },
+            { "en": "now" },
+            { "en": "in the morning" },
+            { "en": "in the evening" },
+            { "en": "before (+ genitive)" },
+            { "en": "after (+ genitive)" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "I work from morning till evening.", "note": "مِنَ … إِلَى with genitive nouns." },
+        "e2": { "tr": "Friday is a holiday.", "note": "Day names are iḍāfas: يَوْمُ الْجُمُعَةِ “the day of the gathering”." },
+        "e3": { "tr": "I came back yesterday, and I will travel in a week.", "note": "Past, then future, in one sentence: أَمْسِ and بَعْدَ أُسْبُوعٍ anchor each verb in time." },
+        "e4": { "tr": "I drink coffee every morning.", "note": "كُلَّ صَبَاحٍ: accusative كُلَّ + indefinite genitive noun." },
+        "e5": { "tr": "I read a little before sleeping.", "note": "قَبْلَ + the verbal noun النَّوْمِ “sleep”." }
+      }
+    }
+  },
+  "takeaways": [
+    "Future = سَـ or سَوْفَ + imperfect (indicative).",
+    "Negative future = لَنْ + subjunctive (final -a).",
+    "Time adverbs are often accusative nouns: غَدًا، صَبَاحًا، كُلَّ يَوْمٍ.",
+    "With A2 complete, you can narrate past, present and future, count, possess and negate."
+  ]
+}

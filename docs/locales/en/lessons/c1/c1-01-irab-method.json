@@ -1,0 +1,59 @@
+{
+  "title": "Full parsing (iʿrāb): the method",
+  "summary": "Iʿrāb is the traditional analysis of every word in a sentence: its type, its grammatical function, its case or mood, and the sign that shows it. This lesson teaches the vocabulary and the formula.",
+  "intro": "Arab schoolchildren and scholars analyse sentences with a fixed formula. For each word you state:\n\n1. **what it is**: verb, noun, particle;\n2. **its function**: subject, object, predicate…;\n3. **its state**: marfūʿ, manṣūb, majrūr, majzūm, or mabnī (indeclinable);\n4. **the sign** (عَلَامَةٌ) showing that state, and whether the sign is visible (ظَاهِرَةٌ) or implied (مُقَدَّرَةٌ).\n\nA typical line reads: الطَّالِبُ: فَاعِلٌ مَرْفُوعٌ وَعَلَامَةُ رَفْعِهِ الضَّمَّةُ الظَّاهِرَةُ “al-ṭālibu: subject, nominative, and the sign of its nominative is the visible ḍamma.” Learning this language lets you use Arabic grammar books written for native speakers.",
+  "sections": {
+    "terms": {
+      "title": "The key terms and the formula",
+      "body": "Nouns can be marfūʿ, manṣūb or majrūr; imperfect verbs can be marfūʿ, manṣūb or majzūm. Words whose ending changes are **muʿrab** (declinable); words whose ending never changes are **mabnī** (built, fixed).",
+      "tables": {
+        "glossary": {
+          "headers": { "ar": "Term", "tl": "Transliteration", "en": "Meaning" },
+          "rows": [
+            { "en": "nominative (nouns) / indicative (verbs)" },
+            { "en": "accusative / subjunctive" },
+            { "en": "genitive (nouns only)" },
+            { "en": "jussive (verbs only)" },
+            { "en": "declinable: ending varies with function" },
+            { "en": "indeclinable: fixed ending" },
+            { "en": "the sign of the case or mood" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "Knowledge is useful.", "note": "الْعِلْمُ: مُبْتَدَأٌ مَرْفُوعٌ وَعَلَامَةُ رَفْعِهِ الضَّمَّةُ. نَافِعٌ: خَبَرٌ مَرْفُوعٌ وَعَلَامَةُ رَفْعِهِ الضَّمَّةُ. Subject and predicate, both nominative with ḍamma." },
+        "e2": { "tr": "The student wrote the lesson.", "note": "كَتَبَ: فِعْلٌ مَاضٍ مَبْنِيٌّ عَلَى الْفَتْحِ (past verb, fixed on fatḥa). الطَّالِبُ: فَاعِلٌ مَرْفُوعٌ. الدَّرْسَ: مَفْعُولٌ بِهِ مَنْصُوبٌ وَعَلَامَةُ نَصْبِهِ الْفَتْحَةُ." },
+        "e3": { "tr": "I went to the school.", "note": "The ـتُ is a pronoun: ضَمِيرٌ مُتَّصِلٌ مَبْنِيٌّ عَلَى الضَّمِّ فِي مَحَلِّ رَفْعٍ فَاعِلٌ. إِلَى: حَرْفُ جَرٍّ. الْمَدْرَسَةِ: اِسْمٌ مَجْرُورٌ وَعَلَامَةُ جَرِّهِ الْكَسْرَةُ." },
+        "e4": { "tr": "The director did not attend.", "note": "لَمْ: حَرْفُ نَفْيٍ وَجَزْمٍ. يَحْضُرِ: فِعْلٌ مُضَارِعٌ مَجْزُومٌ وَعَلَامَةُ جَزْمِهِ السُّكُونُ, with kasra added only to avoid two sukūns meeting." },
+        "e5": { "tr": "Truthfulness is a virtue.", "note": "إِنَّ: حَرْفُ تَوْكِيدٍ وَنَصْبٍ. الصِّدْقَ: اِسْمُ إِنَّ مَنْصُوبٌ. فَضِيلَةٌ: خَبَرُ إِنَّ مَرْفُوعٌ. Note how function names change: “the noun of inna”, “the predicate of inna”." }
+      }
+    },
+    "mabni": {
+      "title": "Indeclinable words and “position”",
+      "body": "Mabnī words never change their ending: pronouns, demonstratives, relative pronouns, most particles, past verbs, imperatives, and imperfects with the feminine plural nūn. Yet they still have a function. Grammarians say such a word is **“in the position of”** (فِي مَحَلِّ) a case: هٰذَا … فِي مَحَلِّ رَفْعٍ “in the position of a nominative”.",
+      "examples": {
+        "e1": { "tr": "This is a book.", "note": "هٰذَا: اِسْمُ إِشَارَةٍ مَبْنِيٌّ عَلَى السُّكُونِ فِي مَحَلِّ رَفْعٍ مُبْتَدَأٌ. The demonstrative never changes, but it occupies the subject slot." },
+        "e2": { "tr": "He is a doctor.", "note": "هُوَ: ضَمِيرٌ مُنْفَصِلٌ مَبْنِيٌّ عَلَى الْفَتْحِ فِي مَحَلِّ رَفْعٍ مُبْتَدَأٌ." },
+        "e3": { "tr": "The one who passed came.", "note": "الَّذِي: اِسْمٌ مَوْصُولٌ مَبْنِيٌّ عَلَى السُّكُونِ فِي مَحَلِّ رَفْعٍ فَاعِلٌ. The clause نَجَحَ is its صِلَةٌ, which has no case position." },
+        "e4": { "tr": "Write the lesson.", "note": "اُكْتُبِ: فِعْلُ أَمْرٍ مَبْنِيٌّ عَلَى السُّكُونِ, with kasra to avoid two sukūns. The imperative is fixed, not jussive." },
+        "e5": { "tr": "The (female) students are studying.", "note": "يَدْرُسْنَ: فِعْلٌ مُضَارِعٌ مَبْنِيٌّ عَلَى السُّكُونِ لِاتِّصَالِهِ بِنُونِ النِّسْوَةِ: the feminine plural nūn makes the imperfect indeclinable." }
+      }
+    },
+    "substitute-signs": {
+      "title": "Substitute signs",
+      "body": "The “original” signs are ḍamma, fatḥa, kasra and sukūn. Several word classes use **substitute signs** (عَلَامَاتٌ فَرْعِيَّةٌ):\n\n| Class | Nom. | Acc. | Gen. / Jussive |\n|---|---|---|---|\n| Dual | ا | ي | ي |\n| Masc. sound plural | و | ي | ي |\n| Fem. sound plural | ضَمَّةٌ | **كَسْرَةٌ** | كَسْرَةٌ |\n| Diptote | ضَمَّةٌ | فَتْحَةٌ | **فَتْحَةٌ** |\n| Five verbs | ثُبُوتُ النُّونِ | حَذْفُ النُّونِ | حَذْفُ النُّونِ |",
+      "examples": {
+        "e1": { "tr": "The two students passed.", "note": "الطَّالِبَانِ: فَاعِلٌ مَرْفُوعٌ وَعَلَامَةُ رَفْعِهِ الْأَلِفُ لِأَنَّهُ مُثَنًّى." },
+        "e2": { "tr": "I saw the engineers.", "note": "الْمُهَنْدِسِينَ: مَفْعُولٌ بِهِ مَنْصُوبٌ وَعَلَامَةُ نَصْبِهِ الْيَاءُ لِأَنَّهُ جَمْعُ مُذَكَّرٍ سَالِمٌ." },
+        "e3": { "tr": "I thanked the (female) students.", "note": "الطَّالِبَاتِ: مَفْعُولٌ بِهِ مَنْصُوبٌ وَعَلَامَةُ نَصْبِهِ الْكَسْرَةُ نِيَابَةً عَنِ الْفَتْحَةِ لِأَنَّهُ جَمْعُ مُؤَنَّثٍ سَالِمٌ." },
+        "e4": { "tr": "I passed by Aḥmad.", "note": "أَحْمَدَ: اِسْمٌ مَجْرُورٌ وَعَلَامَةُ جَرِّهِ الْفَتْحَةُ نِيَابَةً عَنِ الْكَسْرَةِ لِأَنَّهُ مَمْنُوعٌ مِنَ الصَّرْفِ." },
+        "e5": { "tr": "The students are writing.", "note": "يَكْتُبُونَ: فِعْلٌ مُضَارِعٌ مَرْفُوعٌ وَعَلَامَةُ رَفْعِهِ ثُبُوتُ النُّونِ لِأَنَّهُ مِنَ الْأَفْعَالِ الْخَمْسَةِ. The wāw is the subject pronoun, فِي مَحَلِّ رَفْعٍ فَاعِلٌ." }
+      }
+    }
+  },
+  "takeaways": [
+    "Iʿrāb states: word type, function, case or mood, and its sign.",
+    "Muʿrab words change their ending; mabnī words are fixed and occupy a case “position” (فِي مَحَلِّ).",
+    "Substitute signs: ا / و / ي for duals and masculine plurals, kasra for the feminine plural accusative, fatḥa for the diptote genitive, nūn for the five verbs."
+  ]
+}

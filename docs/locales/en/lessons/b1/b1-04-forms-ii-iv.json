@@ -1,0 +1,56 @@
+{
+  "title": "Derived verbs: Forms II–IV",
+  "summary": "From one root, Arabic builds up to ten verb “forms”, each with a typical shade of meaning. Form II doubles the middle letter, Form III lengthens the first vowel, and Form IV adds a prefix أَ.",
+  "intro": "The basic verb (Form I) can be expanded into **derived forms** (الْأَوْزَانُ الْمَزِيدَةُ), numbered II to X by Western grammarians. Each is a fixed pattern with a typical meaning, so knowing the forms lets you understand and even predict new verbs: from عَلِمَ “know” come عَلَّمَ “teach” (II) and تَعَلَّمَ “learn” (V).\n\nAll derived forms are conjugated with the endings you already know. Two features distinguish Forms II–IV in the imperfect: the prefix vowel is **u** (يُـ, not يَـ) and the vowel before the last root letter is **i**.",
+  "sections": {
+    "form-ii": {
+      "title": "Form II: faʿʿala, doubling the middle letter",
+      "body": "Form II doubles the middle root letter (shadda). Typical meanings:\n\n- **causative / transitive**: دَرَسَ study → دَرَّسَ teach (cause to study);\n- **intensive or repeated**: كَسَرَ break → كَسَّرَ smash to pieces;\n- **making from a noun**: نَظِيفٌ clean → نَظَّفَ to clean.",
+      "tables": {
+        "overview": {
+          "headers": { "form": "Form", "past": "Past", "pres": "Present", "masdar": "Verbal noun", "sense": "Typical meaning" },
+          "rows": [
+            { "form": "II", "sense": "causative, intensive" },
+            { "form": "III", "sense": "doing with / to someone; attempt" },
+            { "form": "IV", "sense": "causative" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "The professor taught Arabic for years.", "note": "دَرَّسَ, causative of دَرَسَ “study”." },
+        "e2": { "tr": "My mother taught me cooking.", "note": "عَلَّمَ “teach”, from عَلِمَ “know”. It takes two objects: ـنِي and الطَّبْخَ." },
+        "e3": { "tr": "The workers clean the streets every morning.", "note": "Imperfect يُنَظِّفُ: prefix with u, kasra before the last root letter." },
+        "e4": { "tr": "The child smashed his toys.", "note": "Intensive كَسَّرَ: breaking into many pieces." },
+        "e5": { "tr": "We will change the plan.", "note": "غَيَّرَ / يُغَيِّرُ “change”, a very common Form II verb." }
+      }
+    },
+    "form-iii": {
+      "title": "Form III: fāʿala, lengthening the first vowel",
+      "body": "Form III inserts a long ā after the first root letter. It typically describes an action **directed at another person**, often with a sense of interaction or attempt: كَتَبَ write → كَاتَبَ correspond with; قَبِلَ accept → قَابَلَ meet. Its verbal noun is usually مُفَاعَلَةٌ, sometimes فِعَالٌ.",
+      "examples": {
+        "e1": { "tr": "My neighbour helped me move the furniture.", "note": "سَاعَدَ “help” takes the person helped as a direct object: ـنِي." },
+        "e2": { "tr": "I met the director yesterday.", "note": "قَابَلَ “meet (face to face)”." },
+        "e3": { "tr": "The children watch television.", "note": "Imperfect يُشَاهِدُ, with u in the prefix." },
+        "e4": { "tr": "We are trying to understand the problem.", "note": "حَاوَلَ / يُحَاوِلُ “try” + أَنْ + subjunctive. Its verbal noun is مُحَاوَلَةٌ “attempt”." },
+        "e5": { "tr": "My sister travelled to Tunis.", "note": "سَافَرَ “travel”; verbal noun سَفَرٌ (from Form I) or مُسَافَرَةٌ." }
+      }
+    },
+    "form-iv": {
+      "title": "Form IV: afʿala, the prefix a-",
+      "body": "Form IV adds a prefix أَـ and has a sukūn on the first root letter. Its main meaning is **causative**, like Form II: خَرَجَ go out → أَخْرَجَ take out / expel; جَلَسَ sit → أَجْلَسَ seat someone. Its hamza is a real hamza, kept in the imperative: أَخْرِجْ! The verbal noun is إِفْعَالٌ: إِرْسَالٌ, إِعْلَانٌ.",
+      "examples": {
+        "e1": { "tr": "I sent a letter to my friend.", "note": "أَرْسَلَ “send”, verbal noun إِرْسَالٌ." },
+        "e2": { "tr": "The teacher sent the student out of the class.", "note": "أَخْرَجَ “make go out”, causative of خَرَجَ." },
+        "e3": { "tr": "We completed the work on time.", "note": "أَكْمَلَ “complete”, related to كَامِلٌ “complete (adj.)”." },
+        "e4": { "tr": "The government will announce the results tomorrow.", "note": "Imperfect تُعْلِنُ: the prefix أَ disappears and the person prefix takes u." },
+        "e5": { "tr": "Bring your passport with you.", "note": "Imperative أَحْضِرْ: Form IV imperatives begin with أَ." }
+      }
+    }
+  },
+  "takeaways": [
+    "Form II فَعَّلَ / يُفَعِّلُ: causative, intensive. Verbal noun تَفْعِيلٌ.",
+    "Form III فَاعَلَ / يُفَاعِلُ: action directed at someone. Verbal noun مُفَاعَلَةٌ.",
+    "Form IV أَفْعَلَ / يُفْعِلُ: causative. Verbal noun إِفْعَالٌ.",
+    "Imperfect of II–IV: prefix with u, kasra before the last root letter."
+  ]
+}

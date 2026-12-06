@@ -1,0 +1,63 @@
+{
+  "title": "Broken plurals and non-human agreement",
+  "summary": "Most nouns form their plural by changing their internal vowel pattern, like English man → men. The root stays the same; the pattern changes.",
+  "intro": "The **broken plural** (جَمْعُ التَّكْسِيرِ, “plural of breaking”) rebuilds the word around the same root in a new pattern: كِتَابٌ → كُتُبٌ, بَيْتٌ → بُيُوتٌ. It is the most common way to form plurals in Arabic, and it applies to people and things alike.\n\nThere are some thirty patterns, and you usually cannot predict which one a noun takes, so **learn each noun with its plural**, as dictionaries give them. The good news is that a dozen patterns cover the vast majority of words.",
+  "sections": {
+    "patterns": {
+      "title": "The common patterns",
+      "body": "Here are the patterns you will meet most often, using the template root ف ع ل:",
+      "tables": {
+        "pats": {
+          "headers": { "pat": "Pattern", "sg": "Singular", "pl": "Plural", "en": "Meaning" },
+          "rows": [
+            { "en": "pen" },
+            { "en": "house" },
+            { "en": "man" },
+            { "en": "book" },
+            { "en": "room" },
+            { "en": "student" },
+            { "en": "minister" },
+            { "en": "school" },
+            { "en": "question" }
+          ]
+        }
+      },
+      "after": "> Patterns such as **فُعَلَاءُ** and **مَفَاعِلُ** are **diptotes**: they take no tanwīn (مَدَارِسُ, not مَدَارِسٌ). Their full behaviour is a B1 topic; for now just copy the endings from the examples.",
+      "examples": {
+        "e1": { "tr": "There are many schools in the city.", "note": "مَدَارِسُ (pattern مَفَاعِلُ, plural of مَدْرَسَةٌ): no tanwīn although indefinite. Its adjective is feminine singular." },
+        "e2": { "tr": "I bought coloured pens.", "note": "أَقْلَامٌ (أَفْعَالٌ) takes normal tanwīn; here accusative *-an*." },
+        "e3": { "tr": "The houses here are old.", "note": "بُيُوتٌ (فُعُولٌ), a very common pattern for one-syllable nouns." },
+        "e4": { "tr": "We studied difficult lessons.", "note": "دُرُوسٌ, also فُعُولٌ, plural of دَرْسٌ." },
+        "e5": { "tr": "The rooms have big windows.", "note": "غُرَفٌ (فُعَلٌ) and نَوَافِذُ (a diptote pattern, plural of نَافِذَةٌ)." }
+      }
+    },
+    "human": {
+      "title": "Human plurals take plural agreement",
+      "body": "A broken plural that refers to **people** takes plural adjectives, plural verbs and plural pronouns. A common simplification: masculine plural adjectives with ـُونَ are used even when the noun has a broken plural. Some adjectives have broken plurals of their own (جَدِيدٌ → جُدُدٌ).",
+      "examples": {
+        "e1": { "tr": "The men are in the mosque.", "note": "رِجَالٌ (فِعَالٌ), plural of رَجُلٌ." },
+        "e2": { "tr": "The ministers are busy.", "note": "وُزَرَاءُ (فُعَلَاءُ, diptote) with a sound masculine plural adjective." },
+        "e3": { "tr": "These are my friends.", "note": "أَصْدِقَاءُ + ـِي = أَصْدِقَائِي; the hamza moves onto a yāʾ seat before the kasra-like ī." },
+        "e4": { "tr": "The new students are from Egypt.", "note": "Both noun and adjective have broken plurals: طُلَّابٌ, جُدُدٌ." },
+        "e5": { "tr": "The boys are playing in the street.", "note": "أَوْلَادٌ (plural of وَلَدٌ) with a plural verb, since the subject comes first." }
+      }
+    },
+    "non-human": {
+      "title": "Non-human plurals take feminine singular agreement",
+      "body": "A plural for **things, animals or ideas**, whether broken or sound, is treated as **feminine singular**: adjective with ة, verb with تَـ / ـَتْ, pronoun هِيَ, demonstrative هٰذِهِ. This is one of the most important agreement rules in the language.",
+      "examples": {
+        "e1": { "tr": "The new books are on the shelf.", "note": "كُتُبٌ → feminine singular adjective الْجَدِيدَةُ." },
+        "e2": { "tr": "These houses are beautiful.", "note": "هٰذِهِ (not هٰؤُلَاءِ) and جَمِيلَةٌ for a plural of things." },
+        "e3": { "tr": "The questions are easy.", "note": "أَسْئِلَةٌ (أَفْعِلَةٌ) → سَهْلَةٌ." },
+        "e4": { "tr": "Prices are high.", "note": "أَسْعَارٌ, plural of سِعْرٌ, with a feminine singular predicate." },
+        "e5": { "tr": "The offices open at eight.", "note": "مَكَاتِبُ (diptote) with the feminine singular verb تَفْتَحُ, even though the subject comes first." }
+      }
+    }
+  },
+  "takeaways": [
+    "Broken plurals change the vowel pattern around the root: learn each plural with its noun.",
+    "Frequent patterns: أَفْعَالٌ، فُعُولٌ، فِعَالٌ، فُعُلٌ، فُعَّالٌ، فُعَلَاءُ، مَفَاعِلُ.",
+    "Human plurals take plural agreement.",
+    "Non-human plurals take feminine singular agreement."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Comparatives and superlatives",
+  "summary": "The pattern أَفْعَلُ makes both the comparative (“bigger than”, with مِنْ) and the superlative (“the biggest”, with an iḍāfa or the article).",
+  "intro": "Arabic has one pattern, **أَفْعَلُ** (اِسْمُ التَّفْضِيلِ, “noun of preference”), for both “-er” and “-est”. The construction around it decides which one is meant. Formed from a simple adjective's root: كَبِيرٌ → أَكْبَرُ. It is a diptote, so it never takes tanwīn.",
+  "sections": {
+    "comparative": {
+      "title": "Comparative: afʿal + min",
+      "body": "**أَفْعَلُ + مِنْ** = “more … than”. In this use it **does not change** for gender or number: هِيَ أَكْبَرُ مِنِّي, هُمْ أَكْبَرُ مِنِّي.\n\nSpecial shapes: roots with a doubled letter give أَفَلُّ (أَقَلُّ “less”, أَجَدُّ “newer”); final-weak roots give أَفْعَى (أَغْلَى “more expensive”, أَعْلَى “higher”).",
+      "tables": {
+        "forms": {
+          "headers": { "adj": "Adjective", "comp": "Comparative", "en": "Meaning" },
+          "rows": [
+            { "en": "big → bigger" },
+            { "en": "small → smaller" },
+            { "en": "beautiful → more beautiful" },
+            { "en": "good → better" },
+            { "en": "new → newer" },
+            { "en": "few → fewer, less" },
+            { "en": "expensive → more expensive" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "My brother is older than me.", "note": "أَكْبَرُ “bigger” also means “older”. مِنْ + ـِي = مِنِّي." },
+        "e2": { "tr": "Cairo is bigger than Damascus.", "note": "The subject is feminine, but the comparative stays أَكْبَرُ." },
+        "e3": { "tr": "This book is better than that one.", "note": "أَحْسَنُ from حَسَنٌ “good”." },
+        "e4": { "tr": "The sea is more beautiful than the desert.", "note": "مِنْ becomes مِنَ before the article." },
+        "e5": { "tr": "Prices here are higher than in my country.", "note": "أَغْلَى: a final-weak comparative ending in ـَى." }
+      }
+    },
+    "superlative": {
+      "title": "Superlative: the biggest",
+      "body": "Three ways to say “the most…”:\n\n1. **أَفْعَلُ + indefinite singular** (iḍāfa): أَطْوَلُ نَهْرٍ “the longest river”;\n2. **أَفْعَلُ + definite plural** (iḍāfa): أَذْكَى الطَّالِبَاتِ “the cleverest of the students”;\n3. **with the article**, as an adjective after a noun: الْحَلُّ الْأَفْضَلُ “the best solution”. Here it agrees with the noun, and has a feminine form فُعْلَى: الْكُبْرَى, الصُّغْرَى.",
+      "examples": {
+        "e1": { "tr": "He is the tallest student in the class.", "note": "أَطْوَلُ + indefinite singular طَالِبٍ in an iḍāfa." },
+        "e2": { "tr": "The Nile is the longest river in the world.", "note": "Same structure: أَطْوَلُ نَهْرٍ." },
+        "e3": { "tr": "She is the cleverest of the (female) students.", "note": "أَذْكَى + definite plural. The comparative itself does not change for a feminine subject." },
+        "e4": { "tr": "This is the best solution.", "note": "With the article, after the noun: الْحَلُّ الْأَفْضَلُ." },
+        "e5": { "tr": "He won the grand prize.", "note": "Feminine superlative الْكُبْرَى (from أَكْبَرُ) agreeing with الْجَائِزَةِ." }
+      }
+    },
+    "akthar": {
+      "title": "“More …” with أَكْثَرُ / أَشَدُّ + noun",
+      "body": "Many adjectives, especially participles, colours and long words, cannot take the أَفْعَلُ pattern. Instead, use **أَكْثَرُ** “more” or **أَشَدُّ** “stronger” followed by the corresponding **noun in the accusative** (a *tamyīz*, B2): أَكْثَرُ صُعُوبَةً “more difficult (lit. more in difficulty)”.",
+      "examples": {
+        "e1": { "tr": "This question is more difficult.", "note": "أَكْثَرُ + accusative maṣdar صُعُوبَةً." },
+        "e2": { "tr": "Life in the countryside is more relaxing.", "note": "أَكْثَرُ رَاحَةً “more in rest”." },
+        "e3": { "tr": "She is more intelligent than her sister.", "note": "أَشَدُّ ذَكَاءً + مِنْ: more intense in intelligence." },
+        "e4": { "tr": "The road became more crowded.", "note": "After أَصْبَحَ the comparative is accusative (أَكْثَرَ), followed by the noun اِزْدِحَامٌ." }
+      }
+    }
+  },
+  "takeaways": [
+    "أَفْعَلُ + مِنْ = more … than; invariable in this use.",
+    "Superlative: أَفْعَلُ + indefinite singular or definite plural, or الْأَفْعَلُ after a noun (feminine فُعْلَى).",
+    "For other adjectives: أَكْثَرُ / أَشَدُّ + accusative noun."
+  ]
+}

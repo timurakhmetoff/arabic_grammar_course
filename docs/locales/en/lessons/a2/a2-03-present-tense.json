@@ -1,0 +1,65 @@
+{
+  "title": "The present tense (imperfect)",
+  "summary": "The imperfect (al-muḍāriʿ) marks the subject with a prefix, and sometimes a suffix as well, around a stem. It covers the English present simple and present continuous, and often the near future.",
+  "intro": "Where the perfect adds only suffixes, the imperfect wraps the stem: a **prefix** (أَ تَ يَ نَ) shows the person, and a **suffix** shows gender and number where needed. The basic form ends in ḍamma (*-u*): this is the **indicative** mood (الْمَرْفُوعُ). Other moods, which change that ending, come at B1.",
+  "sections": {
+    "affixes": {
+      "title": "Prefixes and suffixes",
+      "body": "Learn the table as four prefixes plus a few endings:\n\n- أَـ = I, نَـ = we, يَـ = he / they, تَـ = you, and also “she”;\n- ـِينَ for “you (f.)”, ـُونَ for masculine plurals, ـْنَ for feminine plurals, ـَانِ for duals.\n\nNote that **تَكْتُبُ** means both “you (m.) write” and “she writes”; context decides.",
+      "tables": {
+        "conj": {
+          "headers": { "pron": "Pronoun", "verb": "Verb", "tl": "Transliteration", "en": "Meaning" },
+          "rows": [
+            { "en": "I write" },
+            { "en": "you (m.) write" },
+            { "en": "you (f.) write" },
+            { "en": "he writes" },
+            { "en": "she writes" },
+            { "en": "we write" },
+            { "en": "you (m. pl.) write" },
+            { "en": "you (f. pl.) write" },
+            { "en": "they (m.) write" },
+            { "en": "they (f.) write" },
+            { "en": "you two write" },
+            { "en": "they two write" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "I am writing a letter now.", "note": "أَـ = “I”, final ḍamma = indicative. Before the article, the tanwīn of رِسَالَةً takes a helping kasra: *risālatani l-ʾāna*." },
+        "e2": { "tr": "What will you (f.) have to drink?", "note": "تَـ … ـِينَ = “you, f.”. مَاذَا is used because a verb follows." },
+        "e3": { "tr": "We live in an old house.", "note": "نَـ = “we”." },
+        "e4": { "tr": "They play football.", "note": "يَـ … ـُونَ = “they, m.”. كُرَةُ الْقَدَمِ “ball of the foot” is an iḍāfa." },
+        "e5": { "tr": "The girls are studying in the library.", "note": "يَـ … ـْنَ = “they, f.”, with full agreement because the subject comes first." }
+      }
+    },
+    "stem-vowel": {
+      "title": "The stem vowel: u, i or a",
+      "body": "In the imperfect the middle root letter carries one of three vowels: يَكْتُبُ (u), يَجْلِسُ (i), يَفْتَحُ (a). This vowel cannot be fully predicted, so dictionaries give it with each verb (e.g. *kataba u*). Useful tendencies:\n\n- faʿila verbs (past with i) usually have **a**: فَهِمَ → يَفْهَمُ;\n- verbs whose 2nd or 3rd root letter is a throat letter (ء ح خ ع غ ه) often have **a**: فَتَحَ → يَفْتَحُ;\n- faʿula verbs always have **u**: كَبُرَ → يَكْبُرُ.",
+      "examples": {
+        "e1": { "tr": "I leave the house in the morning.", "note": "خَرَجَ / يَخْرُجُ: stem vowel u. صَبَاحًا is an accusative of time, “in the morning”." },
+        "e2": { "tr": "My father always sits here.", "note": "جَلَسَ / يَجْلِسُ: stem vowel i." },
+        "e3": { "tr": "The library opens at nine.", "note": "فَتَحَ / يَفْتَحُ: stem vowel a (ح is a throat letter). The library is feminine, so تَـ." },
+        "e4": { "tr": "Do you know this man?", "note": "عَرَفَ / يَعْرِفُ: stem vowel i." },
+        "e5": { "tr": "We understand Arabic a little.", "note": "فَهِمَ / يَفْهَمُ: a faʿila verb with a in the imperfect." }
+      }
+    },
+    "uses": {
+      "title": "What the imperfect expresses",
+      "body": "The indicative imperfect is a general non-past. Depending on context it translates as:\n\n- a **habit** or repeated action: “I drink coffee every day”;\n- an action **in progress**: “I am reading”;\n- a **general truth**: “the sun rises in the east”;\n- a **planned near future**, especially with a time word: “we return tomorrow”.",
+      "examples": {
+        "e1": { "tr": "I drink coffee every day.", "note": "Habit: كُلَّ يَوْمٍ “every day” is an adverbial accusative." },
+        "e2": { "tr": "What are you doing now? I'm reading.", "note": "Progress: the same form serves where English uses “-ing”." },
+        "e3": { "tr": "My brother works in a bank.", "note": "A general, ongoing situation." },
+        "e4": { "tr": "The sun rises in the east.", "note": "A general truth. الشَّمْسُ is feminine, so the verb takes تَـ." },
+        "e5": { "tr": "We are going back tomorrow, God willing.", "note": "Near future with غَدًا. إِنْ شَاءَ اللّٰهُ is said whenever speaking of the future." }
+      }
+    }
+  },
+  "takeaways": [
+    "Imperfect = prefix (أَ تَ يَ نَ) + stem + (suffix) + indicative ending.",
+    "تَـ is both “you (m.)” and “she”.",
+    "The stem vowel (u / i / a) must be learned with each verb.",
+    "The imperfect covers habits, ongoing actions, general truths and the near future."
+  ]
+}

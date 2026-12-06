@@ -1,0 +1,44 @@
+{
+  "title": "Exclamation, praise and blame",
+  "summary": "Arabic has two fixed exclamatory patterns, مَا أَفْعَلَهُ! and أَفْعِلْ بِهِ!, and two verbs of praise and blame, نِعْمَ and بِئْسَ. All of them are frozen forms with their own grammar.",
+  "intro": "**Exclamation** (التَّعَجُّبُ) and **praise and blame** (الْمَدْحُ وَالذَّمُّ) use forms that look like verbs but do not conjugate. Their grammar is a classic topic of iʿrāb, and they remain productive in modern Arabic: مَا أَجْمَلَ…! is the everyday “How beautiful…!”.",
+  "sections": {
+    "ma-afala": {
+      "title": "mā afʿala: “How … !”",
+      "body": "مَا + **أَفْعَلَ** (with fatḥa) + noun in the **accusative** (or a pronoun suffix). It is built from verbs expressing a quality, like the comparative. Grammarians parse مَا as “a great thing” (subject), أَفْعَلَ as a past verb, and the following noun as its object: “What has made the sky beautiful!”. For qualities that cannot use the pattern, insert أَشَدَّ / أَكْثَرَ + maṣdar, or an أَنْ-clause.",
+      "examples": {
+        "e1": { "tr": "How beautiful the sky is!", "note": "مَا: نَكِرَةٌ تَامَّةٌ بِمَعْنَى شَيْءٌ عَظِيمٌ فِي مَحَلِّ رَفْعٍ مُبْتَدَأٌ. أَجْمَلَ: فِعْلٌ مَاضٍ جَامِدٌ. السَّمَاءَ: مَفْعُولٌ بِهِ مَنْصُوبٌ." },
+        "e2": { "tr": "How delicious this food is!", "note": "After أَطْيَبَ the demonstrative is accusative by position; the noun الطَّعَامَ shows it." },
+        "e3": { "tr": "How generous you are!", "note": "The object can be a pronoun suffix: أَكْرَمَ + ـكَ." },
+        "e4": { "tr": "How bitter the cold is tonight!", "note": "أَشَدَّ “how intense”, from a doubled root, + accusative الْبَرْدَ." },
+        "e5": { "tr": "How fine it is for a person to be truthful!", "note": "An أَنْ-clause as object of the exclamation." }
+      }
+    },
+    "afil-bihi": {
+      "title": "afʿil bihi: the second pattern",
+      "body": "A more literary pattern: **أَفْعِلْ** (imperative in form) + بِـ + noun. The noun after بِـ is grammatically the subject, in a genitive form. The meaning is the same as مَا أَفْعَلَهُ, with a more elevated tone.",
+      "examples": {
+        "e1": { "tr": "How beautiful the sky is!", "note": "The same meaning as مَا أَجْمَلَ السَّمَاءَ, in a literary register." },
+        "e2": { "tr": "What a generous friend he is!", "note": "أَكْرِمْ بِهِ + a tamyīz صَدِيقًا specifying in what respect." },
+        "e3": { "tr": "How well they will hear and see! (Qurʾān 19:38)", "note": "Two exclamations in a row; the second omits بِهِمْ, understood from the first." },
+        "e4": { "tr": "How excellent truthfulness is!", "note": "أَحْسِنْ بِـ: frozen, never conjugated for gender or number." }
+      }
+    },
+    "nima-bisa": {
+      "title": "niʿma and biʾsa: praise and blame",
+      "body": "**نِعْمَ** “how good is…!” and **بِئْسَ** “how bad is…!” are frozen past verbs. The typical structure:\n\n**نِعْمَ + subject (with the article) + specified noun** (الْمَخْصُوصُ بِالْمَدْحِ), both nominative: نِعْمَ الصَّدِيقُ الْكِتَابُ “What a fine friend a book is!”.\n\nThey may take a feminine ـَتْ. Related: **حَبَّذَا** “how lovely is…!” and لَا حَبَّذَا “how hateful is…!”.",
+      "examples": {
+        "e1": { "tr": "What a good companion a book is!", "note": "نِعْمَ: فِعْلٌ مَاضٍ جَامِدٌ لِإِنْشَاءِ الْمَدْحِ. الصَّدِيقُ: فَاعِلٌ. الْكِتَابُ: الْمَخْصُوصُ بِالْمَدْحِ." },
+        "e2": { "tr": "What an evil trait lying is!", "note": "بِئْسَ for blame, with the same structure." },
+        "e3": { "tr": "What an excellent mother Fāṭima is!", "note": "Optional feminine نِعْمَتْ, with kasra before the article." },
+        "e4": { "tr": "How lovely knowledge is!", "note": "حَبَّذَا = حَبَّ + ذَا, frozen: “dear is this…”." },
+        "e5": { "tr": "How detestable laziness is!", "note": "Negated لَا حَبَّذَا for blame." }
+      }
+    }
+  },
+  "takeaways": [
+    "مَا أَفْعَلَ + accusative = How … !; أَفْعِلْ بِـ + noun is the literary equivalent.",
+    "For other qualities: مَا أَشَدَّ / أَكْثَرَ + maṣdar.",
+    "نِعْمَ (praise), بِئْسَ (blame) + definite subject + the specified noun; حَبَّذَا / لَا حَبَّذَا."
+  ]
+}

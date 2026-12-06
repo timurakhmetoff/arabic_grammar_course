@@ -1,0 +1,56 @@
+{
+  "title": "Diptotes (partly declinable nouns)",
+  "summary": "Some nouns never take tanwīn and use fatḥa for the genitive: “two-case” nouns. With the article or as the first term of an iḍāfa, they behave normally again.",
+  "intro": "Most nouns are **triptotes**: three case endings, with tanwīn when indefinite. A significant group, called **diptotes** (الْمَمْنُوعُ مِنَ الصَّرْفِ, “barred from full declension”), have only two endings when indefinite:\n\n| | Triptote | Diptote |\n|---|---|---|\n| Nominative | كِتَابٌ | مَدَارِسُ |\n| Accusative | كِتَابًا | مَدَارِسَ |\n| Genitive | كِتَابٍ | مَدَارِسَ |\n\nThat is: **no tanwīn**, and **fatḥa for the genitive**. You have met many already: أَحْمَدُ, فَاطِمَةُ, مِصْرُ, بَغْدَادَ, أَصْدِقَاءُ.",
+  "sections": {
+    "names": {
+      "title": "Proper names",
+      "body": "Many names are diptotes:\n\n- **feminine names**, whether or not they end in ة: زَيْنَبُ, فَاطِمَةُ, مَرْيَمُ;\n- masculine names on the patterns أَفْعَلُ and فُعَلُ: أَحْمَدُ, عُمَرُ; names in ـَانُ: عُثْمَانُ;\n- **foreign names** and most city and country names: بَارِيسُ, لَنْدَنُ, مَكَّةُ.\n\nNames like مُحَمَّدٌ, عَلِيٌّ, سَمِيرٌ, زَيْدٌ are ordinary triptotes.",
+      "examples": {
+        "e1": { "tr": "I went to the market with Zaynab.", "note": "Feminine name after مَعَ: genitive with fatḥa, زَيْنَبَ." },
+        "e2": { "tr": "This is a letter from Fāṭima.", "note": "فَاطِمَةَ: genitive fatḥa, no tanwīn." },
+        "e3": { "tr": "I spoke with ʿUmar and Aḥmad.", "note": "عُمَرَ (فُعَلُ) and أَحْمَدَ (أَفْعَلُ) both take fatḥa in the genitive." },
+        "e4": { "tr": "I visited Paris and London.", "note": "Foreign place names are diptotes: accusative بَارِيسَ, لَنْدَنَ (identical to the genitive)." },
+        "e5": { "tr": "We travelled to Mecca.", "note": "مَكَّةَ after إِلَى: a feminine place name, so diptote." }
+      }
+    },
+    "patterns": {
+      "title": "Diptote patterns",
+      "body": "Five groups of common words are diptotes:",
+      "tables": {
+        "types": {
+          "headers": { "type": "Group", "ex": "Examples" },
+          "rows": [
+            { "type": "Adjectives on أَفْعَلُ (colours, comparatives)" },
+            { "type": "Feminine adjectives and nouns in ـَاءُ" },
+            { "type": "Adjectives in ـَانُ (with feminine ـَى)" },
+            { "type": "Plurals on فُعَلَاءُ, أَفْعِلَاءُ" },
+            { "type": "Plurals with two syllables after the alif: مَفَاعِلُ, مَفَاعِيلُ" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "I studied at many schools.", "note": "مَدَارِسَ (pattern مَفَاعِلُ) after فِي: fatḥa, no tanwīn. Its adjective is an ordinary triptote: كَثِيرَةٍ." },
+        "e2": { "tr": "I have friends everywhere.", "note": "أَصْدِقَاءُ (أَفْعِلَاءُ): no tanwīn although indefinite." },
+        "e3": { "tr": "He has a blue car.", "note": "زَرْقَاءُ, feminine of أَزْرَقُ: no tanwīn." },
+        "e4": { "tr": "I am very thirsty.", "note": "عَطْشَانُ (ـَانُ adjective): no tanwīn." },
+        "e5": { "tr": "We passed through narrow streets.", "note": "شَوَارِعَ (مَفَاعِلُ, plural of شَارِعٌ) after بِـ: fatḥa for the genitive." }
+      }
+    },
+    "full-endings": {
+      "title": "When diptotes regain full endings",
+      "body": "A diptote behaves like an ordinary noun, taking kasra in the genitive, when it:\n\n- has the **article**: فِي الْمَدَارِسِ;\n- is the **first term of an iḍāfa**: فِي مَسَاجِدِ الْقَاهِرَةِ.\n\nIt still never takes tanwīn, because in both cases it is definite or construct.",
+      "examples": {
+        "e1": { "tr": "I studied at state schools.", "note": "With the article: الْمَدَارِسِ takes a normal genitive kasra." },
+        "e2": { "tr": "We prayed in the mosques of Cairo.", "note": "As the first term of an iḍāfa: مَسَاجِدِ with kasra." },
+        "e3": { "tr": "I lived in the biggest city in the country.", "note": "أَكْبَرِ is a diptote but here the first term of an iḍāfa, so kasra." },
+        "e4": { "tr": "We sat in the public gardens.", "note": "الْحَدَائِقِ (plural of حَدِيقَةٌ) with the article: kasra." }
+      }
+    }
+  },
+  "takeaways": [
+    "Diptotes: no tanwīn, and fatḥa for the genitive.",
+    "Common diptotes: feminine and foreign names, أَفْعَلُ adjectives, ـَاءُ and ـَانُ words, plurals like مَفَاعِلُ and فُعَلَاءُ.",
+    "With the article or as the first term of an iḍāfa, they take kasra in the genitive."
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "levels": {
+    "a1": {
+      "name": "Beginner",
+      "title": "Foundations: script, sounds and the nominal sentence",
+      "description": "Read and write the alphabet with full vowelling, then build your first sentences: \"this is…\", \"the house is big\", \"I have…\", and simple questions."
+    },
+    "a2": {
+      "name": "Elementary",
+      "title": "Verbs, the root system and the noun phrase",
+      "description": "Conjugate verbs in the past and present, form plurals and possessive phrases, negate sentences, count to ten and start using the case endings with confidence."
+    },
+    "b1": {
+      "name": "Intermediate",
+      "title": "Moods, derived forms and complex sentences",
+      "description": "Master the subjunctive, jussive and imperative, the derived verb forms II–X, verbal nouns and participles, and sentences built with kāna, inna and relative clauses."
+    },
+    "b2": {
+      "name": "Upper intermediate",
+      "title": "Weak verbs and sentence-level syntax",
+      "description": "Handle every class of weak and irregular verb, the passive, the circumstantial ḥāl, specification, the adverbial accusatives, conditions, exception and connected discourse."
+    },
+    "c1": {
+      "name": "Advanced",
+      "title": "Classical syntax and full parsing (iʿrāb)",
+      "description": "Parse any sentence the way Arab grammarians do, including implied and positional case, and master exclamation, the vocative, emphasis, the rare verb forms and complex conditional particles."
+    },
+    "c2": {
+      "name": "Mastery",
+      "title": "Rhetoric (balāgha) and classical texts",
+      "description": "Study how meaning is shaped: word order and restriction, ellipsis, rhetorical questions, simile, metaphor and metonymy, and the ornaments of badīʿ, applied to classical prose and poetry."
+    }
+  },
+  "lessons": {
+    "a1-01-alphabet": { "title": "The alphabet and letter joining", "summary": "28 letters written right to left, the four letter shapes, the six non-connecting letters, and letters told apart only by dots." },
+    "a1-02-short-vowels": { "title": "Short vowels, sukūn and shadda", "summary": "The three vowel signs fatḥa, kasra and ḍamma; sukūn for 'no vowel'; shadda for doubled consonants." },
+    "a1-03-long-vowels-hamza": { "title": "Long vowels, diphthongs, hamza and madda", "summary": "Reading ā, ī, ū, the diphthongs aw and ay, the glottal stop hamza on its seats, and the madda sign." },
+    "a1-04-word-endings": { "title": "Word endings: tanwīn, tāʾ marbūṭa, alif maqṣūra", "summary": "The -un/-an/-in endings that mark indefinite nouns, the feminine ending -a, and final ā written with a dotless yāʾ." },
+    "a1-05-definite-article": { "title": "The definite article: sun and moon letters", "summary": "How al- means 'the', when its l is pronounced or assimilated, and why its alif goes silent after a vowel." },
+    "a1-06-gender": { "title": "Masculine and feminine nouns", "summary": "Recognising feminine nouns by their ending, and the important feminine nouns that carry no ending at all." },
+    "a1-07-pronouns": { "title": "Personal pronouns", "summary": "The twelve independent pronouns (I, you, he, she, we, they, and the dual), and how 'it' is expressed." },
+    "a1-08-nominal-sentence": { "title": "The nominal sentence: 'is' without a verb", "summary": "Subject plus predicate with no verb 'to be'; telling a sentence from a phrase; the pronoun of separation." },
+    "a1-09-demonstratives": { "title": "This and that: demonstratives", "summary": "hādhā, hādhihi, dhālika, tilka and their dual and plural forms, and the difference between 'this is a book' and 'this book'." },
+    "a1-10-adjectives": { "title": "Nouns with adjectives: agreement", "summary": "Adjectives follow the noun and match it in gender, number, definiteness and case." },
+    "a1-11-possessive-suffixes": { "title": "Possessive suffixes: my, your, his…", "summary": "Attaching pronoun endings to nouns, the change of tāʾ marbūṭa to t, and -hu becoming -hi." },
+    "a1-12-prepositions": { "title": "Prepositions, location and 'there is'", "summary": "The core prepositions and place words, the genitive after them, and sentences that start with the predicate." },
+    "a1-13-questions": { "title": "Asking questions", "summary": "Yes/no questions with hal and a-, and the question words who, what, where, when, how, how many, why and which." },
+    "a1-14-to-have": { "title": "Expressing 'to have'", "summary": "Arabic has no verb 'to have': it uses ʿinda, li- and maʿa, each with its own nuance." },
+
+    "a2-01-roots-patterns": { "title": "Roots and patterns", "summary": "How three-consonant roots combine with vowel patterns to build families of related words, and how to look words up." },
+    "a2-02-past-tense": { "title": "The past tense (perfect)", "summary": "Full conjugation of sound Form I verbs in the past, with all persons, genders and numbers." },
+    "a2-03-present-tense": { "title": "The present tense (imperfect)", "summary": "Prefixes and suffixes of the imperfect, the vowel of the stem, and the indicative ending -u." },
+    "a2-04-verbal-sentence": { "title": "The verbal sentence and agreement", "summary": "Verb-first and subject-first word order, and why a verb before its subject stays singular." },
+    "a2-05-negation": { "title": "Negation: lā, mā and laysa", "summary": "Negating present and past verbs and nominal sentences; laysa and its predicate in the accusative." },
+    "a2-06-idafa": { "title": "The iḍāfa (possessive construct)", "summary": "Noun + noun chains like 'the door of the house': definiteness, case and adjectives in an iḍāfa." },
+    "a2-07-dual-sound-plurals": { "title": "The dual and the sound plurals", "summary": "-āni/-ayni, -ūna/-īna and -āt endings, and how they change with case and in an iḍāfa." },
+    "a2-08-broken-plurals": { "title": "Broken plurals and non-human agreement", "summary": "The common internal plural patterns, and the rule that non-human plurals take feminine singular agreement." },
+    "a2-09-case-system": { "title": "The case system in practice", "summary": "Nominative, accusative and genitive: what triggers each case and how the endings appear on different noun types." },
+    "a2-10-numbers-1-10": { "title": "Numbers 1–10 and counting", "summary": "Cardinal numbers, the reverse gender agreement of 3–10, and the plural genitive after them." },
+    "a2-11-object-pronouns": { "title": "Object pronouns and suffixes on verbs", "summary": "Attaching pronouns to verbs and prepositions, and the special -nī for 'me'." },
+    "a2-12-nisba": { "title": "Nisba adjectives", "summary": "The -iyy ending for nationality and relation: miṣriyy, ʿarabiyy, and their feminine and plural forms." },
+    "a2-13-future-time": { "title": "The future and time expressions", "summary": "sa- and sawfa, lan for the negative future, and expressions of time, days and parts of the day." },
+
+    "b1-01-subjunctive": { "title": "The subjunctive mood", "summary": "an, lan, li-, kay and ḥattā, and the -a ending; the loss of the nūn in the five verbs." },
+    "b1-02-jussive": { "title": "The jussive mood", "summary": "lam for the past negative, the prohibitive lā, the lām of command, and the sukūn ending." },
+    "b1-03-imperative": { "title": "The imperative", "summary": "Forming commands from the jussive, the helping vowel, and negative commands." },
+    "b1-04-forms-ii-iv": { "title": "Derived verbs: Forms II–IV", "summary": "faʿʿala, fāʿala and afʿala: shapes, meanings (causative, reciprocal) and conjugation." },
+    "b1-05-forms-v-vi": { "title": "Derived verbs: Forms V–VI", "summary": "tafaʿʿala and tafāʿala: reflexive and reciprocal meanings." },
+    "b1-06-forms-vii-viii-x": { "title": "Derived verbs: Forms VII, VIII and X", "summary": "infaʿala, iftaʿala and istafʿala, including the assimilation of the infixed t." },
+    "b1-07-verbal-nouns": { "title": "Verbal nouns (maṣdar)", "summary": "Predictable maṣdars for Forms II–X, common Form I patterns, and the maṣdar in sentences." },
+    "b1-08-participles": { "title": "Active and passive participles", "summary": "fāʿil and mafʿūl, and their derived-form equivalents with mu-; participles as adjectives and nouns." },
+    "b1-09-kana-sisters": { "title": "Kāna and her sisters", "summary": "'Was', 'became', 'remained', 'is no longer': verbs that put their predicate in the accusative." },
+    "b1-10-inna-sisters": { "title": "Inna and her sisters", "summary": "inna, anna, lākinna, laʿalla, ka-anna, layta: particles that put their subject in the accusative." },
+    "b1-11-relative-clauses": { "title": "Relative clauses", "summary": "alladhī and its forms, the returning pronoun, indefinite relative clauses, and man / mā." },
+    "b1-12-comparatives": { "title": "Comparatives and superlatives", "summary": "The afʿal pattern, comparison with min, superlatives with iḍāfa and the article." },
+    "b1-13-numbers-11-up": { "title": "Numbers 11 and above, ordinals", "summary": "Compound numbers, tens, hundreds and thousands, the accusative singular after 11–99, and ordinal numbers." },
+    "b1-14-diptotes": { "title": "Diptotes (partly declinable nouns)", "summary": "Which nouns take no tanwīn and use -a for the genitive, and when they regain full endings." },
+
+    "b2-01-hamzated-verbs": { "title": "Hamzated verbs", "summary": "Verbs with hamza as a root letter, the seat of the hamza, and irregular imperatives like khudh and kul." },
+    "b2-02-assimilated-verbs": { "title": "Assimilated verbs (initial w/y)", "summary": "How the initial wāw drops in the imperfect: waṣala → yaṣilu." },
+    "b2-03-hollow-verbs": { "title": "Hollow verbs (middle w/y)", "summary": "qāla, bāʿa, nāma: long and short stems across the tenses and forms." },
+    "b2-04-defective-verbs": { "title": "Defective verbs (final w/y)", "summary": "daʿā, ramā, nasiya: final-weak endings in all moods and persons." },
+    "b2-05-doubled-verbs": { "title": "Doubled and doubly weak verbs", "summary": "Geminate verbs like radda and the doubly weak verbs like raʾā and waqā." },
+    "b2-06-passive": { "title": "The passive voice", "summary": "The internal passive (kutiba, yuktabu), its use without an agent, and passive participles." },
+    "b2-07-hal": { "title": "The circumstantial ḥāl", "summary": "Accusative adjectives and wa- clauses describing the state of a noun when the action happens." },
+    "b2-08-tamyiz": { "title": "Specification (tamyīz)", "summary": "Accusative nouns that specify measure, quantity or respect: 'more beautiful in appearance'." },
+    "b2-09-adverbial-accusatives": { "title": "The adverbial accusatives", "summary": "The absolute object, the object of purpose, the object of time and place, and the object of accompaniment." },
+    "b2-10-conditionals": { "title": "Conditional sentences", "summary": "idhā, in and law; tense and mood in each clause; the fa- of the answer." },
+    "b2-11-exception": { "title": "Exception", "summary": "illā, ghayr, siwā, khalā and ʿadā, and the case of the excepted noun." },
+    "b2-12-kada-sisters": { "title": "Verbs of approximation and beginning", "summary": "kāda, awshaka, ʿasā, and the verbs for 'started to': akhadha, jaʿala, badaʾa." },
+    "b2-13-connectives": { "title": "Connectives and discourse markers", "summary": "Linking ideas in formal and media Arabic: fa-, thumma, bal, lākin, ammā… fa-, idh, ḥaythu." },
+
+    "c1-01-irab-method": { "title": "Full parsing (iʿrāb): the method", "summary": "The traditional terminology and step-by-step parsing of verbs, nouns and particles." },
+    "c1-02-implied-case": { "title": "Implied and positional case", "summary": "When case is estimated (taqdīrī) or positional (maḥallī): defective nouns, indeclinables, clauses." },
+    "c1-03-five-nouns-five-verbs": { "title": "The five nouns and the five verbs", "summary": "abū, akhū, ḥamū, fū, dhū; and the imperfect forms that mark mood with nūn." },
+    "c1-04-exclamation-praise-blame": { "title": "Exclamation, praise and blame", "summary": "mā afʿalahu, afʿil bihi, niʿma and biʾsa." },
+    "c1-05-vocative": { "title": "The vocative", "summary": "yā and the other vocative particles, the case of the addressed noun, lamentation and calls for help." },
+    "c1-06-emphasis": { "title": "Emphasis and assertion", "summary": "The lām of emphasis, qad, the energetic nūn, oaths, and combining particles for strong assertion." },
+    "c1-07-tawabi": { "title": "The followers (tawābiʿ)", "summary": "Adjective, emphasis, apposition and coordination: words that copy the case of what they follow." },
+    "c1-08-rare-verb-forms": { "title": "Rare verb forms and quadriliterals", "summary": "Form IX for colours and defects, Forms XI–XV, and quadriliteral verbs with their derived forms." },
+    "c1-09-intensive-diminutive": { "title": "Intensive and diminutive patterns", "summary": "Forms of exaggeration (faʿʿāl, fuʿūl…), the diminutive (fuʿayl), and their stylistic effect." },
+    "c1-10-advanced-conditionals": { "title": "Complex conditional particles", "summary": "man, mā, mahmā, ayna-mā, ḥaythu-mā, kulla-mā, lawlā, and conditions without a particle." },
+
+    "c2-01-balagha-intro": { "title": "Introduction to balāgha", "summary": "The three sciences of rhetoric (maʿānī, bayān, badīʿ) and the ideal of speech suited to its situation." },
+    "c2-02-word-order-restriction": { "title": "Word order and restriction (qaṣr)", "summary": "Fronting and delay for emphasis, and restriction with innamā and mā… illā." },
+    "c2-03-ellipsis-concision": { "title": "Ellipsis, concision and expansion", "summary": "What may be left unsaid, and when brevity or elaboration is the more eloquent choice." },
+    "c2-04-khabar-insha": { "title": "Statement and performative speech", "summary": "khabar vs inshāʾ; rhetorical uses of questions, commands, prohibitions and wishes." },
+    "c2-05-simile": { "title": "Simile (tashbīh)", "summary": "The parts of a simile, its types, and the classical scale of effectiveness." },
+    "c2-06-metaphor-metonymy": { "title": "Metaphor, figurative usage and metonymy", "summary": "istiʿāra, majāz mursal and kināya, with examples from the Qurʾān, ḥadīth and poetry." },
+    "c2-07-badi": { "title": "Ornaments of style (badīʿ)", "summary": "Paronomasia, antithesis, correspondence, rhymed prose and other figures of sound and meaning." },
+    "c2-08-classical-syntax-debates": { "title": "Classical syntax: hard cases", "summary": "Preoccupation (ishtighāl), contention (tanāzuʿ) and other famous problems debated by Basran and Kufan grammarians." },
+    "c2-09-capstone-text": { "title": "Capstone: reading a classical text", "summary": "A full parsing and rhetorical analysis of a passage of classical prose and a poem." }
+  }
+}

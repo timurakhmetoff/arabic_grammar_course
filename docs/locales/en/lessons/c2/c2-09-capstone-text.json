@@ -1,0 +1,43 @@
+{
+  "title": "Capstone: reading classical texts",
+  "summary": "The course ends by applying everything, grammar, iʿrāb and rhetoric, to three short classical texts: a Qurʾānic sūra, sayings of the Prophet, and verses of al-Mutanabbī.",
+  "intro": "Reading a classical text closely means asking, for every phrase, three questions:\n\n1. **What is its grammar?** Parse each word (C1).\n2. **Why this form?** Word order, emphasis, ellipsis, restriction (C2.1–C2.4).\n3. **What images and ornaments does it use?** Simile, metaphor, metonymy, badīʿ (C2.5–C2.7).\n\nEach line below is one “example”; the notes model a compact analysis you can imitate with any text.",
+  "sections": {
+    "asr": {
+      "title": "Sūrat al-ʿAṣr (Qurʾān 103)",
+      "body": "One of the shortest sūras, which al-Shāfiʿī is reported to have said would suffice people if they reflected on it. In three verses it states a universal loss, then four exceptions.",
+      "examples": {
+        "e1": { "tr": "By time!", "note": "Grammar: وَ of oath + genitive الْعَصْرِ (a noun governed by an implied verb, “I swear”). Rhetoric: opening with an oath signals that the statement to follow (the answer) is momentous." },
+        "e2": { "tr": "Mankind is surely in loss.", "note": "The answer to the oath, with double emphasis: إِنَّ + the lām on the predicate (لَفِي), suited to a heedless listener (khabar inkārī, C2.1). الْإِنْسَانَ with the article covers all humans; the preposition فِي pictures loss as enveloping them; خُسْرٍ is indefinite, for magnitude." },
+        "e3": { "tr": "Except those who believe and do righteous deeds,", "note": "Exception from a positive, complete statement: الَّذِينَ is in the accusative position (مُسْتَثْنًى فِي مَحَلِّ نَصْبٍ). الصَّالِحَاتِ is accusative with kasra (feminine plural, C1.1): “righteous deeds”, the noun being omitted." },
+        "e4": { "tr": "and urge one another to truth,", "note": "تَوَاصَوْا: Form VI (reciprocal, B1.5) of a defective root و ص ي, past 3rd plural in -aw (B2.4). Reciprocity makes truth a collective duty." },
+        "e5": { "tr": "and urge one another to patience.", "note": "Repetition of the verb rather than “to truth and patience” (iṭnāb, C2.3): each duty is given its own weight. The sūra ends on patience, needed to sustain the rest." }
+      }
+    },
+    "hadith": {
+      "title": "Three prophetic sayings",
+      "body": "These ḥadīths (from the collections of al-Bukhārī and Muslim) are among the most quoted texts in Arabic. They are models of concision and parallelism.",
+      "examples": {
+        "e1": { "tr": "Actions are only (judged) by intentions,", "note": "Restriction with إِنَّمَا (C2.2): the last element بِالنِّيَّاتِ is the restricted one. The predicate is an omitted word such as “are valued” (ellipsis), with the prepositional phrase standing for it." },
+        "e2": { "tr": "and each person shall have only what he intended.", "note": "A second إِنَّمَا builds a parallel. لِكُلِّ امْرِئٍ is the fronted predicate; مَا نَوَى (a relative clause) is the delayed subject. امْرِئٌ is a noun whose vowel follows its case (here genitive)." },
+        "e3": { "tr": "The Muslim is the one from whose tongue and hand the Muslims are safe.", "note": "A definition by restriction: the definite predicate (the relative مَنْ) identifies the true Muslim. The jinās الْمُسْلِمُ / سَلِمَ / الْمُسْلِمُونَ plays on the root س ل م “safety, peace”. “Tongue” and “hand” are majāz mursal for words and deeds." },
+        "e4": { "tr": "None of you (truly) believes until he loves for his brother what he loves for himself.", "note": "Negation followed by حَتَّى + subjunctive (يُحِبَّ, B1.1). The two يُحِبُّ verbs (subjunctive, then indicative in the relative clause) with لِأَخِيهِ / لِنَفْسِهِ form a balanced correspondence. أَخِيهِ: genitive of the five nouns (C1.3)." }
+      }
+    },
+    "mutanabbi": {
+      "title": "Al-Mutanabbī (d. 965)",
+      "body": "The most celebrated poet of the Arabic language. These two lines, both in the *basīṭ* metre, come from his famous ode reproaching the Ḥamdānid prince Sayf al-Dawla, and they illustrate his proud, aphoristic style.",
+      "examples": {
+        "e1": { "tr": "Horses, the night and the desert know me,", "note": "A series of coordinated subjects (ʿaṭf, C1.7) with one verb, تَعْرِفُنِي: feminine singular for non-human plurals and collectives. Attributing “knowing” to night and desert is an implicit metaphor (C2.6) for his fame as a warrior and traveller." },
+        "e2": { "tr": "and the sword, the spear, the paper and the pen.", "note": "The second half-line continues the coordination: two weapons, then two instruments of writing. The poet claims mastery of both war and eloquence. The ending ـمُ is the rhyme (قَافِيَةٌ) of the whole ode." },
+        "e3": { "tr": "If you see the lion's fangs bared,", "note": "إِذَا + past (B2.10). بَارِزَةً is a ḥāl (B2.7) describing the fangs at the moment of seeing." },
+        "e4": { "tr": "do not think that the lion is smiling.", "note": "The answer is a prohibition, so it takes فَـ. تَظُنَّنَّ carries the energetic nūn (C1.6) for a forceful warning. The whole line is an implicit simile (C2.5): it argues that his own outward calm should not be mistaken for weakness." }
+      }
+    }
+  },
+  "takeaways": [
+    "Analyse every line on three levels: grammar, form (maʿānī), image (bayān / badīʿ).",
+    "Classical texts concentrate the whole course: oath, emphasis, exception, restriction, parallelism, metaphor.",
+    "You can now read and analyse classical Arabic with the tools of the Arab grammarians and rhetoricians. مَبْرُوكٌ!"
+  ]
+}

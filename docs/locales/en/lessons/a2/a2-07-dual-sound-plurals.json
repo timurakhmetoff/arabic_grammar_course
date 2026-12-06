@@ -1,0 +1,58 @@
+{
+  "title": "The dual and the sound plurals",
+  "summary": "Arabic has a dual for exactly two, and two “sound” plurals made with suffixes: -ūna for groups of men and -āt for women and many things. Each has only two case forms.",
+  "intro": "Arabic nouns have three numbers: singular, **dual** (two) and plural (three or more). The dual and the two **sound plurals** (الْجَمْعُ السَّالِمُ, “intact plural”) are formed by adding endings to the singular without changing it. Many other nouns use **broken plurals** that change the inside of the word; they are the next lesson.\n\nThese endings have a special property: the accusative and genitive are **identical**.",
+  "sections": {
+    "dual": {
+      "title": "The dual: -āni / -ayni",
+      "body": "Add **ـَانِ** (nominative) or **ـَيْنِ** (accusative and genitive) to the singular. ة becomes ت before the ending.",
+      "tables": {
+        "endings": {
+          "headers": { "type": "Type", "nom": "Nominative", "acc": "Accusative", "gen": "Genitive" },
+          "rows": [
+            { "type": "Dual (m.)" },
+            { "type": "Dual (f.)" },
+            { "type": "Masculine sound plural" },
+            { "type": "Feminine sound plural" }
+          ]
+        }
+      },
+      "after": "> **The nūn drops in an iḍāfa.** When a dual or masculine plural is the first noun of an iḍāfa, its final نِ / نَ disappears: كِتَابَانِ → كِتَابَا الطَّالِبِ “the student's two books”; مُعَلِّمُونَ → مُعَلِّمُو الْمَدْرَسَةِ “the school's teachers”.",
+      "examples": {
+        "e1": { "tr": "I have two brothers.", "note": "Nominative dual ـَانِ: the possessed noun is the subject of the sentence." },
+        "e2": { "tr": "I saw two students in the library.", "note": "Accusative dual ـَيْنِ as the object." },
+        "e3": { "tr": "I sat with two friends.", "note": "Genitive dual after مَعَ: also ـَيْنِ." },
+        "e4": { "tr": "The two (female) directors are in the meeting.", "note": "Feminine dual: ة → ت + ـَانِ." },
+        "e5": { "tr": "The student's two books are on the table.", "note": "In an iḍāfa the nūn drops: كِتَابَا, not كِتَابَانِ." }
+      }
+    },
+    "masc-plural": {
+      "title": "The masculine sound plural: -ūna / -īna",
+      "body": "Used mainly for **male humans** described by participles and many adjectives: مُعَلِّمٌ → مُعَلِّمُونَ, مُهَنْدِسٌ → مُهَنْدِسُونَ. Nominative **ـُونَ**, accusative and genitive **ـِينَ**. It is never used for things.",
+      "examples": {
+        "e1": { "tr": "The teachers are at school.", "note": "Nominative ـُونَ as subject." },
+        "e2": { "tr": "I met the engineers.", "note": "Accusative ـِينَ as object." },
+        "e3": { "tr": "I spoke with the employees.", "note": "Genitive after مَعَ, also ـِينَ." },
+        "e4": { "tr": "The school's teachers are kind.", "note": "First noun of an iḍāfa: ـُونَ → ـُو (the alif is not written here)." },
+        "e5": { "tr": "They are excellent players.", "note": "The adjective takes the same plural ending as the noun." }
+      }
+    },
+    "fem-plural": {
+      "title": "The feminine sound plural: -ātun / -ātin",
+      "body": "Replace ة with **ـَاتٌ**: طَالِبَةٌ → طَالِبَاتٌ. It is used for female humans and also for **many non-human nouns**, including masculine ones (اِمْتِحَانٌ → اِمْتِحَانَاتٌ) and most loanwords.\n\nNote carefully: its accusative is **ـَاتٍ / ـَاتِ, with kasra**, never fatḥa.",
+      "examples": {
+        "e1": { "tr": "The (female) students are hard-working.", "note": "Subject and predicate both nominative: ـَاتُ / ـَاتٌ." },
+        "e2": { "tr": "I thanked the (female) students.", "note": "Object, yet kasra: الطَّالِبَاتِ. This is the classic trap of this plural." },
+        "e3": { "tr": "I read many articles.", "note": "Indefinite accusative ـَاتٍ. Non-human plural, so the adjective is feminine singular: كَثِيرَةً." },
+        "e4": { "tr": "These are new cars.", "note": "سَيَّارَاتٌ, non-human: feminine singular demonstrative and adjective." },
+        "e5": { "tr": "The exams are hard this year.", "note": "اِمْتِحَانٌ is masculine but its plural takes ـَاتٌ. هٰذَا الْعَامَ “this year” is an accusative of time." }
+      }
+    }
+  },
+  "takeaways": [
+    "Dual: ـَانِ (nom.) / ـَيْنِ (acc. and gen.).",
+    "Masculine sound plural (male humans): ـُونَ / ـِينَ.",
+    "Feminine sound plural: ـَاتٌ / ـَاتٍ: the accusative has kasra.",
+    "Duals and masculine plurals lose their nūn as the first noun of an iḍāfa."
+  ]
+}

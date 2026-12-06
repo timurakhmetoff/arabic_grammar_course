@@ -1,0 +1,56 @@
+{
+  "title": "The iḍāfa (possessive construct)",
+  "summary": "Two nouns placed side by side, “door + the house”, mean “the door of the house”. The first noun loses its article and tanwīn; the second is always genitive.",
+  "intro": "The **iḍāfa** (الْإِضَافَةُ, “annexation”) is Arabic's main way of linking nouns. It covers English *of*, the possessive *’s*, and compound nouns (“coffee cup”, “Arabic department”). It is everywhere: in names of institutions, street signs, newspaper headlines.\n\nThe two parts have names:\n\n- **muḍāf** (الْمُضَافُ), the first noun, the thing possessed;\n- **muḍāf ilayhi** (الْمُضَافُ إِلَيْهِ), the second noun, the possessor, always **genitive**.",
+  "sections": {
+    "structure": {
+      "title": "Noun + noun = “X of Y”",
+      "body": "Put the possessed noun first, the possessor second:\n\n| Iḍāfa | Literally | Meaning |\n|---|---|---|\n| بَابُ الْبَيْتِ | door the-house | the door of the house |\n| كِتَابُ الطَّالِبِ | book the-student | the student's book |\n\nTwo rules for the **first** noun: it never takes the article, and it never takes tanwīn. ة on the first noun is pronounced *t*, because a vowel always follows.",
+      "examples": {
+        "e1": { "tr": "The door of the house is open.", "note": "بَابُ has no article and no tanwīn; الْبَيْتِ is genitive. The whole iḍāfa is the subject." },
+        "e2": { "tr": "This is the student's book.", "note": "Arabic uses the same construction for English *’s*." },
+        "e3": { "tr": "The city of Cairo is very big.", "note": "مَدِينَةُ is pronounced *madīnatu*, with the t of ة audible." },
+        "e4": { "tr": "A cup of coffee, please.", "note": "An indefinite iḍāfa: the second noun has tanwīn (قَهْوَةٍ), so the whole phrase means “a cup of coffee”." },
+        "e5": { "tr": "The company director is in his office.", "note": "Compound-noun meaning: “company director”." }
+      }
+    },
+    "case-definiteness": {
+      "title": "Case and definiteness",
+      "body": "- The **first noun** takes whatever case its role in the sentence requires: nominative as subject, accusative as object, genitive after a preposition.\n- The **second noun** is always genitive. A diptote such as دِمَشْقَ shows this with fatḥa.\n- The **whole phrase** is definite if the second noun is definite (article, name, or pronoun suffix), and indefinite if the second noun has tanwīn.",
+      "examples": {
+        "e1": { "tr": "I read the professor's book.", "note": "First noun accusative (كِتَابَ) as the object; second noun genitive." },
+        "e2": { "tr": "I lived in my grandfather's house.", "note": "First noun genitive after فِي: بَيْتِ. The second noun جَدِّي is definite because of “my”." },
+        "e3": { "tr": "This is a student's house.", "note": "Indefinite iḍāfa: طَالِبٍ has tanwīn, so “a student's house”." },
+        "e4": { "tr": "Damascus University is old.", "note": "A name as second noun makes the phrase definite. دِمَشْقَ is a diptote: genitive with fatḥa." },
+        "e5": { "tr": "I saw the director's car.", "note": "سَيَّارَةَ is accusative as the object; ة is pronounced *t*: *sayyārata*." }
+      }
+    },
+    "adjectives": {
+      "title": "Adjectives come after the whole iḍāfa",
+      "body": "Nothing may come between the two nouns of an iḍāfa, so an adjective must wait until the end. It agrees with whichever noun it describes, so **its case ending tells you which noun it belongs to**:\n\n- describing the first noun → case of the first noun;\n- describing the second noun → genitive.\n\nBoth take the article if the phrase is definite.",
+      "examples": {
+        "e1": { "tr": "The student's new house is near.", "note": "الْجَدِيدُ is nominative, like بَيْتُ, so it is the house that is new." },
+        "e2": { "tr": "The new student's house is near.", "note": "الْجَدِيدِ is genitive, like الطَّالِبِ, so it is the student who is new. One vowel changes the meaning." },
+        "e3": { "tr": "The director's new car is fast.", "note": "Here gender also helps: الْجَدِيدَةُ is feminine, so it can only describe سَيَّارَةُ." },
+        "e4": { "tr": "I visited the Old City of Jerusalem.", "note": "الْقَدِيمَةَ is accusative and feminine, matching مَدِينَةَ." },
+        "e5": { "tr": "The room's big window is open.", "note": "الْكَبِيرَةُ is nominative, describing نَافِذَةُ (both nouns are feminine, so only the case tells)." }
+      }
+    },
+    "chains": {
+      "title": "Chains of iḍāfa",
+      "body": "An iḍāfa can be extended: the second noun can itself be the first noun of another iḍāfa. Only the **last** noun can carry the article or tanwīn; all the others are bare, and all except the first are genitive.",
+      "examples": {
+        "e1": { "tr": "The door of the director's house is red.", "note": "Three nouns: بَابُ (nominative), بَيْتِ (genitive, no article), الْمُدِيرِ (genitive, article)." },
+        "e2": { "tr": "He is head of the Arabic Language Department.", "note": "A chain of three plus an adjective: رَئِيسُ قِسْمِ اللُّغَةِ, then الْعَرَبِيَّةِ, which agrees with اللُّغَةِ." },
+        "e3": { "tr": "I have the key to the flat's door.", "note": "مِفْتَاحُ بَابِ الشَّقَّةِ: only the last noun has the article." },
+        "e4": { "tr": "Tomorrow is my birthday.", "note": "يَوْمُ عِيدِ مِيلَادِي “the day of the feast of my birth”: a chain ending in a pronoun suffix." }
+      }
+    }
+  },
+  "takeaways": [
+    "Iḍāfa = possessed noun + possessor noun: “X of Y”, “Y's X”.",
+    "First noun: no article, no tanwīn, any case. Second noun: always genitive.",
+    "The definiteness of the last noun determines that of the whole phrase.",
+    "Adjectives follow the whole iḍāfa; their case shows which noun they describe."
+  ]
+}

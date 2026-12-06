@@ -1,0 +1,59 @@
+{
+  "title": "The imperative",
+  "summary": "The imperative is built from the jussive: drop the تَـ prefix, and if the word now starts with two consonants, add a helping vowel in front: تَكْتُبْ → اُكْتُبْ “write!”.",
+  "intro": "Arabic forms positive commands (الْأَمْرُ) from the 2nd-person **jussive** in three steps:\n\n1. take the jussive: تَكْتُبْ, تَكْتُبِي, تَكْتُبُوا…\n2. remove the prefix تَـ: كْتُبْ, which cannot be pronounced, because it begins with two consonants;\n3. add a hamzat al-waṣl with a helping vowel: **u** if the stem vowel is u, otherwise **i**: اُكْتُبْ, اِجْلِسْ, اِفْتَحْ.\n\nNegative commands are not imperatives at all: they use لَا + jussive (previous lesson).",
+  "sections": {
+    "formation": {
+      "title": "Forming the imperative",
+      "body": "The endings are those of the jussive: ـْ (m.), ـِي (f.), ـُوا (m. pl.), ـْنَ (f. pl.), ـَا (dual). The helping vowel matches the stem: اُكْتُبْ (u) but اِجْلِسْ (i) and اِفْتَحْ (a → i).",
+      "tables": {
+        "forms": {
+          "headers": { "who": "Addressee", "u": "Stem u: write", "i": "Stem i: sit", "a": "Stem a: open" },
+          "rows": [
+            { "who": "one man" },
+            { "who": "one woman" },
+            { "who": "men / mixed group" },
+            { "who": "women" },
+            { "who": "two people" }
+          ]
+        }
+      },
+      "after": "> The initial vowel is pronounced only at the start of an utterance. After another word it is silent: وَاكْتُبْ *wa-ktub* “and write”.",
+      "examples": {
+        "e1": { "tr": "Write your name here.", "note": "اُكْتُبْ (u from يَكْتُبُ). Before the waṣl of اسْمَكَ the sukūn becomes kasra: *ʾuktubi smaka*." },
+        "e2": { "tr": "Come in, please. (to a group)", "note": "اُدْخُلُوا, from يَدْخُلُ (u). مِنْ فَضْلِكُمْ “please”, literally “of your kindness”." },
+        "e3": { "tr": "Sit next to me. (to a woman)", "note": "اِجْلِسِي, from يَجْلِسُ (i)." },
+        "e4": { "tr": "Open the door.", "note": "اِفْتَحْ, from يَفْتَحُ (a, so the helping vowel is i), with kasra before the article." },
+        "e5": { "tr": "Listen carefully, you two.", "note": "Dual اِسْمَعَا, from يَسْمَعُ." }
+      }
+    },
+    "short": {
+      "title": "Short and irregular imperatives",
+      "body": "Some very common verbs have short imperatives because of a hamza or weak letter in the root, and need no helping vowel: خُذْ “take”, كُلْ “eat”, قُلْ “say”. تَعَالَ “come!” is an isolated form with no matching verb in use. Form IV verbs (B1.4) keep their own أَ: أَغْلِقْ “close”. All of these are covered systematically at B2.",
+      "examples": {
+        "e1": { "tr": "Take this book.", "note": "خُذْ from أَخَذَ “take”: the hamza disappears." },
+        "e2": { "tr": "Eat well.", "note": "كُلْ from أَكَلَ “eat”, likewise." },
+        "e3": { "tr": "Speak the truth.", "note": "قُلْ from قَالَ / يَقُولُ: the long vowel shortens in a closed syllable." },
+        "e4": { "tr": "Come here.", "note": "تَعَالَ (f. تَعَالَيْ, pl. تَعَالَوْا) is used only as an imperative." },
+        "e5": { "tr": "Close the window.", "note": "أَغْلِقْ: a Form IV imperative starts with a real hamza أَ, which is always pronounced." }
+      }
+    },
+    "negative-polite": {
+      "title": "Negative and polite commands",
+      "body": "For “don't…”, use **لَا + jussive**. To soften a command, add مِنْ فَضْلِكَ / فَضْلِكِ “please”, لَوْ سَمَحْتَ / سَمَحْتِ “if you'd allow”, or the formal رَجَاءً “kindly”.",
+      "examples": {
+        "e1": { "tr": "Don't be late.", "note": "لَا + the jussive of تَتَأَخَّرُ (Form V)." },
+        "e2": { "tr": "Please pass me the salt.", "note": "أَعْطِ (Form IV, final weak) + ـنِي “me”. Its kasra is pronounced short before the article." },
+        "e3": { "tr": "Excuse me, could you open the window? (to a woman)", "note": "لَوْ سَمَحْتِ softens the imperative اِفْتَحِي." },
+        "e4": { "tr": "Don't worry (f.), everything is fine.", "note": "لَا تَقْلَقِي: prohibition to a woman, with the nūn dropped." },
+        "e5": { "tr": "Kindly do not smoke here.", "note": "رَجَاءً is typical of signs and notices; تُدَخِّنُوا is the jussive of a Form II verb." }
+      }
+    }
+  },
+  "takeaways": [
+    "Imperative = jussive without تَـ, plus a helping vowel اُ (stem u) or اِ (stem i / a).",
+    "Endings: ـْ ـِي ـُوا ـْنَ ـَا.",
+    "Some verbs have short forms: خُذْ، كُلْ، قُلْ; Form IV keeps أَ.",
+    "“Don't…” = لَا + jussive; soften with مِنْ فَضْلِكَ or لَوْ سَمَحْتَ."
+  ]
+}

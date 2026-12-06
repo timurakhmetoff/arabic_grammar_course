@@ -1,0 +1,43 @@
+{
+  "title": "Introduction to balāgha",
+  "summary": "Balāgha, Arabic rhetoric, studies how to say the right thing in the right way for the situation. It has three branches: maʿānī (sentence meaning), bayān (figurative expression) and badīʿ (ornament).",
+  "intro": "Grammar (النَّحْوُ) tells you what is **correct**; rhetoric (الْبَلَاغَةُ) tells you what is **effective**. Its classical definition is “speech that suits the requirements of the situation” (مُطَابَقَةُ الْكَلَامِ لِمُقْتَضَى الْحَالِ). Since the 13th century the discipline has been organised into three sciences:\n\n| Science | Studies | Covered in |\n|---|---|---|\n| عِلْمُ الْمَعَانِي | how sentence form fits the context: emphasis, word order, ellipsis, statement vs request | C2.2–C2.4 |\n| عِلْمُ الْبَيَانِ | expressing one idea in different figurative ways: simile, metaphor, metonymy | C2.5–C2.6 |\n| عِلْمُ الْبَدِيعِ | ornaments of sound and meaning | C2.7 |\n\nNone of the reference books provided for this course covers balāgha, so the C2 lessons follow the standard classical framework and its traditional examples.",
+  "sections": {
+    "situation": {
+      "title": "Fitting the statement to the listener",
+      "body": "The founding example of ʿilm al-maʿānī: the same piece of news should be phrased differently depending on the listener's state of mind.\n\n- **open-minded listener** → plain statement (خَبَرٌ اِبْتِدَائِيٌّ);\n- **hesitant listener** → one emphatic device (خَبَرٌ طَلَبِيٌّ);\n- **denying listener** → several emphatic devices (خَبَرٌ إِنْكَارِيٌّ).\n\nOver-emphasising for a neutral listener is as much a fault as under-emphasising for a doubter.",
+      "examples": {
+        "e1": { "tr": "Your brother is coming.", "note": "Ibtidāʾī: no emphasis, for a listener with no opinion." },
+        "e2": { "tr": "Your brother is (indeed) coming.", "note": "Ṭalabī: one device (إِنَّ) for a listener who hesitates." },
+        "e3": { "tr": "By God, your brother is most certainly coming!", "note": "Inkārī: oath + إِنَّ + lām, for a listener who denies it." },
+        "e4": { "tr": "Zayd passed the exam.", "note": "A neutral report." },
+        "e5": { "tr": "Zayd really did pass the exam.", "note": "لَقَدْ answers someone who doubted it." }
+      }
+    },
+    "bayan": {
+      "title": "One idea, many expressions (bayān)",
+      "body": "ʿIlm al-bayān studies the different ways of expressing **one meaning** with varying degrees of clarity and vividness. Here, the idea “Zayd is generous” is expressed literally, then by simile, metaphor and metonymy, the three figures studied in C2.5–C2.6.",
+      "examples": {
+        "e1": { "tr": "Zayd is generous.", "note": "Literal statement (حَقِيقَةٌ)." },
+        "e2": { "tr": "Zayd is like the sea in giving.", "note": "Simile (تَشْبِيهٌ): both terms and the particle كَـ are present." },
+        "e3": { "tr": "I saw a sea giving to people.", "note": "Metaphor (اِسْتِعَارَةٌ): only “sea” remains; “giving” shows that a person is meant." },
+        "e4": { "tr": "Zayd has a great deal of ash.", "note": "Metonymy (كِنَايَةٌ): much ash means much cooking for guests, therefore hospitality." }
+      }
+    },
+    "badi": {
+      "title": "Ornament (badīʿ): a first look",
+      "body": "Badīʿ studies features that **embellish** a statement already correct and clear: rhymes and sound-play (مُحَسِّنَاتٌ لَفْظِيَّةٌ) and contrasts of meaning (مُحَسِّنَاتٌ مَعْنَوِيَّةٌ). Arabic proverbs are full of them; C2.7 studies them in detail.",
+      "examples": {
+        "e1": { "tr": "Learning in childhood is like carving in stone.", "note": "A simile reinforced by rhyme: الصِّغَرِ / الْحَجَرِ (sajʿ)." },
+        "e2": { "tr": "A friend (is known) in time of hardship.", "note": "Sound-play between الصَّدِيقُ and الضِّيقِ." },
+        "e3": { "tr": "He kept silent for a thousand (words), then spoke nonsense.", "note": "Antithesis (طِبَاقٌ) سَكَتَ / نَطَقَ, with rhyme أَلْفًا / خَلْفًا. Said of someone whose long silence ended in folly." },
+        "e4": { "tr": "Knowledge raises a house that has no pillars, and ignorance destroys the house of might and honour.", "note": "A widely quoted verse built on correspondence (مُقَابَلَةٌ): knowledge / ignorance, raises / destroys." }
+      }
+    }
+  },
+  "takeaways": [
+    "Balāgha = speech suited to its situation (مُطَابَقَةُ الْكَلَامِ لِمُقْتَضَى الْحَالِ).",
+    "Three sciences: maʿānī (sentence form), bayān (figurative expression), badīʿ (ornament).",
+    "Degree of emphasis must match the listener: ibtidāʾī, ṭalabī, inkārī."
+  ]
+}

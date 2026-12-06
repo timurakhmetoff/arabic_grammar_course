@@ -1,0 +1,44 @@
+{
+  "title": "Specification (tamyīz)",
+  "summary": "The tamyīz is an indefinite accusative noun that clarifies “in respect of what?”: twenty *students*, more *money*, filled with *water*.",
+  "intro": "Some words are vague until you specify what they refer to: “twenty… what?”, “more… in what respect?”, “filled… with what?”. The **tamyīz** (التَّمْيِيزُ, “distinguishing”) supplies the answer with a single **indefinite noun in the accusative**. You have already used it after numbers 11–99 and after كَمْ, and with أَكْثَرُ + noun. This lesson shows the full picture.",
+  "sections": {
+    "quantity": {
+      "title": "Specifying a quantity or measure",
+      "body": "After numbers 11–99, after interrogative كَمْ, and after words of measure or filling, the thing counted or measured is a tamyīz: **singular, indefinite, accusative**.",
+      "examples": {
+        "e1": { "tr": "There are thirty students in the class.", "note": "After a ten (30), the counted noun is a tamyīz: طَالِبًا." },
+        "e2": { "tr": "How many books did you read this month?", "note": "كَمْ + singular accusative كِتَابًا." },
+        "e3": { "tr": "I saw eleven stars. (Qurʾān 12:4)", "note": "Joseph's dream: كَوْكَبًا is the tamyīz of أَحَدَ عَشَرَ." },
+        "e4": { "tr": "I filled the glass with water.", "note": "مَاءً specifies what the glass was filled with." }
+      }
+    },
+    "respect": {
+      "title": "Specifying a respect",
+      "body": "After a comparative, or a verb of increase, fullness or excess, the tamyīz says **in what respect** the statement holds. English usually needs a preposition or a different construction.",
+      "examples": {
+        "e1": { "tr": "He has more money than me. (lit. more than me in money)", "note": "Comparative + tamyīz مَالًا." },
+        "e2": { "tr": "The child grew taller.", "note": "اِزْدَادَ “increased” + طُولًا “in height”." },
+        "e3": { "tr": "Her heart filled with joy.", "note": "اِمْتَلَأَ “became full” + فَرَحًا." },
+        "e4": { "tr": "The worker was dripping with sweat.", "note": "A classic literary tamyīz: عَرَقًا specifies what was pouring." },
+        "e5": { "tr": "She has the best character of all people.", "note": "Superlative + iḍāfa + tamyīz خُلُقًا “in character”." }
+      }
+    },
+    "vs-hal": {
+      "title": "Tamyīz or ḥāl?",
+      "body": "Both are indefinite accusatives, but they answer different questions:\n\n| | Ḥāl | Tamyīz |\n|---|---|---|\n| Question | in what **state**? | in what **respect** / of what? |\n| Typical word | participle (adjective) | noun, often a maṣdar |\n| Example | جَاءَ رَاكِبًا “came riding” | أَمْهَرُ رُكُوبًا “more skilled at riding” |",
+      "examples": {
+        "e1": { "tr": "Zayd came riding.", "note": "Ḥāl: رَاكِبًا (participle) describes Zayd's state as he came." },
+        "e2": { "tr": "Zayd is a more skilful rider than you.", "note": "Tamyīz: رُكُوبًا (maṣdar) says in what respect he is more skilful." },
+        "e3": { "tr": "The soldier returned victorious.", "note": "Ḥāl: مُنْتَصِرًا, his state on returning." },
+        "e4": { "tr": "The traveller was content. (lit. was good in soul)", "note": "Tamyīz: نَفْسًا specifies in what respect he was “good”." }
+      }
+    }
+  },
+  "takeaways": [
+    "Tamyīz = indefinite accusative noun that removes vagueness.",
+    "After numbers 11–99, كَمْ, and words of measure or filling.",
+    "After comparatives and verbs of increase or fullness: “in respect of”.",
+    "Ḥāl answers “in what state?”; tamyīz answers “in what respect?”."
+  ]
+}

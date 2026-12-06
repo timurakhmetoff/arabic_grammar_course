@@ -1,0 +1,53 @@
+{
+  "title": "Numbers 11 and above, ordinals",
+  "summary": "From 11 to 99 the counted noun is singular and accusative; from 100 upwards it is singular and genitive. Ordinals (first, second…) are adjectives on the pattern fāʿil.",
+  "intro": "The counted noun (الْمَعْدُودُ) changes with the size of the number:\n\n| Number | Counted noun | Example |\n|---|---|---|\n| 3–10 | genitive **plural** | ثَلَاثَةُ كُتُبٍ |\n| 11–99 | accusative **singular** | أَحَدَ عَشَرَ كِتَابًا |\n| 100, 1000… | genitive **singular** | مِئَةُ كِتَابٍ |\n\nIn everyday speech these rules are simplified, but formal Arabic keeps them. Only the last part of a compound number decides the form of the noun.",
+  "sections": {
+    "teens": {
+      "title": "11–19",
+      "body": "Numbers 11–19 are two words, the unit and عَشَرَ, both ending in **fatḥa** in every case (except 12, which declines: اِثْنَا / اِثْنَيْ).\n\n- 11 and 12 **agree** with the noun in gender (both parts);\n- 13–19: the unit takes the **reverse** gender (as for 3–10), and عَشَرَ / عَشْرَةَ **agrees**.\n\nThe counted noun is **singular accusative**.",
+      "tables": {
+        "nums": {
+          "headers": { "n": "Number", "m": "With masculine nouns", "f": "With feminine nouns" },
+          "rows": [
+            { "n": "11" }, { "n": "12" }, { "n": "13" }, { "n": "20" }, { "n": "100" }, { "n": "1000" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "There are eleven students in the class.", "note": "Masculine 11: أَحَدَ عَشَرَ + singular accusative طَالِبًا." },
+        "e2": { "tr": "I read fifteen books.", "note": "كِتَابٌ is masculine → خَمْسَةَ (reverse) + عَشَرَ (agreeing)." },
+        "e3": { "tr": "She is thirteen years old.", "note": "سَنَةٌ is feminine → ثَلَاثَ + عَشْرَةَ, then سَنَةً." },
+        "e4": { "tr": "The year has twelve months.", "note": "اِثْنَا عَشَرَ (nominative), its alif silent after the preceding vowel." }
+      }
+    },
+    "tens-hundreds": {
+      "title": "Tens, hundreds, thousands",
+      "body": "- Tens end like masculine sound plurals: عِشْرُونَ / عِشْرِينَ (20), ثَلَاثُونَ (30)… and take a **singular accusative** noun.\n- In 21–99 the unit comes first, joined by وَ: خَمْسٌ وَخَمْسُونَ “55” (literally “five and fifty”), with the unit following the 3–10 gender rule.\n- مِئَةٌ (also spelled مِائَةٌ) and أَلْفٌ form an iḍāfa with a **singular genitive** noun. 300–900 are written as one word: ثَلَاثُمِئَةٍ.",
+      "examples": {
+        "e1": { "tr": "There are twenty students in the hall.", "note": "عِشْرُونَ (nominative) + singular accusative." },
+        "e2": { "tr": "My father is fifty-five years old.", "note": "Unit first: خَمْسٌ (feminine noun → no ة) وَخَمْسُونَ, then سَنَةً." },
+        "e3": { "tr": "I paid a hundred dollars.", "note": "مِئَةَ (accusative object) + genitive singular دُولَارٍ." },
+        "e4": { "tr": "There are a thousand books in the library.", "note": "أَلْفُ + genitive singular كِتَابٍ." },
+        "e5": { "tr": "Three hundred people live in the village.", "note": "ثَلَاثُمِئَةِ written as one word + genitive singular." }
+      }
+    },
+    "ordinals": {
+      "title": "Ordinal numbers",
+      "body": "Ordinals 2–10 use the active participle pattern **فَاعِلٌ** on the number's root: ثَانٍ second, ثَالِثٌ third, رَابِعٌ fourth… “First” is irregular: أَوَّلُ (feminine أُولَى). Ordinals are **adjectives**: they follow the noun and agree fully. Clock times use the feminine ordinal (agreeing with السَّاعَةُ): السَّاعَةُ الْعَاشِرَةُ “ten o'clock”.",
+      "examples": {
+        "e1": { "tr": "This is my first lesson.", "note": "الْأَوَّلُ after a noun made definite by “my”. Before the article the long ī of دَرْسِي is shortened in speech: *darsi l-ʾawwalu*." },
+        "e2": { "tr": "I live on the third floor.", "note": "الثَّالِثِ agrees with الطَّابِقِ (genitive)." },
+        "e3": { "tr": "This is my second visit to Morocco.", "note": "Feminine ordinal الثَّانِيَةُ for the feminine زِيَارَةٌ." },
+        "e4": { "tr": "It is ten o'clock now.", "note": "The hour is a feminine ordinal agreeing with السَّاعَةُ." },
+        "e5": { "tr": "We live in the twenty-first century.", "note": "Compound ordinal: الْحَادِي (special form of “first” in compounds) وَالْعِشْرِينَ." }
+      }
+    }
+  },
+  "takeaways": [
+    "11–99: singular accusative noun; 100+: singular genitive noun.",
+    "11–12 agree in gender; 13–19 reverse the unit, agree the ten.",
+    "21–99: unit + وَ + ten. 300–900 written as one word.",
+    "Ordinals: أَوَّلُ, then فَاعِلٌ (ثَانٍ، ثَالِثٌ…), agreeing like adjectives."
+  ]
+}

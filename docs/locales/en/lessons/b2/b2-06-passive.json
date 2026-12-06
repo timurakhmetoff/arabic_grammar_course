@@ -1,0 +1,54 @@
+{
+  "title": "The passive voice",
+  "summary": "Arabic forms the passive by changing the verb's vowels: كَتَبَ “he wrote” → كُتِبَ “it was written”, يَكْتُبُ → يُكْتَبُ. The doer is normally left unmentioned.",
+  "intro": "The Arabic **internal passive** (الْمَبْنِيُّ لِلْمَجْهُولِ, “built for the unknown”) uses no auxiliary verb: only the vowels change, so in unvowelled print the same three letters can be read as كَتَبَ or كُتِبَ, and context decides. The vowel melodies:\n\n- **past**: ḍamma on the first letter, kasra before the last: فُعِلَ;\n- **imperfect**: ḍamma on the prefix, fatḥa before the last letter: يُفْعَلُ.\n\nThe former object becomes the grammatical subject, called the **nāʾib al-fāʿil** (“deputy of the doer”), and is nominative.",
+  "sections": {
+    "form": {
+      "title": "Forming the passive",
+      "body": "The same two melodies apply to every form. Derived forms keep their extra letters: أَرْسَلَ → أُرْسِلَ / يُرْسَلُ; اِسْتَخْدَمَ → اُسْتُخْدِمَ / يُسْتَخْدَمُ (every vowel before the last letter becomes ḍamma).",
+      "tables": {
+        "pairs": {
+          "headers": { "form": "Form", "act": "Active past", "pass": "Passive past", "ipass": "Passive present" },
+          "rows": [
+            { "form": "I" }, { "form": "II" }, { "form": "IV" }, { "form": "X" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "The letter was written in Arabic.", "note": "كُتِبَتْ: ḍamma–kasra melody, feminine to agree with the new subject الرِّسَالَةُ." },
+        "e2": { "tr": "This book is taught in universities.", "note": "Passive imperfect of Form II: يُدَرَّسُ." },
+        "e3": { "tr": "His car was stolen yesterday.", "note": "سُرِقَتْ from سَرَقَ “steal”: the thief is not mentioned." },
+        "e4": { "tr": "The doors open at nine. (lit. are opened)", "note": "تُفْتَحُ: feminine singular for a non-human plural subject." },
+        "e5": { "tr": "The goods were dispatched this morning.", "note": "Form IV passive أُرْسِلَتْ." }
+      }
+    },
+    "weak": {
+      "title": "Passive of weak verbs",
+      "body": "- **Hollow**: past قِيلَ, بِيعَ (long ī); imperfect يُقَالُ, يُبَاعُ (long ā).\n- **Defective**: past دُعِيَ, رُمِيَ; imperfect يُدْعَى, يُرْمَى (final ā).\n- **Assimilated**: past وُصِلَ; imperfect يُوصَلُ.\n\nقِيلَ / يُقَالُ “it was said / it is said” is a very common way of reporting.",
+      "examples": {
+        "e1": { "tr": "It was said that the minister had resigned.", "note": "قِيلَ (passive of قَالَ) + إِنَّ, as after قَالَ." },
+        "e2": { "tr": "It is said that he is very rich.", "note": "يُقَالُ: passive imperfect of a hollow verb, long ā." },
+        "e3": { "tr": "The house was sold at a high price.", "note": "بِيعَ, passive of بَاعَ." },
+        "e4": { "tr": "I was invited to the wedding party.", "note": "دُعِيتُ, passive of the defective دَعَا." },
+        "e5": { "tr": "The prizes are given to the winners.", "note": "تُعْطَى, passive imperfect of Form IV أَعْطَى, ending in ā." }
+      }
+    },
+    "usage": {
+      "title": "Using the passive",
+      "body": "Arabic uses the passive mainly when the doer is **unknown, obvious or unimportant**. Classical Arabic does not mention the agent at all. Modern media Arabic sometimes adds one with مِنْ قِبَلِ “on the part of”, and often prefers an alternative: **تَمَّ + verbal noun** (“the … took place”), which avoids ambiguous unvowelled forms.\n\nSome verbs are mostly used in the passive: وُلِدَ “be born”.",
+      "examples": {
+        "e1": { "tr": "I was born in Damascus.", "note": "وُلِدْتُ: “born” is a passive in Arabic too." },
+        "e2": { "tr": "This method has been used before.", "note": "Form X passive اُسْتُخْدِمَتْ. مِنْ قَبْلُ “before” ends in ḍamma when it stands alone." },
+        "e3": { "tr": "The museum was opened yesterday.", "note": "Media style: تَمَّ “was completed” + maṣdar اِفْتِتَاحُ." },
+        "e4": { "tr": "Smoking is prohibited at the airport.", "note": "يُمْنَعُ: an impersonal passive typical of rules and notices." },
+        "e5": { "tr": "The results were announced by the ministry.", "note": "Modern usage with an agent introduced by مِنْ قِبَلِ." }
+      }
+    }
+  },
+  "takeaways": [
+    "Passive past فُعِلَ; passive imperfect يُفْعَلُ, in every form.",
+    "Hollow: قِيلَ / يُقَالُ; defective: دُعِيَ / يُدْعَى.",
+    "The former object becomes the nominative subject (nāʾib al-fāʿil).",
+    "Media alternatives: تَمَّ + maṣdar; agent with مِنْ قِبَلِ."
+  ]
+}

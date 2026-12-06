@@ -1,0 +1,49 @@
+{
+  "title": "The five nouns and the five verbs",
+  "summary": "Five short nouns (father, brother, father-in-law, mouth, possessor) mark case with long vowels when they are the first term of an iḍāfa: أَبُوكَ / أَبَاكَ / أَبِيكَ. Five imperfect forms mark mood with their final nūn.",
+  "intro": "Two small sets of words have their own case or mood signs, and every Arabic grammar teaches them together:\n\n- **the five nouns** (الْأَسْمَاءُ الْخَمْسَةُ): أَبٌ، أَخٌ، حَمٌ، فَمٌ، ذُو. As first terms of an iḍāfa they use **wāw / alif / yāʾ** for nominative / accusative / genitive;\n- **the five verbs** (الْأَفْعَالُ الْخَمْسَةُ): the imperfect forms ending in ـَانِ، ـُونَ، ـِينَ (يَفْعَلَانِ، تَفْعَلَانِ، يَفْعَلُونَ، تَفْعَلُونَ، تَفْعَلِينَ). They are indicative with the nūn and subjunctive / jussive without it.",
+  "sections": {
+    "five-nouns": {
+      "title": "The five nouns in an iḍāfa",
+      "body": "When followed by a noun or a pronoun suffix (other than ـِي), the five nouns lengthen their final vowel to show case. The word ذُو “possessor of” occurs only in this construction and agrees with the noun it describes.",
+      "tables": {
+        "forms": {
+          "headers": { "noun": "Noun", "nom": "Nominative", "acc": "Accusative", "gen": "Genitive" }
+        }
+      },
+      "examples": {
+        "e1": { "tr": "Your father came.", "note": "أَبُوكَ: فَاعِلٌ مَرْفُوعٌ وَعَلَامَةُ رَفْعِهِ الْوَاوُ لِأَنَّهُ مِنَ الْأَسْمَاءِ الْخَمْسَةِ." },
+        "e2": { "tr": "I saw your brother at the market.", "note": "أَخَاكَ: مَفْعُولٌ بِهِ مَنْصُوبٌ وَعَلَامَةُ نَصْبِهِ الْأَلِفُ." },
+        "e3": { "tr": "I greeted your father.", "note": "أَبِيكَ: اِسْمٌ مَجْرُورٌ وَعَلَامَةُ جَرِّهِ الْيَاءُ." },
+        "e4": { "tr": "He is a man of long experience.", "note": "ذُو + genitive: “possessor of experience”, nominative as predicate." },
+        "e5": { "tr": "I consulted a learned man.", "note": "ذَا agrees in case with رَجُلًا (accusative): رَجُلًا ذَا عِلْمٍ “a man possessing knowledge”." }
+      }
+    },
+    "conditions": {
+      "title": "When the long vowels do not apply",
+      "body": "The wāw / alif / yāʾ signs apply only when the noun is **singular**, the **first term of an iḍāfa**, and **not followed by ـِي** “my”. Otherwise:\n\n- standing alone, the nouns decline normally: أَخٌ, أَخًا, أَخٍ;\n- with “my”, the case is implied: أَبِي, أَخِي;\n- فَمٌ “mouth” uses the special forms فُو / فَا / فِي only without its م.",
+      "examples": {
+        "e1": { "tr": "I have one brother.", "note": "Not in an iḍāfa, so the ordinary tanwīn ending: أَخٌ." },
+        "e2": { "tr": "My father is at work.", "note": "With ـِي the case vowel is implied: أَبِي is nominative but unmarked." },
+        "e3": { "tr": "The child opened his mouth.", "note": "فَاهُ: accusative of فُو, without the م of فَمٌ." },
+        "e4": { "tr": "Abū Bakr said.", "note": "Kunyas (“father of…”) follow the rule: nominative أَبُو; genitive in “from Abū Bakr” is مِنْ أَبِي بَكْرٍ." }
+      }
+    },
+    "five-verbs": {
+      "title": "The five verbs",
+      "body": "The five verbs show the indicative by keeping their nūn (ثُبُوتُ النُّونِ) and the subjunctive and jussive by dropping it (حَذْفُ النُّونِ). The wāw, alif or yāʾ before the nūn is itself the subject pronoun.",
+      "examples": {
+        "e1": { "tr": "The students are studying.", "note": "يَدْرُسُونَ: مَرْفُوعٌ وَعَلَامَةُ رَفْعِهِ ثُبُوتُ النُّونِ. وَاوُ الْجَمَاعَةِ فِي مَحَلِّ رَفْعٍ فَاعِلٌ." },
+        "e2": { "tr": "They will not study tomorrow.", "note": "After لَنْ: مَنْصُوبٌ وَعَلَامَةُ نَصْبِهِ حَذْفُ النُّونِ." },
+        "e3": { "tr": "Why didn't you two attend?", "note": "After لَمْ: تَحْضُرَا, مَجْزُومٌ وَعَلَامَةُ جَزْمِهِ حَذْفُ النُّونِ." },
+        "e4": { "tr": "You (f.) work a lot.", "note": "تَعْمَلِينَ: indicative, nūn kept." },
+        "e5": { "tr": "You (f.) should work less.", "note": "After أَنْ: تَعْمَلِي, nūn dropped." }
+      }
+    }
+  },
+  "takeaways": [
+    "Five nouns (أَبٌ، أَخٌ، حَمٌ، فَمٌ، ذُو) as first term of an iḍāfa: و nom., ا acc., ي gen.",
+    "Alone or with ـِي “my” they behave normally or have implied case.",
+    "Five verbs: nūn kept = indicative; nūn dropped = subjunctive or jussive."
+  ]
+}

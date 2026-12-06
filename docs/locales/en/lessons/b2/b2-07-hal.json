@@ -1,0 +1,44 @@
+{
+  "title": "The circumstantial ḥāl",
+  "summary": "The ḥāl describes the state of a person or thing at the moment of the action: “he came laughing”. It can be a single accusative word, a clause introduced by وَ, or a bare verb.",
+  "intro": "The **ḥāl** (الْحَالُ, “state, condition”) answers the question **“in what state?”** (كَيْفَ؟). It describes the subject or object *while* the action takes place. Arabic has three ways of expressing it:\n\n1. an **indefinite accusative** adjective or participle: جَاءَ ضَاحِكًا;\n2. a **clause introduced by وَ**, the “wāw of state”: جَاءَ وَهُوَ يَضْحَكُ;\n3. an **imperfect verb** with no conjunction: جَاءَ يَضْحَكُ.\n\nThe noun it describes is called its **ṣāḥib** (“owner”), and is normally definite.",
+  "sections": {
+    "single": {
+      "title": "The single-word ḥāl",
+      "body": "The ḥāl is usually an **active or passive participle**, **indefinite** and **accusative**, agreeing with its owner in gender and number. It is not an adjective in the usual sense: it does not take the article and does not copy the owner's case.",
+      "examples": {
+        "e1": { "tr": "The child came laughing.", "note": "ضَاحِكًا: indefinite, accusative, describing الطِّفْلُ at the moment he came." },
+        "e2": { "tr": "My sister came back tired.", "note": "Feminine مُتْعَبَةً agreeing with أُخْتِي." },
+        "e3": { "tr": "I like my coffee hot.", "note": "Here the ḥāl describes the object: the coffee, when hot." },
+        "e4": { "tr": "The students came in hurrying.", "note": "Plural ḥāl مُسْرِعِينَ (accusative ـِينَ)." },
+        "e5": { "tr": "Everyone stood in silence.", "note": "صَامِتِينَ “being silent”; compare the adverb in English." }
+      }
+    },
+    "wa-clause": {
+      "title": "The wāw of state: a clause as ḥāl",
+      "body": "A whole sentence can serve as a ḥāl if it is introduced by **وَ** meaning “while, with”. This **وَاوُ الْحَالِ** usually precedes a nominal sentence (often starting with a pronoun) or a negated verb. Do not translate it as “and”.",
+      "examples": {
+        "e1": { "tr": "I went out as the sun was rising.", "note": "وَ + nominal sentence الشَّمْسُ طَالِعَةٌ: the circumstances of going out." },
+        "e2": { "tr": "He came in smiling.", "note": "وَهُوَ يَبْتَسِمُ “while he was smiling”: the most typical pattern." },
+        "e3": { "tr": "The child slept with the door open.", "note": "A ḥāl clause with a different subject from the main verb." },
+        "e4": { "tr": "He travelled without saying goodbye to anyone.", "note": "وَ + negated verb: “without…”." }
+      }
+    },
+    "verb-clause": {
+      "title": "The imperfect verb as ḥāl",
+      "body": "An **imperfect verb directly after the main verb**, without وَ, also expresses an accompanying state: جَاءَ يَرْكُضُ “he came running”. This is common in narrative. The imperfect is used even when the main verb is past, because the ḥāl is simultaneous with it.",
+      "examples": {
+        "e1": { "tr": "The boy came running.", "note": "يَرْكُضُ after جَاءَ, with no conjunction." },
+        "e2": { "tr": "She sat waiting for the news.", "note": "Feminine تَنْتَظِرُ agreeing with the subject of جَلَسَتْ." },
+        "e3": { "tr": "I saw him crying.", "note": "The ḥāl describes the object ـهُ." },
+        "e4": { "tr": "The girl came forward carrying the gifts.", "note": "Literary أَقْبَلَ “come forward” + ḥāl تَحْمِلُ." }
+      }
+    }
+  },
+  "takeaways": [
+    "The ḥāl describes a state at the time of the action (answering كَيْفَ؟).",
+    "Single word: indefinite accusative participle agreeing in gender and number.",
+    "Clause: وَ + nominal sentence or negated verb (“while…, without…”).",
+    "Imperfect verb directly after the main verb: “came running”."
+  ]
+}

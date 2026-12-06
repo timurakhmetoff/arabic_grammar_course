@@ -1,0 +1,44 @@
+{
+  "title": "Connectives and discourse markers",
+  "summary": "Arabic prose is built on connectives: وَ and فَـ link almost every sentence, and a rich set of particles and phrases expresses sequence, contrast, cause and the structure of an argument.",
+  "intro": "Written Arabic, especially journalism and formal prose, links sentences far more explicitly than English. A paragraph may begin nearly every sentence with وَ, which is often best left untranslated. Ryding groups these words by function: additive, sequential, contrastive, explanatory, resultative. Mastering them is the key to reading, and producing, connected text.",
+  "sections": {
+    "sequence-contrast": {
+      "title": "Sequence and contrast",
+      "body": "| Connective | Meaning |\n|---|---|\n| وَ | and (also opening a sentence) |\n| فَـ | and then, so (immediate sequence, consequence) |\n| ثُمَّ | then, afterwards (with a gap in time) |\n| بَلْ | rather, on the contrary (after a negative) |\n| لٰكِنَّ / لٰكِنْ | but |\n| وَمَعَ ذٰلِكَ | nevertheless |",
+      "examples": {
+        "e1": { "tr": "He came in and sat down.", "note": "فَـ: one action following immediately on another." },
+        "e2": { "tr": "He studied medicine, then travelled to Germany.", "note": "ثُمَّ: a later stage, with time in between." },
+        "e3": { "tr": "This isn't my book, but my brother's.", "note": "بَلْ corrects a preceding negative statement." },
+        "e4": { "tr": "The house is beautiful, but the price is high.", "note": "لٰكِنَّ + accusative subject (B1.10)." },
+        "e5": { "tr": "I tried hard, but still I didn't succeed.", "note": "وَمَعَ ذٰلِكَ “and despite that”." }
+      }
+    },
+    "explanation": {
+      "title": "Topic, cause and place",
+      "body": "- **أَمَّا … فَـ** “as for … (then)”: introduces a new or contrasting topic; the فَـ is obligatory.\n- **لِأَنَّ** “because” (+ accusative subject); **إِذْ** “since, as” (literary).\n- **حَيْثُ** “where”, and in modern prose also “since, in that”.",
+      "examples": {
+        "e1": { "tr": "As for me, I prefer tea.", "note": "أَمَّا sets up the contrasting topic; فَـ introduces the comment." },
+        "e2": { "tr": "I was late because the road was busy.", "note": "لِأَنَّ = لِـ + أَنَّ, with الطَّرِيقَ in the accusative." },
+        "e3": { "tr": "He didn't come, as he was ill.", "note": "إِذْ gives an explanation, in a slightly literary register." },
+        "e4": { "tr": "I lived where my brother lives.", "note": "حَيْثُ followed by a full sentence; it always ends in ḍamma." }
+      }
+    },
+    "media": {
+      "title": "The language of news and argument",
+      "body": "Formal and media Arabic uses set phrases to structure a text:\n\n| Phrase | Meaning |\n|---|---|\n| بِالْإِضَافَةِ إِلَى | in addition to |\n| مِنْ جِهَةٍ … وَمِنْ جِهَةٍ أُخْرَى | on the one hand … on the other |\n| وَأَضَافَ أَنَّ | he added that |\n| وَفِي هٰذَا السِّيَاقِ | in this context |\n| وَبِالتَّالِي | consequently |",
+      "examples": {
+        "e1": { "tr": "In addition to that, prices rose.", "note": "A set additive phrase. After the pause at the comma, the initial vowel of اِرْتَفَعَتْ is pronounced: *irtafaʿat*." },
+        "e2": { "tr": "On the other hand, the economy improved.", "note": "مِنْ جِهَةٍ أُخْرَى, often paired with an earlier مِنْ جِهَةٍ." },
+        "e3": { "tr": "The minister added that the government would support the project.", "note": "Typical reporting: وَأَضَافَ + أَنَّ + accusative subject." },
+        "e4": { "tr": "In this context, the spokesman stressed the importance of dialogue.", "note": "أَكَّدَ “confirm, stress” takes a direct object: أَهَمِّيَّةَ." },
+        "e5": { "tr": "Consequently, a quick decision must be taken.", "note": "وَبِالتَّالِي introduces a result; اِتِّخَاذُ قَرَارٍ “taking a decision”." }
+      }
+    }
+  },
+  "takeaways": [
+    "وَ (and), فَـ (and so), ثُمَّ (then), بَلْ (rather), لٰكِنَّ (but).",
+    "أَمَّا … فَـ = as for…; لِأَنَّ = because; حَيْثُ = where / since.",
+    "News and argument rely on set phrases: بِالْإِضَافَةِ إِلَى، وَبِالتَّالِي، وَفِي هٰذَا السِّيَاقِ."
+  ]
+}

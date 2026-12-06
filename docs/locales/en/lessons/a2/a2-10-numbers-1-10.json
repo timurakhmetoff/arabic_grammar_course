@@ -1,0 +1,54 @@
+{
+  "title": "Numbers 1–10 and counting",
+  "summary": "1 and 2 behave like adjectives; 3 to 10 take the opposite gender to the noun counted, which follows in the genitive plural. This “reverse agreement” is the famous quirk of Arabic numbers.",
+  "intro": "Arabic numerals (the digits ١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩ ١٠ in the East, 1 2 3 in the Maghrib) are easy. The **number words** have a grammar of their own, in three groups:\n\n1. **1 and 2** follow the noun and agree like adjectives, and are often unnecessary.\n2. **3–10** come before the noun, take the **opposite gender**, and are followed by a **genitive plural**.\n3. **11 and above** are a B1 topic.\n\nGender is decided by the **singular** of the counted noun.",
+  "sections": {
+    "one-two": {
+      "title": "One and two",
+      "body": "A singular noun already means “one”, and a dual already means “two”, so وَاحِدٌ and اِثْنَانِ are added only for **emphasis**. When used, they follow the noun and agree with it in gender and case, like adjectives.",
+      "tables": {
+        "nums": {
+          "headers": { "n": "Number", "m": "With masculine nouns", "f": "With feminine nouns" },
+          "rows": [
+            { "n": "1" }, { "n": "2" }, { "n": "3" }, { "n": "4" }, { "n": "5" },
+            { "n": "6" }, { "n": "7" }, { "n": "8" }, { "n": "9" }, { "n": "10" }
+          ]
+        }
+      },
+      "after": "> Look at rows 3–10: the form **with ة** goes with **masculine** nouns, and the form **without ة** goes with feminine nouns. This is the reverse of what you might expect.",
+      "examples": {
+        "e1": { "tr": "I have only one brother.", "note": "وَاحِدٌ follows the noun and stresses “one”." },
+        "e2": { "tr": "She has one daughter.", "note": "Feminine noun, feminine وَاحِدَةٌ." },
+        "e3": { "tr": "I bought two books.", "note": "The dual alone means “two books”: no number word is needed." },
+        "e4": { "tr": "There are only two (female) students in the class.", "note": "اِثْنَتَانِ added for emphasis, agreeing with the feminine dual. Its alif is silent after a vowel (waṣl)." }
+      }
+    },
+    "three-ten": {
+      "title": "Three to ten: reverse gender + genitive plural",
+      "body": "The number comes **first** and forms an iḍāfa with the counted noun:\n\n- the noun is **plural** and **genitive**;\n- the number takes the **opposite gender** of the noun's **singular**: masculine noun → number with ة; feminine noun → number without ة;\n- the number itself takes the case of its position in the sentence.",
+      "examples": {
+        "e1": { "tr": "I have three brothers.", "note": "أَخٌ is masculine → ثَلَاثَةُ (with ة). The noun is the genitive plural إِخْوَةٍ." },
+        "e2": { "tr": "The house has four rooms.", "note": "غُرْفَةٌ is feminine → أَرْبَعُ (no ة)." },
+        "e3": { "tr": "I studied for five years in London.", "note": "سَنَةٌ is feminine → خَمْسَ. The number is accusative (adverb of time); the noun is genitive plural." },
+        "e4": { "tr": "I read seven books.", "note": "كِتَابٌ is masculine → سَبْعَةَ. Look at the singular, not the plural كُتُبٌ." },
+        "e5": { "tr": "I waited ten minutes.", "note": "دَقِيقَةٌ is feminine → عَشْرَ (no ة, sukūn on the shīn). دَقَائِقَ is a diptote: genitive with fatḥa." }
+      }
+    },
+    "definite": {
+      "title": "With the article and with adjectives",
+      "body": "To say “the three books”, put the number **after** the definite noun as an adjective: الْكُتُبُ الثَّلَاثَةُ. The reverse-gender rule still applies.\n\nAn adjective describing a counted noun agrees with the **noun**, not with the number: it is plural (feminine singular for non-humans) and genitive.",
+      "examples": {
+        "e1": { "tr": "I read the three books.", "note": "Definite noun + number as adjective, both accusative. ثَلَاثَةَ keeps ة for a masculine noun." },
+        "e2": { "tr": "The five (female) students passed.", "note": "Feminine noun → الْخَمْسُ without ة, in the nominative as subject." },
+        "e3": { "tr": "I have three new cars.", "note": "The adjective جَدِيدَةٍ agrees with سَيَّارَاتٍ: genitive, feminine singular (non-human plural)." },
+        "e4": { "tr": "We visited four Arab cities.", "note": "مَدِينَةٌ is feminine → أَرْبَعَ (accusative, object). مُدُنٌ is its broken plural." }
+      }
+    }
+  },
+  "takeaways": [
+    "1 and 2 follow the noun like adjectives and are usually only for emphasis.",
+    "3–10 come first, take the opposite gender of the singular noun, and are followed by a genitive plural.",
+    "“The three books”: noun with the article + number as an adjective.",
+    "Adjectives agree with the counted noun, not with the number."
+  ]
+}

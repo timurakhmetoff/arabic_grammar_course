@@ -1,0 +1,49 @@
+{
+  "title": "Kāna and her sisters",
+  "summary": "كَانَ “was” and a family of verbs meaning “became, remained, is still” turn a nominal sentence into a verbal one. Their subject stays nominative and their predicate becomes accusative.",
+  "intro": "In A1 you learned that the present “is” is not expressed. In the past and future it is: كَانَ “was”, سَيَكُونُ “will be”. Arabic grammar groups كَانَ with several verbs that behave the same way, called **kāna and her sisters** (كَانَ وَأَخَوَاتُهَا). They all take a nominal sentence and change one thing: the **predicate goes into the accusative**.\n\n| Without kāna | With kāna |\n|---|---|\n| الْجَوُّ بَارِدٌ | كَانَ الْجَوُّ بَارِدًا |\n| The weather is cold. | The weather was cold. |",
+  "sections": {
+    "kana": {
+      "title": "kāna: was, will be",
+      "body": "كَانَ is a hollow verb (B2): its stem shortens to كُنْـ before consonant endings. In the jussive, after لَمْ, it becomes يَكُنْ. With a noun subject it usually comes first (VSO), agreeing in gender only.",
+      "tables": {
+        "conj": {
+          "headers": { "pron": "Pronoun", "past": "Past", "pres": "Imperfect" }
+        }
+      },
+      "examples": {
+        "e1": { "tr": "The weather was cold yesterday.", "note": "Subject الْجَوُّ nominative, predicate بَارِدًا accusative." },
+        "e2": { "tr": "I was a student in Cairo.", "note": "كُنْتُ, short stem + ـتُ; predicate طَالِبًا." },
+        "e3": { "tr": "The city was small.", "note": "Feminine كَانَتْ (kasra before the article); predicate صَغِيرَةً." },
+        "e4": { "tr": "The exam will be easy.", "note": "The future of “to be”: سَيَكُونُ + accusative predicate." },
+        "e5": { "tr": "The road was not long.", "note": "لَمْ + يَكُنْ (jussive), with helping kasra before the article." }
+      }
+    },
+    "kana-verb": {
+      "title": "kāna + verb: past continuous, habit, pluperfect",
+      "body": "كَانَ combined with another verb expresses shades of past time:\n\n- **كَانَ + imperfect**: past progressive or habit, “was doing / used to do”;\n- **كَانَ قَدْ + perfect**: pluperfect, “had done”.\n\nBoth verbs agree with the subject.",
+      "examples": {
+        "e1": { "tr": "I was studying when you called.", "note": "كُنْتُ أَدْرُسُ: an action in progress in the past, interrupted by another." },
+        "e2": { "tr": "My grandfather used to tell us stories.", "note": "A past habit: كَانَ يَحْكِي." },
+        "e3": { "tr": "We used to live in Beirut.", "note": "كُنَّا نَسْكُنُ: a past state that no longer holds." },
+        "e4": { "tr": "He had left before I arrived.", "note": "كَانَ قَدْ خَرَجَ: an action completed before another past moment." }
+      }
+    },
+    "sisters": {
+      "title": "The sisters: became, remained, still",
+      "body": "| Verb | Meaning |\n|---|---|\n| صَارَ / أَصْبَحَ | became |\n| ظَلَّ / بَقِيَ | remained, kept on |\n| مَا زَالَ / لَا يَزَالُ | still is, is still |\n| لَيْسَ | is not (A2.5) |\n\nAll of them make their predicate accusative. مَا زَالَ (past form) and لَا يَزَالُ (present form) are both used for “still”; they can also be followed by a verb.",
+      "examples": {
+        "e1": { "tr": "The weather became hot.", "note": "أَصْبَحَ (originally “to enter the morning”) + accusative حَارًّا." },
+        "e2": { "tr": "My brother became a doctor.", "note": "صَارَ + accusative طَبِيبًا." },
+        "e3": { "tr": "The rain is still heavy.", "note": "مَا زَالَ, literally “has not ceased”, + accusative غَزِيرًا." },
+        "e4": { "tr": "The door stayed open all night.", "note": "ظَلَّ “remained” + accusative مَفْتُوحًا." },
+        "e5": { "tr": "He still works there.", "note": "لَا يَزَالُ followed by a verb instead of an adjective." }
+      }
+    }
+  },
+  "takeaways": [
+    "كَانَ and its sisters keep the subject nominative and make the predicate accusative.",
+    "كَانَ + imperfect = was doing / used to do; كَانَ قَدْ + perfect = had done.",
+    "Sisters: صَارَ / أَصْبَحَ became, ظَلَّ / بَقِيَ remained, مَا زَالَ / لَا يَزَالُ still, لَيْسَ is not."
+  ]
+}

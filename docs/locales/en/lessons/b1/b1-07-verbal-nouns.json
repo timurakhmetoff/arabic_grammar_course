@@ -1,0 +1,59 @@
+{
+  "title": "Verbal nouns (maṣdar)",
+  "summary": "The maṣdar is the noun of an action: “reading”, “entry”, “cooperation”. Form I verbal nouns must be learned; those of the derived forms are fully predictable.",
+  "intro": "The **maṣdar** (الْمَصْدَرُ, “source”) names the action of a verb: قَرَأَ “read” → قِرَاءَةٌ “reading”. It is one of the most frequent word types in written Arabic, especially in the press, where it carries much of the information (“the opening of a new branch”, “the use of the phone”). It is a noun in every respect: it takes the article, case endings, and can be part of an iḍāfa.",
+  "sections": {
+    "form-i": {
+      "title": "Form I verbal nouns: learn them with the verb",
+      "body": "Form I verbs use dozens of maṣdar patterns, so treat the maṣdar as part of the verb's dictionary entry. Some tendencies exist: فِعَالَةٌ for crafts and activities (سِبَاحَةٌ, قِرَاءَةٌ), فُعُولٌ for many verbs of motion (دُخُولٌ, خُرُوجٌ).",
+      "tables": {
+        "form1": {
+          "headers": { "verb": "Verb", "masdar": "Verbal noun", "en": "Meaning" },
+          "rows": [
+            { "en": "read → reading" },
+            { "en": "swim → swimming" },
+            { "en": "enter → entry" },
+            { "en": "eat → eating, food" },
+            { "en": "work → work" },
+            { "en": "go → going" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "Reading is good for the mind.", "note": "قِرَاءَةٌ, maṣdar of قَرَأَ, as the subject of a nominal sentence." },
+        "e2": { "tr": "I like swimming in the sea.", "note": "The maṣdar as object of أُحِبُّ." },
+        "e3": { "tr": "No entry. (lit. entering is forbidden)", "note": "A classic sign: maṣdar + passive participle." },
+        "e4": { "tr": "After the meal we drink tea.", "note": "After the place word بَعْدَ the maṣdar is genitive." },
+        "e5": { "tr": "Working at this company is tiring.", "note": "عَمَلٌ means both the activity “working” and “work, a job”." }
+      }
+    },
+    "derived": {
+      "title": "Derived forms: predictable verbal nouns",
+      "body": "For Forms II–X the maṣdar is (almost) automatic:\n\n| Form | Maṣdar | Example |\n|---|---|---|\n| II | تَفْعِيلٌ | تَعْلِيمٌ education |\n| III | مُفَاعَلَةٌ | مُسَاعَدَةٌ help |\n| IV | إِفْعَالٌ | إِرْسَالٌ sending |\n| V | تَفَعُّلٌ | تَعَلُّمٌ learning |\n| VI | تَفَاعُلٌ | تَعَاوُنٌ cooperation |\n| VII | اِنْفِعَالٌ | اِنْقِطَاعٌ interruption |\n| VIII | اِفْتِعَالٌ | اِجْتِمَاعٌ meeting |\n| X | اِسْتِفْعَالٌ | اِسْتِعْمَالٌ use |",
+      "examples": {
+        "e1": { "tr": "Education is free in our country.", "note": "تَعْلِيمٌ (II), from عَلَّمَ “teach”." },
+        "e2": { "tr": "Thank you for your help.", "note": "مُسَاعَدَةٌ (III), from سَاعَدَ, with the possessive ـكَ: “your helping (me)”." },
+        "e3": { "tr": "Using the phone is forbidden here.", "note": "اِسْتِعْمَالٌ (X) as the first noun of an iḍāfa; its object الْهَاتِفِ is the second noun." },
+        "e4": { "tr": "The meeting ended late.", "note": "اِجْتِمَاعٌ (VIII), the maṣdar of اِجْتَمَعَ, has become the ordinary word for “meeting”." },
+        "e5": { "tr": "Cooperation is necessary for success.", "note": "تَعَاوُنٌ (VI); نَجَاحٌ is a Form I maṣdar of نَجَحَ “succeed”." }
+      }
+    },
+    "uses": {
+      "title": "Using the maṣdar in a sentence",
+      "body": "- It can replace **أَنْ + verb**: أُرِيدُ أَنْ أُسَافِرَ = أُرِيدُ السَّفَرَ.\n- In an iḍāfa, the second noun can be the **object** of the action (كِتَابَةُ الرَّسَائِلِ “the writing of letters”) or its **subject** (نَجَاحُ أَخِي “my brother's success”).\n- After prepositions and place words, it replaces a whole clause: قَبْلَ وُصُولِ الطَّائِرَةِ “before the plane arrived”.",
+      "examples": {
+        "e1": { "tr": "I want to travel to Morocco.", "note": "السَّفَرَ replaces أَنْ أُسَافِرَ." },
+        "e2": { "tr": "We arrived before the plane landed.", "note": "قَبْلَ + maṣdar وُصُولِ + its subject الطَّائِرَةِ in an iḍāfa: a compact equivalent of a clause." },
+        "e3": { "tr": "Letter writing is an art.", "note": "The second noun الرَّسَائِلِ is the object of the action of writing." },
+        "e4": { "tr": "We were delighted at my brother's success.", "note": "The second noun أَخِي is the subject of the action: he succeeded." },
+        "e5": { "tr": "The company decided to open a new branch.", "note": "Typical news style: verb + maṣdar object (فَتْحَ) + its own object (فَرْعٍ)." }
+      }
+    }
+  },
+  "takeaways": [
+    "The maṣdar is the noun of the action; it behaves like any noun.",
+    "Form I maṣdars are unpredictable: learn them with the verb.",
+    "Forms II–X have predictable maṣdars (تَفْعِيلٌ، مُفَاعَلَةٌ، إِفْعَالٌ…).",
+    "A maṣdar can replace أَنْ + verb; in an iḍāfa its partner can be the doer or the object."
+  ]
+}

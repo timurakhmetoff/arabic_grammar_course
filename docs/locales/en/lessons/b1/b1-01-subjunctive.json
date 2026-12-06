@@ -1,0 +1,50 @@
+{
+  "title": "The subjunctive mood",
+  "summary": "After particles such as أَنْ “to, that” and لَنْ “will not”, the imperfect switches to the subjunctive: final -u becomes -a, and endings with -na/-ni lose their nūn.",
+  "intro": "The imperfect verb has three **moods** (Samy calls them its “syntactic markers”): indicative (الْمَرْفُوعُ, *-u*), **subjunctive** (الْمَنْصُوبُ, *-a*) and jussive (الْمَجْزُومُ, sukūn, next lesson). The mood is not a matter of meaning chosen freely: it is **triggered by the particle before the verb**. The subjunctive appears after a small set of particles meaning “that, in order to, so that, until, will not”.",
+  "sections": {
+    "forms": {
+      "title": "How the subjunctive is formed",
+      "body": "Two changes, both at the end of the verb:\n\n1. Final **ḍamma → fatḥa**: يَكْتُبُ → أَنْ يَكْتُبَ.\n2. The endings ـِينَ, ـُونَ, ـَانِ **drop their nūn**: تَكْتُبِينَ → تَكْتُبِي, يَكْتُبُونَ → يَكْتُبُوا (with a silent alif, as in the past), يَكْتُبَانِ → يَكْتُبَا.\n\nThe feminine plural ـْنَ never changes. These five forms that end in nūn are called **the five verbs** (الْأَفْعَالُ الْخَمْسَةُ).",
+      "tables": {
+        "conj": {
+          "headers": { "pron": "Pronoun", "ind": "Indicative", "subj": "Subjunctive (after أَنْ)" }
+        }
+      },
+      "examples": {
+        "e1": { "tr": "I want to drink coffee.", "note": "English “to + verb” is أَنْ + subjunctive: أَشْرَبَ with fatḥa." },
+        "e2": { "tr": "You (f.) must study every day.", "note": "يَجِبُ أَنْ “it is necessary that”. تَدْرُسِينَ loses its nūn: تَدْرُسِي." },
+        "e3": { "tr": "They want to live near the sea.", "note": "يَسْكُنُونَ → يَسْكُنُوا: the nūn drops and a silent alif is written." },
+        "e4": { "tr": "They won't understand this.", "note": "لَنْ (A2.13) takes the subjunctive: يَفْهَمُوا." },
+        "e5": { "tr": "Would you two like to play with us?", "note": "Dual: تَلْعَبَانِ → تَلْعَبَا." }
+      }
+    },
+    "particles": {
+      "title": "The particles that trigger it",
+      "body": "| Particle | Meaning |\n|---|---|\n| أَنْ | that, to (after wanting, being able, needing…) |\n| لَنْ | will not (negative future) |\n| لِـ / لِكَيْ / كَيْ | in order to, so that |\n| حَتَّى | until, so that (of a future or intended goal) |\n\nVerbs and expressions often followed by أَنْ: أَرَادَ want, اِسْتَطَاعَ be able, يَجِبُ must, يُمْكِنُ it is possible, أَحَبَّ like, حَاوَلَ try.",
+      "examples": {
+        "e1": { "tr": "I came to Egypt to learn Arabic.", "note": "لِـ of purpose + subjunctive: لِأَتَعَلَّمَ." },
+        "e2": { "tr": "I study hard so that I pass.", "note": "كَيْ + subjunctive." },
+        "e3": { "tr": "I will wait until you come back.", "note": "حَتَّى + subjunctive for a goal still in the future." },
+        "e4": { "tr": "I will never forget you.", "note": "لَنْ + أَنْسَى (no visible change on a verb in ـَى) + object ـكَ." },
+        "e5": { "tr": "You can sit here.", "note": "يُمْكِنُكَ أَنْ “it is possible for you to”." }
+      }
+    },
+    "an-clause": {
+      "title": "أَنْ + verb as a noun",
+      "body": "أَنْ + verb behaves like a **noun** (the grammarians call it a *maṣdar muʾawwal*, “interpreted verbal noun”). It can be a subject, an object, or follow a preposition, and it can usually be replaced by a verbal noun (lesson B1.7).\n\nأَنْ can also be followed by a **past** verb to refer to a completed event, typically after قَبْلَ / بَعْدَ. In that case the verb stays in the perfect.",
+      "examples": {
+        "e1": { "tr": "It is necessary that we talk.", "note": "The أَنْ-clause is the subject of the sentence: “that we talk is necessary”." },
+        "e2": { "tr": "I read a little before I sleep.", "note": "قَبْلَ أَنْ + subjunctive: أَنَامَ (from the hollow verb نَامَ)." },
+        "e3": { "tr": "We went out after we had eaten.", "note": "بَعْدَ أَنْ + **past** verb for a completed event: no subjunctive." },
+        "e4": { "tr": "I like to read, that is, I like reading.", "note": "أَنْ أَقْرَأَ “to read” and the verbal noun الْقِرَاءَةَ “reading” are interchangeable here." }
+      }
+    }
+  },
+  "takeaways": [
+    "Subjunctive: -u → -a, and the five verbs drop their nūn (ـِي ـُوا ـَا).",
+    "Triggered by أَنْ, لَنْ, لِـ, كَيْ, لِكَيْ, حَتَّى.",
+    "أَنْ + verb works as a noun and can often be replaced by a verbal noun.",
+    "After بَعْدَ أَنْ a completed event is expressed with the past tense."
+  ]
+}

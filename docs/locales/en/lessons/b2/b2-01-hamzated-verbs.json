@@ -1,0 +1,44 @@
+{
+  "title": "Hamzated verbs",
+  "summary": "Verbs with hamza as a root letter conjugate regularly. What changes is the spelling of the hamza's seat, plus a few short imperatives (خُذْ، كُلْ).",
+  "intro": "Grammarians divide verbs into **sound** verbs (all root letters are strong consonants) and **weak** verbs (a root letter is و or ي, or two root letters are identical). Hamzated verbs sit in between: hamza is a real consonant, so they are basically regular, but the hamza has to be written on the right seat (A1.3), and a few very common verbs have contracted forms.",
+  "sections": {
+    "initial": {
+      "title": "Initial hamza: akhadha, akala",
+      "body": "Two things to watch:\n\n- In the 1st person imperfect, أَ + أْ would give two hamzas in a row; they merge into **آ**: أَأْخُذُ → آخُذُ “I take”.\n- Three very common verbs form **short imperatives** without the hamza: أَخَذَ → خُذْ “take!”, أَكَلَ → كُلْ “eat!”, أَمَرَ → مُرْ “order!”.\n\nOther persons are regular: يَأْخُذُ, تَأْكُلُ.",
+      "examples": {
+        "e1": { "tr": "I take the bus every day.", "note": "آخُذُ = أَأْخُذُ: the two hamzas fuse into an alif with madda." },
+        "e2": { "tr": "We ate at a Lebanese restaurant.", "note": "The past tense of أَكَلَ is completely regular." },
+        "e3": { "tr": "Take the medicine after eating.", "note": "Short imperative خُذْ, with helping kasra before the article." },
+        "e4": { "tr": "Eat and drink! (to a group)", "note": "كُلُوا, plural of كُلْ, beside the regular اِشْرَبُوا (its alif silent after وَ)." },
+        "e5": { "tr": "I hope to see you soon.", "note": "أَمَلَ / يَأْمُلُ “hope”: 1st person آمُلُ." }
+      }
+    },
+    "medial": {
+      "title": "Medial hamza: saʾala",
+      "body": "With hamza in the middle, the verb is regular, but its seat changes with the vowels: سَأَلَ, يَسْأَلُ, سُئِلَ (passive). The imperative is اِسْأَلْ, and in classical style also the short form سَلْ.",
+      "examples": {
+        "e1": { "tr": "He asked me about your address.", "note": "سَأَلَ عَنْ “ask about”, with the object suffix ـنِي." },
+        "e2": { "tr": "Ask the teacher.", "note": "Regular imperative اِسْأَلْ, sukūn on the hamza turning into kasra before the article." },
+        "e3": { "tr": "Children ask lots of questions.", "note": "يَسْأَلُ + cognate noun أَسْئِلَةً (plural of سُؤَالٌ, hamza on yāʾ before kasra)." },
+        "e4": { "tr": "I'm fed up with waiting.", "note": "سَئِمَ “be weary of”: the kasra on the hamza puts it on a yāʾ seat." }
+      }
+    },
+    "final": {
+      "title": "Final hamza: qaraʾa, badaʾa",
+      "body": "Final-hamza verbs are regular too. Watch the seat in different forms: قَرَأَ, قَرَأْتُ, يَقْرَأُ, يَقْرَؤُونَ (on wāw before ū). In the jussive the hamza carries sukūn: لَمْ يَقْرَأْ.",
+      "examples": {
+        "e1": { "tr": "I read the newspaper in the morning.", "note": "قَرَأْتُ: hamza on alif with sukūn." },
+        "e2": { "tr": "The students read aloud.", "note": "يَقْرَؤُونَ: the ḍamma-like ū pulls the hamza onto wāw. عَالٍ “high” is a defective adjective (C1)." },
+        "e3": { "tr": "The lesson began on time.", "note": "بَدَأَ “begin”, regular in the past." },
+        "e4": { "tr": "The film hasn't started yet.", "note": "Jussive يَبْدَأْ, with the sukūn turning into kasra before the article. بَعْدُ “yet”." },
+        "e5": { "tr": "Did you (f.) read my letter?", "note": "قَرَأْتِ: the endings are the usual ones." }
+      }
+    }
+  },
+  "takeaways": [
+    "Hamzated verbs are regular; only the hamza's seat changes.",
+    "1st person imperfect of initial-hamza verbs: أَ + أْ → آ (آخُذُ، آكُلُ).",
+    "Short imperatives: خُذْ، كُلْ، مُرْ (and classical سَلْ)."
+  ]
+}

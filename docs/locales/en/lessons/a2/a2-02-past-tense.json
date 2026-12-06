@@ -1,0 +1,67 @@
+{
+  "title": "The past tense (perfect)",
+  "summary": "The Arabic past tense (al-māḍī) is formed by adding endings to a stem. The bare form كَتَبَ “he wrote” is also the form you find in the dictionary.",
+  "intro": "Arabic verbs have two basic tenses: the **perfect** (الْمَاضِي) for completed actions, mostly translated by the English past, and the **imperfect** (الْمُضَارِعُ), covered in the next lesson. The perfect is the simpler of the two: a **stem** followed by a **suffix** that shows who did the action.\n\nThe 3rd person masculine singular, كَتَبَ “he wrote”, has no visible ending beyond its final fatḥa. It is the citation form of every verb: dictionaries list verbs under it, and English glosses translate it as an infinitive (“kataba: to write”).",
+  "sections": {
+    "singular": {
+      "title": "The endings: I, you, he, she",
+      "body": "Take the stem كَتَبْـ and add the endings below. Notice how they echo the independent pronouns: ـتُ / أَنَا… The ending ـتُ (“I”) and ـتَ (“you, m.”) differ only in their vowel, so read the red marks carefully.",
+      "tables": {
+        "conj": {
+          "headers": { "pron": "Pronoun", "verb": "Verb", "tl": "Transliteration", "en": "Meaning" },
+          "rows": [
+            { "en": "I wrote" },
+            { "en": "you (m.) wrote" },
+            { "en": "you (f.) wrote" },
+            { "en": "he wrote" },
+            { "en": "she wrote" },
+            { "en": "we wrote" },
+            { "en": "you (m. pl.) wrote" },
+            { "en": "you (f. pl.) wrote" },
+            { "en": "they (m.) wrote" },
+            { "en": "they (f.) wrote" },
+            { "en": "you two wrote" },
+            { "en": "they two (m.) wrote" },
+            { "en": "they two (f.) wrote" }
+          ]
+        }
+      },
+      "after": "> Because the ending already shows the subject, the pronoun is normally **left out**: كَتَبْتُ alone means “I wrote”. Add أَنَا only for emphasis or contrast.",
+      "examples": {
+        "e1": { "tr": "I wrote a long letter.", "note": "ـتُ (ḍamma) = “I”. The object رِسَالَةً is accusative, and so is its adjective." },
+        "e2": { "tr": "Did you (m.) read the book?", "note": "ـتَ (fatḥa) = “you, m.”. Questions about the past use هَلْ in the usual way." },
+        "e3": { "tr": "Where did you (f.) live in Cairo?", "note": "ـتِ (kasra) = “you, f.”." },
+        "e4": { "tr": "The professor entered the classroom.", "note": "“He” form with a noun subject after it: دَخَلَ الْأُسْتَاذُ. The verb دَخَلَ takes a direct object (الْفَصْلَ), not “into”." },
+        "e5": { "tr": "Salmā went to the university.", "note": "ـَتْ = “she”. Its sukūn would meet the article in other sentences and turn into kasra (see example 3 of section 3)." }
+      }
+    },
+    "plural-dual": {
+      "title": "Plural and dual endings",
+      "body": "The plural and dual endings follow the same logic. Two spelling points:\n\n- the ending ـُوا (“they, m.”) is written with a silent alif after the wāw;\n- when a word beginning with hamzat al-waṣl follows ـتُمْ, the sukūn becomes ḍamma: فَهِمْتُمُ الدَّرْسَ.\n\nIn this section the subject comes **before** the verb, so the verb shows full plural or dual agreement. The next lessons explain what changes when the verb comes first.",
+      "examples": {
+        "e1": { "tr": "We came back from the market late.", "note": "ـنَا = “we”, the same form as the possessive “our”. مُتَأَخِّرِينَ “late” describes the state of the subject (a ḥāl, B2)." },
+        "e2": { "tr": "Did you (pl.) understand the lesson?", "note": "ـتُمْ = “you, pl.”, with helping ḍamma before the article: *fahimtumu d-darsa*." },
+        "e3": { "tr": "The students studied a lot.", "note": "Subject first, then the verb with ـُوا: full plural agreement." },
+        "e4": { "tr": "The girls played in the garden.", "note": "ـْنَ = “they, f.”, used for groups made up only of women." },
+        "e5": { "tr": "The two boys drank the juice.", "note": "Dual subject first, dual verb ـَا: شَرِبَا. Its long ā is shortened in speech before the article." }
+      }
+    },
+    "vowel-types": {
+      "title": "Three vowel types: faʿala, faʿila, faʿula",
+      "body": "Basic (Form I) verbs differ in the vowel of their **middle root letter**: فَعَلَ (most common), فَعِلَ, or فَعُلَ. You have to learn it with each verb, just as English speakers learn *sing/sang*. There are tendencies:\n\n- **faʿala**: most action verbs: فَتَحَ open, ذَهَبَ go, كَتَبَ write;\n- **faʿila**: many verbs of states, feelings and perception: فَرِحَ be happy, عَلِمَ know, شَرِبَ drink;\n- **faʿula**: qualities, “to become…”: كَبُرَ grow big, صَعُبَ be difficult.\n\nThe endings are identical for all three.",
+      "examples": {
+        "e1": { "tr": "The guard opened the door.", "note": "فَتَحَ: a faʿala verb of action." },
+        "e2": { "tr": "I learned the news from my friend.", "note": "عَلِمَ (faʿila) means “to know, to come to know”." },
+        "e3": { "tr": "The mother was delighted with the gift.", "note": "فَرِحَ (faʿila), a feeling. The sukūn of ـَتْ becomes kasra before the article: *fariḥati l-ʾummu*." },
+        "e4": { "tr": "The children grew up quickly.", "note": "كَبُرَ (faʿula) “to become big”, from the same root as the adjective كَبِيرٌ. The verb comes first and stays singular (next lesson)." },
+        "e5": { "tr": "The exam was hard for us.", "note": "صَعُبَ (faʿula) “to be difficult”, related to صَعْبٌ “difficult”." }
+      }
+    }
+  },
+  "takeaways": [
+    "Past = stem + subject suffix: ـتُ ـتَ ـتِ ـَ ـَتْ ـنَا ـتُمْ ـتُنَّ ـُوا ـْنَ.",
+    "The suffix shows the subject, so pronouns are usually omitted.",
+    "The 3rd masc. singular (كَتَبَ) is the dictionary form.",
+    "Form I verbs come in three vowel types: faʿala, faʿila, faʿula."
+  ]
+}

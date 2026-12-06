@@ -1,0 +1,45 @@
+{
+  "title": "Inna and her sisters",
+  "summary": "إِنَّ, أَنَّ, لٰكِنَّ, لَعَلَّ, لَيْتَ and كَأَنَّ introduce a nominal sentence and put its subject into the accusative. The predicate stays nominative: the mirror image of kāna.",
+  "intro": "**Inna and her sisters** (إِنَّ وَأَخَوَاتُهَا) are particles placed before a nominal sentence. They do the opposite of كَانَ:\n\n| | Subject | Predicate |\n|---|---|---|\n| كَانَ and sisters | nominative | **accusative** |\n| إِنَّ and sisters | **accusative** | nominative |\n\nThe subject must come immediately after the particle, or be attached to it as a pronoun suffix: إِنَّهُ, أَنَّكَ, لٰكِنَّنِي.",
+  "sections": {
+    "inna-anna": {
+      "title": "inna and anna",
+      "body": "- **إِنَّ** opens a sentence and adds emphasis or formality, often untranslatable (“indeed, truly”). It is also used after قَالَ “said” to introduce reported speech.\n- **أَنَّ** means “that” after verbs of knowing, hearing, thinking: أَعْرِفُ أَنَّ… “I know that…”.\n\nDo not confuse أَنَّ (+ noun, accusative) with أَنْ (+ verb, subjunctive).",
+      "examples": {
+        "e1": { "tr": "Knowledge is light (indeed).", "note": "إِنَّ makes الْعِلْمَ accusative; the predicate نُورٌ stays nominative." },
+        "e2": { "tr": "The students are hard-working.", "note": "The masculine plural subject takes its accusative form: الطُّلَّابَ (broken plural, -a)." },
+        "e3": { "tr": "I know that the matter is difficult.", "note": "أَنَّ “that” after a verb of knowing; الْمَسْأَلَةَ accusative." },
+        "e4": { "tr": "He said that he was ill.", "note": "After قَالَ, إِنَّ (not أَنَّ) introduces the content. The subject is the suffix ـهُ." },
+        "e5": { "tr": "I heard that you had travelled.", "note": "أَنَّ + suffix ـكَ, followed by a verbal predicate." }
+      }
+    },
+    "sisters": {
+      "title": "The sisters: but, perhaps, if only, as if",
+      "body": "| Particle | Meaning |\n|---|---|\n| لٰكِنَّ | but |\n| لَعَلَّ | perhaps, hopefully |\n| لَيْتَ | if only, I wish |\n| كَأَنَّ | as if, as though |\n\nلٰكِنَّ contains a dagger alif: *lākinna*. The light form لٰكِنْ (without shadda) is not one of the sisters: it is followed by an ordinary sentence.",
+      "examples": {
+        "e1": { "tr": "The house is small, but it is beautiful.", "note": "لٰكِنَّ + pronoun suffix ـهُ as subject, then the nominative predicate." },
+        "e2": { "tr": "Perhaps the weather will improve tomorrow.", "note": "لَعَلَّ expresses hope; الْجَوَّ is accusative." },
+        "e3": { "tr": "If only youth would return one day!", "note": "لَيْتَ for an unrealistic wish; a famous line of classical poetry." },
+        "e4": { "tr": "It is as if the moon were a lamp in the sky.", "note": "كَأَنَّ introduces a comparison: الْقَمَرَ accusative, مِصْبَاحٌ nominative." },
+        "e5": { "tr": "He seems tired. (lit. it seems as if he is tired)", "note": "يَبْدُو كَأَنَّ is a common way of saying “it seems that”." }
+      }
+    },
+    "word-order": {
+      "title": "Fronted predicates and the lām of emphasis",
+      "body": "If the predicate is a prepositional or adverbial phrase, it may come **between** إِنَّ and its subject, and the subject is still accusative: إِنَّ فِي الْبَيْتِ ضُيُوفًا “there are guests in the house”.\n\nFor extra emphasis, a **لَـ** may be prefixed to the predicate when it comes after the subject: إِنَّ هٰذَا لَخَبَرٌ عَجِيبٌ “this is truly strange news”.",
+      "examples": {
+        "e1": { "tr": "There are guests in the house.", "note": "Fronted predicate فِي الْبَيْتِ; the delayed subject ضُيُوفًا is accusative." },
+        "e2": { "tr": "This is truly amazing news.", "note": "The emphatic لَـ is joined to the predicate: لَخَبَرٌ." },
+        "e3": { "tr": "Truly, with hardship comes ease. (Qurʾān 94:6)", "note": "Fronted adverbial مَعَ الْعُسْرِ, then the accusative subject يُسْرًا." },
+        "e4": { "tr": "I found out that he had a problem.", "note": "أَنَّ + fronted predicate عِنْدَهُ + accusative subject مُشْكِلَةً." }
+      }
+    }
+  },
+  "takeaways": [
+    "إِنَّ and sisters: subject accusative, predicate nominative.",
+    "إِنَّ opens a sentence and follows قَالَ; أَنَّ means “that” after other verbs.",
+    "Sisters: لٰكِنَّ but, لَعَلَّ perhaps, لَيْتَ if only, كَأَنَّ as if.",
+    "A prepositional predicate can come first; the subject is still accusative."
+  ]
+}

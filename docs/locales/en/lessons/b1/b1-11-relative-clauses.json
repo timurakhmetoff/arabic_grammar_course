@@ -1,0 +1,58 @@
+{
+  "title": "Relative clauses",
+  "summary": "After a definite noun, “who / which / that” is الَّذِي and its forms. After an indefinite noun, no relative word is used at all. Inside the clause, a pronoun usually refers back to the noun.",
+  "intro": "A relative clause (صِلَةُ الْمَوْصُولِ) describes a noun with a whole sentence: “the man **who works here**”. Arabic relative clauses follow three rules that differ from English:\n\n1. the relative pronoun **agrees** with its noun in gender and number;\n2. it is used **only after definite nouns**;\n3. the clause usually contains a **returning pronoun** (عَائِدٌ) that points back to the noun: “the book that you bought **it**”.",
+  "sections": {
+    "definite": {
+      "title": "After a definite noun: alladhī",
+      "body": "Choose the form that matches the noun. Like an adjective, the relative pronoun is definite (it contains the article). The returning pronoun is obligatory when the noun is the object of the clause or follows a preposition inside it; when it is the subject, the verb ending is enough.",
+      "tables": {
+        "forms": {
+          "headers": { "ar": "Form", "tl": "Transliteration", "use": "Use" },
+          "rows": [
+            { "use": "masc. singular" },
+            { "use": "fem. singular; non-human plurals" },
+            { "use": "masc. dual (acc./gen. اللَّذَيْنِ)" },
+            { "use": "fem. dual (acc./gen. اللَّتَيْنِ)" },
+            { "use": "masc. plural (people)" },
+            { "use": "fem. plural (people); also اللَّاتِي" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "The man who works here is Egyptian.", "note": "The man is the subject of يَعْمَلُ, so no returning pronoun is needed." },
+        "e2": { "tr": "I read the book that you bought.", "note": "Returning pronoun ـهُ on the verb: “that you bought it”. Its alif is silent: *lladhi shtaraytahu*." },
+        "e3": { "tr": "The girl whom I saw is Samīr's sister.", "note": "الَّتِي for a feminine noun; returning pronoun ـهَا." },
+        "e4": { "tr": "The students who passed are happy.", "note": "الَّذِينَ for a human masculine plural." },
+        "e5": { "tr": "The city where I was born is beautiful.", "note": "English “where” = الَّتِي … فِيهَا “which … in it”." }
+      }
+    },
+    "indefinite": {
+      "title": "After an indefinite noun: no relative pronoun",
+      "body": "If the noun is indefinite, the clause follows it **directly**, with no relative word. The clause works like an adjective, and the returning pronoun rules are the same.",
+      "examples": {
+        "e1": { "tr": "I have a friend who lives in Paris.", "note": "صَدِيقٌ is indefinite, so the clause يَسْكُنُ… follows with no الَّذِي." },
+        "e2": { "tr": "I read a book that I liked a lot.", "note": "أَعْجَبَنِي “it pleased me”: the book is the subject of the clause." },
+        "e3": { "tr": "This is a problem that has no solution.", "note": "Returning pronoun in لَهَا. لَا حَلَّ is the “absolute negation” lā: “no solution at all”." },
+        "e4": { "tr": "I am looking for a flat with three rooms.", "note": "Literally “a flat in it are three rooms”: the clause is a nominal sentence." }
+      }
+    },
+    "man-ma": {
+      "title": "man and mā: “whoever, what”",
+      "body": "When there is no noun to refer to, use **مَنْ** “the one who, whoever” for people and **مَا** “what, whatever” for things. They do not change form.",
+      "examples": {
+        "e1": { "tr": "I don't know who wrote this.", "note": "مَنْ “the person who”." },
+        "e2": { "tr": "I understood what you said.", "note": "مَا “that which”. قُلْتَ is the past of the hollow verb قَالَ." },
+        "e3": { "tr": "Take what you want.", "note": "مَا + imperfect: “whatever you want”." },
+        "e4": { "tr": "I thank everyone who helped me.", "note": "كُلَّ مَنْ “everyone who”." },
+        "e5": { "tr": "Some students study at night.", "note": "مِنْ … مَنْ “among… there are those who”: a common idiom." }
+      }
+    }
+  },
+  "takeaways": [
+    "Definite noun + الَّذِي / الَّتِي / الَّذِينَ… (agreeing with the noun) + clause.",
+    "Indefinite noun + clause directly, with no relative pronoun.",
+    "The clause contains a returning pronoun unless the noun is its subject.",
+    "مَنْ = (the one) who; مَا = what, whatever."
+  ]
+}

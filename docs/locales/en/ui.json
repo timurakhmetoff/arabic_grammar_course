@@ -1,0 +1,45 @@
+{
+  "site": { "title": "Arabic Grammar" },
+  "a11y": { "skip": "Skip to content", "menu": "Menu" },
+  "settings": {
+    "language": "Language",
+    "transliteration": "Transliteration",
+    "theme": "Toggle dark mode"
+  },
+  "nav": { "home": "Overview", "course": "Course", "soon": "soon" },
+  "home": {
+    "eyebrow": "Modern Standard Arabic · CEFR A1–C2",
+    "title": "Arabic grammar, from the alphabet to classical rhetoric",
+    "lede": "A structured course in clear, plain English. Every Arabic word is fully vocalised, and every rule comes with worked examples and a grammatical breakdown.",
+    "start": "Start with A1",
+    "continue": "Continue where you left off",
+    "syllabus": "Browse the syllabus",
+    "howToRead": "How to read the Arabic in this course",
+    "howToReadBody": "Letters are printed in black; the **vowel signs and other diacritics are printed in red**, so you can always tell the consonant skeleton apart from the vowels. Each example gives the Arabic, a transliteration (you can hide it with the **Aa** button), a translation, and a short note explaining the grammar.",
+    "sampleTr": "Knowledge is light.",
+    "levels": "Levels"
+  },
+  "progress": {
+    "markDone": "Mark lesson as complete",
+    "done": "Completed",
+    "completedOf": "{done} of {total} lessons completed",
+    "lessonsPlanned": "{total} lessons planned"
+  },
+  "lesson": {
+    "lessonN": "Lesson {n}",
+    "onThisPage": "On this page",
+    "grammar": "Grammar",
+    "keyPoints": "Key points",
+    "sources": "Reference works consulted",
+    "previous": "Previous",
+    "next": "Next",
+    "pager": "Lesson navigation",
+    "planned": "This lesson is part of the planned syllabus and has not been written yet.",
+    "backToLevel": "Back to {level}",
+    "fallbackNotice": "This lesson is not yet translated into your language, so it is shown in English."
+  },
+  "errors": {
+    "notFound": "Page not found",
+    "load": "Something went wrong while loading this page"
+  }
+}

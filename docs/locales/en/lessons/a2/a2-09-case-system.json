@@ -1,0 +1,58 @@
+{
+  "title": "The case system in practice",
+  "summary": "Arabic nouns have three cases, nominative, accusative and genitive, shown by their endings. This lesson collects the triggers you have met so far into one system.",
+  "intro": "Case endings (الْإِعْرَابُ) show a noun's role in the sentence. You have been using them since A1; now it is time to see the whole picture.\n\n| Case | Arabic name | Basic ending | Main uses |\n|---|---|---|---|\n| Nominative | الرَّفْعُ | ـُ / ـٌ | subject, mubtadaʾ and khabar |\n| Accusative | النَّصْبُ | ـَ / ـً | object, adverbs, predicate of لَيْسَ |\n| Genitive | الْجَرُّ | ـِ / ـٍ | after prepositions, second noun of an iḍāfa |\n\nIn everyday speech and in unvowelled writing most of these endings are not pronounced or written, but they remain essential for reading vocalised texts, the Qurʾān and poetry, and for formal speech.",
+  "sections": {
+    "nominative": {
+      "title": "The nominative: subjects",
+      "body": "The nominative is the default case: the subject of a verb, and both parts of a basic nominal sentence. The table shows how each noun type marks the three cases. Note that the dual, sound plurals and diptotes have only **two** distinct forms.",
+      "tables": {
+        "overview": {
+          "headers": { "type": "Noun type", "nom": "Nominative", "acc": "Accusative", "gen": "Genitive" },
+          "rows": [
+            { "type": "Singular, indefinite" },
+            { "type": "Singular, definite" },
+            { "type": "Dual" },
+            { "type": "Masculine sound plural" },
+            { "type": "Feminine sound plural" },
+            { "type": "Diptote (no tanwīn)" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "The student is hard-working.", "note": "Mubtadaʾ and khabar, both nominative." },
+        "e2": { "tr": "The train arrived late.", "note": "الْقِطَارُ is the subject (fāʿil) of the verb: nominative. مُتَأَخِّرًا is accusative (a ḥāl, B2)." },
+        "e3": { "tr": "The teachers are busy.", "note": "Masculine plural nominative: ـُونَ on both words." },
+        "e4": { "tr": "The two guests arrived.", "note": "Dual nominative: ـَانِ." }
+      }
+    },
+    "accusative": {
+      "title": "The accusative: objects and adverbs",
+      "body": "The accusative marks:\n\n- the **direct object** of a verb;\n- many **adverbs** of time, place and manner: لَيْلًا “at night”, جِدًّا “very”;\n- set expressions: شُكْرًا “thanks”, أَهْلًا “welcome”;\n- the predicate of لَيْسَ (and, at B1, of كَانَ and the subject of إِنَّ).\n\nRemember: the feminine sound plural uses kasra in the accusative.",
+      "examples": {
+        "e1": { "tr": "I drank the water.", "note": "Definite object: الْمَاءَ with fatḥa." },
+        "e2": { "tr": "I saw a man in the street.", "note": "Indefinite object: رَجُلًا with *-an* and the extra alif." },
+        "e3": { "tr": "We arrived at night.", "note": "Adverb of time in the accusative: لَيْلًا." },
+        "e4": { "tr": "Thank you very much.", "note": "A fixed expression: both words accusative." },
+        "e5": { "tr": "I met the (male and female) engineers.", "note": "Two objects: ـِينَ for the masculine plural, ـَاتِ (kasra!) for the feminine plural." }
+      }
+    },
+    "genitive": {
+      "title": "The genitive: after prepositions and in iḍāfa",
+      "body": "The genitive has exactly two triggers at this stage: a **preposition** (or place word) before the noun, and being the **second noun of an iḍāfa**. Diptotes such as أَحْمَدُ show the genitive with fatḥa unless they have the article or are themselves the first noun of an iḍāfa.",
+      "examples": {
+        "e1": { "tr": "I went to the doctor.", "note": "After إِلَى: الطَّبِيبِ." },
+        "e2": { "tr": "I read Aḥmad's book.", "note": "أَحْمَدَ is the second noun of an iḍāfa, so genitive; as a diptote it shows fatḥa." },
+        "e3": { "tr": "I spoke with the two directors.", "note": "Dual genitive after مَعَ: ـَيْنِ." },
+        "e4": { "tr": "I lived in a beautiful city.", "note": "Indefinite genitive ـٍ, copied by the adjective." },
+        "e5": { "tr": "The family house is close to the sea.", "note": "Both triggers: الْعَائِلَةِ is the second noun of an iḍāfa; الْبَحْرِ follows مِنْ." }
+      }
+    }
+  },
+  "takeaways": [
+    "Nominative: subjects, mubtadaʾ, khabar.",
+    "Accusative: objects, adverbs, set expressions, predicate of لَيْسَ.",
+    "Genitive: after prepositions and as the second noun of an iḍāfa.",
+    "Duals, sound plurals and diptotes have only two case forms."
+  ]
+}

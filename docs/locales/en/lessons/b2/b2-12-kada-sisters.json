@@ -1,0 +1,43 @@
+{
+  "title": "Verbs of approximation and beginning",
+  "summary": "كَادَ “almost”, أَوْشَكَ “be about to”, عَسَى “perhaps”, and the verbs of starting (بَدَأَ، أَخَذَ، جَعَلَ، شَرَعَ) are followed by an imperfect verb, not by a noun.",
+  "intro": "Classical grammar treats these verbs as relatives of كَانَ (أَفْعَالُ الْمُقَارَبَةِ وَالرَّجَاءِ وَالشُّرُوعِ, “verbs of nearness, hope and beginning”). Like كَانَ they have a subject and a predicate, but their predicate is always an **imperfect verb**. They add a shade of meaning to that verb: *almost* doing it, *hopefully* doing it, *starting* to do it.",
+  "sections": {
+    "approximation": {
+      "title": "Almost, about to, perhaps",
+      "body": "| Verb | Meaning | Construction |\n|---|---|---|\n| كَادَ / يَكَادُ | almost, nearly | + imperfect (usually without أَنْ) |\n| أَوْشَكَ / يُوشِكُ | be about to | + أَنْ + subjunctive (or imperfect) |\n| عَسَى | perhaps, may it be that | + أَنْ + subjunctive |\n\nكَادَ is a hollow verb: كِدْتُ “I almost”, يَكَادُ. عَسَى does not conjugate in modern use.",
+      "examples": {
+        "e1": { "tr": "I almost missed the train. (lit. the train almost passed me)", "note": "كَادَ + imperfect يَفُوتُ + object ـنِي." },
+        "e2": { "tr": "I nearly forgot our appointment.", "note": "كِدْتُ (short stem) + أَنْسَى." },
+        "e3": { "tr": "The year is about to end.", "note": "أَوْشَكَ + أَنْ + subjunctive يَنْتَهِيَ." },
+        "e4": { "tr": "Hopefully the news is true.", "note": "عَسَى أَنْ + subjunctive; the predicate of يَكُونَ is accusative." },
+        "e5": { "tr": "Tears almost flowed from her eyes.", "note": "Feminine كَادَتْ for a non-human plural subject, then تَسِيلُ." }
+      }
+    },
+    "beginning": {
+      "title": "Verbs of beginning",
+      "body": "Several verbs mean “began to…” when followed by an imperfect verb **without أَنْ**: بَدَأَ, أَخَذَ (lit. “took”), جَعَلَ (lit. “made”), شَرَعَ, and the literary طَفِقَ. Both verbs agree with the subject.",
+      "examples": {
+        "e1": { "tr": "The child began to walk.", "note": "بَدَأَ + imperfect يَمْشِي." },
+        "e2": { "tr": "The boy started crying.", "note": "أَخَذَ “took” here means “began”." },
+        "e3": { "tr": "The audience began to applaud.", "note": "جَعَلَ + imperfect: typical of narrative." },
+        "e4": { "tr": "The government has started building a new bridge.", "note": "شَرَعَ “undertake”, common in formal and news style." }
+      }
+    },
+    "negated": {
+      "title": "Negated kāda: hardly, scarcely",
+      "body": "Negated, كَادَ means “hardly, scarcely”:\n\n- **لَا يَكَادُ** + imperfect = “can hardly”;\n- **مَا كَادَ / لَمْ يَكَدْ … حَتَّى** = “hardly had … when…”, a very common narrative construction.",
+      "examples": {
+        "e1": { "tr": "Hardly had I arrived when it began to rain.", "note": "مَا كِدْتُ … حَتَّى + past." },
+        "e2": { "tr": "I can hardly believe my eyes.", "note": "لَا أَكَادُ + imperfect. عَيْنَيَّ = dual عَيْنَيْنِ + ـِي “my”." },
+        "e3": { "tr": "He had barely gone out when the phone rang.", "note": "لَمْ يَكَدْ (jussive of يَكَادُ) + indicative يَخْرُجُ … حَتَّى." },
+        "e4": { "tr": "The sound can scarcely be heard.", "note": "لَا يَكَادُ + passive imperfect يُسْمَعُ." }
+      }
+    }
+  },
+  "takeaways": [
+    "كَادَ + imperfect = almost; أَوْشَكَ أَنْ = about to; عَسَى أَنْ = perhaps, hopefully.",
+    "بَدَأَ، أَخَذَ، جَعَلَ، شَرَعَ + imperfect = began to.",
+    "لَا يَكَادُ = hardly; مَا كَادَ / لَمْ يَكَدْ … حَتَّى = hardly had … when."
+  ]
+}

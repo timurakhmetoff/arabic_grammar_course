@@ -1,0 +1,43 @@
+{
+  "title": "Complex conditional particles",
+  "summary": "Besides إِنْ, a family of conditional nouns (whoever, whatever, wherever, whenever) puts both verbs in the jussive. Other conditionals (كُلَّمَا، لَمَّا، لَوْلَا، أَمَّا) take ordinary verbs, and a command can imply a condition.",
+  "intro": "Classical grammar divides conditional words into those that **put the verbs in the jussive** (أَدَوَاتُ الشَّرْطِ الْجَازِمَةُ) and those that **do not** (غَيْرُ الْجَازِمَةِ). The jussive set extends إِنْ (B2.10) with **conditional nouns** that also play a role in the sentence (subject, object, adverb):\n\n| Word | Meaning |\n|---|---|\n| مَنْ | whoever |\n| مَا / مَهْمَا | whatever |\n| مَتَى | whenever |\n| أَيْنَمَا / حَيْثُمَا | wherever |\n| كَيْفَمَا | however |\n| أَيُّ | whichever |\n\nThe rules on فَـ in the answer (B2.10) apply to all of them.",
+  "sections": {
+    "jazim": {
+      "title": "Conditional nouns with the jussive",
+      "body": "Both the condition and the answer are in the **jussive** (or the past tense). Unlike إِنْ, these words have their own iʿrāb: in مَنْ يَجْتَهِدْ يَنْجَحْ, مَنْ is the subject (مُبْتَدَأٌ) of the whole sentence.",
+      "examples": {
+        "e1": { "tr": "Whoever strives will succeed.", "note": "مَنْ: اِسْمُ شَرْطٍ جَازِمٌ مَبْنِيٌّ عَلَى السُّكُونِ فِي مَحَلِّ رَفْعٍ مُبْتَدَأٌ. Both verbs are jussive." },
+        "e2": { "tr": "You reap what you sow.", "note": "مَا here is the object of تَزْرَعْ: فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ." },
+        "e3": { "tr": "Whatever you do, I won't be angry with you.", "note": "The answer contains لَنْ, so it takes فَـ and its verb is subjunctive." },
+        "e4": { "tr": "Wherever you go, I'll go with you.", "note": "أَيْنَمَا = أَيْنَ + مَا, an adverb of place in the accusative position." },
+        "e5": { "tr": "Whenever you come to me, I will honour you.", "note": "تَأْتِ (jussive of تَأْتِي, final ī dropped) + ـنِي; أُكْرِمْ + ـكَ." }
+      }
+    },
+    "non-jazim": {
+      "title": "Conditionals without the jussive",
+      "body": "- **كُلَّمَا** “every time that”: past verbs in both clauses.\n- **لَمَّا** + past “when (after)”: a single past event.\n- **لَوْلَا** + nominative noun or pronoun: “were it not for”; answer with لَـ.\n- **أَمَّا … فَـ** “as for”: a conditional of topic; فَـ is obligatory in the answer.",
+      "examples": {
+        "e1": { "tr": "The more I read, the more I learn.", "note": "كُلَّمَا + past, answer in the past: “every time I read, I increased in knowledge”." },
+        "e2": { "tr": "When I got home, I slept.", "note": "لَمَّا + past for a single completed event (not the jussive لَمَّا “not yet”)." },
+        "e3": { "tr": "If it weren't for you, I would have been lost.", "note": "لَوْلَا + independent pronoun أَنْتَ, answer لَـ + ضِعْتُ." },
+        "e4": { "tr": "As for the diligent, they succeed.", "note": "أَمَّا sets the condition; فَـ opens the answer." }
+      }
+    },
+    "implied": {
+      "title": "The implied condition: command + jussive",
+      "body": "After an **imperative**, a prohibition or certain requests, a verb in the **jussive** expresses the result of an implied condition: اُدْرُسْ تَنْجَحْ “study (and if you do) you will succeed”. Grammarians say the jussive is the answer to an implied إِنْ (جَوَابُ الطَّلَبِ). Compare the indicative, which simply describes: اُدْرُسْ، تَنْجَحُ “study, you are succeeding”.",
+      "examples": {
+        "e1": { "tr": "Study and you will succeed.", "note": "تَنْجَحْ is jussive: “if you study, you will succeed”." },
+        "e2": { "tr": "Visit me and I will honour you.", "note": "Imperative زُرْ + ـنِي; answer أُكْرِمْ in the jussive." },
+        "e3": { "tr": "Ask and you will know.", "note": "A proverb-like use of the implied condition." },
+        "e4": { "tr": "Will you visit us? (If so) we will honour you.", "note": "A question can also trigger it: نُكْرِمْ is jussive." }
+      }
+    }
+  },
+  "takeaways": [
+    "Conditional nouns مَنْ، مَا، مَهْمَا، مَتَى، أَيْنَمَا، حَيْثُمَا، كَيْفَمَا، أَيُّ take the jussive in both clauses.",
+    "كُلَّمَا، لَمَّا (+ past), لَوْلَا, أَمَّا … فَـ do not take the jussive.",
+    "Command + jussive = implied condition (جَوَابُ الطَّلَبِ)."
+  ]
+}

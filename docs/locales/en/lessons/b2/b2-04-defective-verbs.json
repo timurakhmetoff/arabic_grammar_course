@@ -1,0 +1,56 @@
+{
+  "title": "Defective verbs (final w / y)",
+  "summary": "Verbs ending in a weak letter come in three types: دَعَا / يَدْعُو, رَمَى / يَرْمِي, نَسِيَ / يَنْسَى. Their long final vowel disappears in the jussive and imperative.",
+  "intro": "**Defective verbs** (النَّاقِصُ, “deficient”) have و or ي as their last root letter. Instead of a final consonant they end in a vowel, and this vowel interacts with the endings. Three types cover almost all of them:\n\n| Type | Past | Imperfect | Like |\n|---|---|---|---|\n| -ā / -ū | دَعَا | يَدْعُو | call, invite |\n| -ā / -ī | رَمَى | يَرْمِي | throw |\n| -iya / -ā | نَسِيَ | يَنْسَى | forget |",
+  "sections": {
+    "past": {
+      "title": "The past tense",
+      "body": "- Before consonant endings the root letter reappears as a diphthong or long vowel: دَعَوْتُ, رَمَيْتُ, نَسِيتُ.\n- In the 3rd person feminine the final alif drops: دَعَتْ, رَمَتْ (but نَسِيَتْ).\n- In the 3rd person masculine plural: دَعَوْا, رَمَوْا (-aw), but نَسُوا (-ū).",
+      "tables": {
+        "types": {
+          "headers": { "type": "Type", "he": "He", "i": "I", "they": "They (m.)", "pres": "Present", "jus": "Jussive" },
+          "rows": [
+            { "type": "-ā / -ū: call" },
+            { "type": "-ā / -ī: throw" },
+            { "type": "-iya / -ā: forget" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "I invited my friends to dinner.", "note": "دَعَوْتُ: the wāw of the root reappears as the diphthong *aw*." },
+        "e2": { "tr": "The boy threw the ball.", "note": "رَمَى, written with alif maqṣūra because the root ends in ي." },
+        "e3": { "tr": "I forgot my appointment with the doctor.", "note": "نَسِيتُ: kasra + yāʾ = long ī." },
+        "e4": { "tr": "I met him on the way.", "note": "لَقِيَ “meet” is of the نَسِيَ type: لَقِيتُ + ـهُ." },
+        "e5": { "tr": "They walked on the beach for an hour.", "note": "مَشَى → مَشَوْا: 3rd plural *-aw*." }
+      }
+    },
+    "moods": {
+      "title": "Indicative, subjunctive, jussive",
+      "body": "- **Indicative**: the long vowel is the ending: يَدْعُو, يَرْمِي, يَنْسَى. The masculine plural is يَدْعُونَ, يَرْمُونَ, يَنْسَوْنَ.\n- **Subjunctive**: ū and ī take fatḥa (أَنْ يَدْعُوَ, أَنْ يَرْمِيَ); ā shows no change (أَنْ يَنْسَى).\n- **Jussive and imperative**: the long vowel is **shortened**: لَمْ يَدْعُ, لَمْ يَرْمِ, لَمْ يَنْسَ; imperative اُدْعُ, اِرْمِ, اِنْسَ.",
+      "examples": {
+        "e1": { "tr": "Our neighbour invites us every feast.", "note": "يَدْعُو + ـنَا: the long ū is the indicative ending." },
+        "e2": { "tr": "I want to forget.", "note": "Subjunctive of يَنْسَى: unchanged." },
+        "e3": { "tr": "No one invited me.", "note": "Jussive لَمْ يَدْعُ, with the long ū reduced to a short u, + ـنِي." },
+        "e4": { "tr": "Don't throw papers in the street.", "note": "Prohibition: لَا تَرْمِ, with short i." },
+        "e5": { "tr": "He will not walk alone.", "note": "Subjunctive يَمْشِيَ: fatḥa after the long ī." }
+      }
+    },
+    "derived": {
+      "title": "Derived forms: the most frequent verbs",
+      "body": "In all derived forms the final weak letter behaves like the رَمَى type in the imperfect (-ī), except Forms V and VI, which take -ā: أَعْطَى / يُعْطِي (IV), اِنْتَهَى / يَنْتَهِي (VIII), اِشْتَرَى / يَشْتَرِي (VIII), but تَمَنَّى / يَتَمَنَّى (V). Many of the commonest verbs of the language are in this group.",
+      "examples": {
+        "e1": { "tr": "I gave him the book.", "note": "Form IV أَعْطَى → أَعْطَيْتُ before the suffix ـهُ." },
+        "e2": { "tr": "The semester has ended.", "note": "Form VIII اِنْتَهَى “come to an end”." },
+        "e3": { "tr": "We bought a new house.", "note": "Form VIII اِشْتَرَى → اِشْتَرَيْنَا." },
+        "e4": { "tr": "I wish you success.", "note": "Form V تَمَنَّى / يَتَمَنَّى: the imperfect ends in ā." },
+        "e5": { "tr": "Hope always remains.", "note": "بَقِيَ / يَبْقَى (نَسِيَ type) “remain”." }
+      }
+    }
+  },
+  "takeaways": [
+    "Three types: دَعَا / يَدْعُو, رَمَى / يَرْمِي, نَسِيَ / يَنْسَى.",
+    "Before consonant endings the weak letter reappears: دَعَوْتُ، رَمَيْتُ، نَسِيتُ.",
+    "Subjunctive: ū / ī + a; ā unchanged. Jussive and imperative: long vowel shortened (لَمْ يَدْعُ، اِرْمِ).",
+    "Derived forms end in -ī in the imperfect, except V and VI (-ā)."
+  ]
+}

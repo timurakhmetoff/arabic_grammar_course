@@ -1,0 +1,42 @@
+{
+  "title": "Simile (tashbīh)",
+  "summary": "A simile links two things through a shared quality. Arabic rhetoric names its four parts, classifies similes by which parts are present, and ranks them: the fewer the parts, the stronger the image.",
+  "intro": "The **tashbīh** (التَّشْبِيهُ) is the first figure of ʿilm al-bayān. It has four **pillars** (أَرْكَانٌ):\n\n| Pillar | Example: الْعِلْمُ كَالنُّورِ فِي الْهِدَايَةِ |\n|---|---|\n| the thing compared (الْمُشَبَّهُ) | الْعِلْمُ |\n| what it is compared to (الْمُشَبَّهُ بِهِ) | النُّورُ |\n| the particle (الْأَدَاةُ) | كَـ (also مِثْلُ، كَأَنَّ…) |\n| the shared quality (وَجْهُ الشَّبَهِ) | الْهِدَايَةُ |\n\nThe first two, called the two “sides” (الطَّرَفَانِ), can never be omitted; the particle and the shared quality can.",
+  "sections": {
+    "parts": {
+      "title": "The four pillars",
+      "body": "A simile with all four pillars is fully explicit. When the shared quality is stated it is **detailed** (مُفَصَّلٌ); when left to the reader it is **summary** (مُجْمَلٌ). كَأَنَّ, a sister of inna (B1.10), is a favourite simile particle in poetry.",
+      "examples": {
+        "e1": { "tr": "Knowledge is like light in guiding.", "note": "All four pillars: الْعِلْمُ, كَـ, النُّورِ, فِي الْهِدَايَةِ." },
+        "e2": { "tr": "His face is like the full moon.", "note": "Mujmal: the shared quality (beauty, radiance) is left implicit." },
+        "e3": { "tr": "You are like a lion in courage.", "note": "Mufaṣṣal: the quality is stated as a tamyīz, شَجَاعَةً." },
+        "e4": { "tr": "It is as if the students were flowers in a garden.", "note": "Particle كَأَنَّ, with the compared noun in the accusative." }
+      }
+    },
+    "types": {
+      "title": "Dropping the particle: muʾakkad and balīgh",
+      "body": "Removing the particle makes the simile **emphatic** (مُؤَكَّدٌ), as if the two things were identical. Removing both the particle and the shared quality gives the **eloquent simile** (التَّشْبِيهُ الْبَلِيغُ), considered the strongest. A balīgh simile can also take the form of an absolute object or an iḍāfa: مَرَّ السَّحَابِ “the passing of clouds”.",
+      "examples": {
+        "e1": { "tr": "You are a lion.", "note": "Balīgh: only the two sides remain. Unlike a metaphor, the compared thing (أَنْتَ) is still named." },
+        "e2": { "tr": "Knowledge is light.", "note": "The balīgh form of the earlier full simile; compare the sample sentence on the home page." },
+        "e3": { "tr": "You are a star in loftiness and radiance.", "note": "Muʾakkad mufaṣṣal: no particle, but the shared qualities are named." },
+        "e4": { "tr": "They (the mountains) pass by as clouds pass. (Qurʾān 27:88)", "note": "A balīgh simile in the form of an absolute object with iḍāfa: مَرَّ السَّحَابِ." }
+      }
+    },
+    "tamthil": {
+      "title": "Complex, implicit and reversed similes",
+      "body": "- **Tamthīl** (التَّشْبِيهُ التَّمْثِيلِيُّ): the shared quality is a whole **scene** composed of several elements, not a single feature.\n- **Implicit simile** (التَّشْبِيهُ الضِّمْنِيُّ): no explicit comparison; the image is offered as proof of a general statement.\n- **Reversed simile** (التَّشْبِيهُ الْمَقْلُوبُ): the usual direction is inverted to claim the quality is stronger in the compared thing.",
+      "examples": {
+        "e1": { "tr": "Those who spend their wealth in God's way are like a grain that sprouts seven ears. (Qurʾān 2:261)", "note": "Tamthīl: the comparison is between two processes, a small act multiplied into a great reward." },
+        "e2": { "tr": "The dust raised above our heads, with our swords, was like a night whose stars keep falling.", "note": "Bashshār ibn Burd. Tamthīl: dark dust pierced by flashing, falling swords = a night of shooting stars." },
+        "e3": { "tr": "He who is easily humbled bears humiliation lightly: a wound gives no pain to the dead.", "note": "Al-Mutanabbī. Implicit simile: the second half proves the first without any particle of comparison." },
+        "e4": { "tr": "Morning appeared, as if its brightness were the caliph's face when he is praised.", "note": "Muḥammad ibn Wuhayb. Reversed simile: dawn is compared to the face, implying the face is brighter than dawn." }
+      }
+    }
+  },
+  "takeaways": [
+    "Four pillars: mushabbah, mushabbah bihi, adāt, wajh al-shabah; the two sides are obligatory.",
+    "Dropping the particle (muʾakkad) and the quality (balīgh) strengthens the simile.",
+    "Tamthīl compares whole scenes; the implicit simile argues; the reversed simile exaggerates."
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "title": "The verbal sentence and agreement",
+  "summary": "Classical and formal Arabic prefers the order verb – subject – object. A verb that comes before its subject agrees in gender only, so it stays singular. One that comes after agrees fully.",
+  "intro": "A sentence that begins with a verb is a **verbal sentence** (جُمْلَةٌ فِعْلِيَّةٌ). Its subject is called the **fāʿil** (الْفَاعِلُ, “doer”) and is in the nominative; its object, the **mafʿūl bihi** (الْمَفْعُولُ بِهِ), is in the accusative. Because case endings show who does what, Arabic word order is flexible, but the default in formal writing is **VSO**: verb, subject, object.",
+  "sections": {
+    "vso": {
+      "title": "Verb – subject – object",
+      "body": "In the basic verbal sentence the verb comes first, the subject (nominative, *-u*) follows, and the object (accusative, *-a*) comes last. Endings, not position, identify the roles.",
+      "examples": {
+        "e1": { "tr": "The student wrote the lesson.", "note": "Verb كَتَبَ, subject الطَّالِبُ (-u), object الدَّرْسَ (-a)." },
+        "e2": { "tr": "Fāṭima read the story.", "note": "The verb is feminine (ـَتْ) because the subject is." },
+        "e3": { "tr": "Samīr drinks tea.", "note": "An imperfect verb works the same way. The tanwīn of سَمِيرٌ takes a helping vowel before the article: *samīruni sh-shāya*." },
+        "e4": { "tr": "The cat ate the fish.", "note": "The endings would keep the meaning clear even in a different order: الْقِطُّ is nominative, السَّمَكَةَ accusative." },
+        "e5": { "tr": "The director opened the door.", "note": "VSO with a definite subject and object." }
+      }
+    },
+    "verb-first": {
+      "title": "Verb first: singular verb, gender agreement only",
+      "body": "This is the key rule. When the verb **precedes** an explicit noun subject, it is always **singular**, even if the subject is dual or plural. It still agrees in **gender**:\n\n- masculine subject (any number) → “he” form: حَضَرَ الطُّلَّابُ;\n- feminine subject (any number) → “she” form: خَرَجَتِ الْبَنَاتُ.\n\nThe idea: the verb has not “seen” its subject yet, so it does not show number.",
+      "examples": {
+        "e1": { "tr": "The students attended.", "note": "Plural subject, singular masculine verb: حَضَرَ, not حَضَرُوا." },
+        "e2": { "tr": "The girls went out.", "note": "Feminine plural subject, singular feminine verb ـَتْ (kasra before the article)." },
+        "e3": { "tr": "The engineers work here.", "note": "Imperfect: يَعْمَلُ (singular) before a plural subject." },
+        "e4": { "tr": "The two students passed.", "note": "Dual subject, singular verb." },
+        "e5": { "tr": "The (female) students study medicine.", "note": "تَدْرُسُ: singular, feminine, before a feminine plural subject." }
+      }
+    },
+    "subject-first": {
+      "title": "Subject first: full agreement",
+      "body": "When the subject comes **first** (technically this is a nominal sentence whose predicate is a verbal clause), the verb that follows agrees in **gender and number**. Compare each example here with the same-numbered one in section 2.",
+      "examples": {
+        "e1": { "tr": "The students, they attended.", "note": "Now the verb is plural: حَضَرُوا." },
+        "e2": { "tr": "The girls went out.", "note": "Feminine plural ـْنَ after a feminine plural subject." },
+        "e3": { "tr": "The engineers work here.", "note": "يَعْمَلُونَ with the plural ending." },
+        "e4": { "tr": "The two students passed.", "note": "Dual verb نَجَحَا after a dual subject." },
+        "e5": { "tr": "The (female) students study medicine.", "note": "يَدْرُسْنَ: feminine plural." }
+      }
+    },
+    "non-human": {
+      "title": "Non-human plurals: feminine singular",
+      "body": "As with adjectives and demonstratives, plurals of **things, animals and abstract ideas** take a **feminine singular** verb, whichever order is used.",
+      "examples": {
+        "e1": { "tr": "The letters arrived.", "note": "رَسَائِلُ (plural of رِسَالَةٌ) → feminine singular verb." },
+        "e2": { "tr": "The leaves fell from the tree.", "note": "أَوْرَاقٌ is the plural of the masculine وَرَقٌ, but as a non-human plural it still takes the feminine singular." },
+        "e3": { "tr": "The shops open in the morning.", "note": "تَفْتَحُ: feminine singular imperfect." },
+        "e4": { "tr": "Old books last.", "note": "Subject first, yet the verb is still feminine singular (تَبْقَى), because the subject is non-human." }
+      }
+    }
+  },
+  "takeaways": [
+    "Formal default: Verb – Subject (nominative) – Object (accusative).",
+    "Verb before its subject: singular, agreeing only in gender.",
+    "Subject before its verb: full agreement in gender and number.",
+    "Non-human plurals always take feminine singular verbs."
+  ]
+}

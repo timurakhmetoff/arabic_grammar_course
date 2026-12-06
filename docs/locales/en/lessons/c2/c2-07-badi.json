@@ -1,0 +1,42 @@
+{
+  "title": "Ornaments of style (badīʿ)",
+  "summary": "Badīʿ catalogues the figures that beautify speech: verbal ones such as paronomasia (jinās) and rhymed prose (sajʿ), and semantic ones such as antithesis (ṭibāq), correspondence (muqābala) and double meaning (tawriya).",
+  "intro": "The third science of balāgha studies **embellishments** (الْمُحَسِّنَاتُ), split into two families:\n\n- **verbal** (لَفْظِيَّةٌ): based on sound: jinās, sajʿ;\n- **semantic** (مَعْنَوِيَّةٌ): based on meaning: ṭibāq, muqābala, tawriya, and others.\n\nAn ornament is only praised when it arises naturally from the meaning. Critics condemned forced ornament (التَّكَلُّفُ), which became common in late classical prose.",
+  "sections": {
+    "jinas": {
+      "title": "Paronomasia (jinās)",
+      "body": "**Jinās** is the use of words that sound alike but differ in meaning.\n\n- **Complete jinās** (جِنَاسٌ تَامٌّ): identical in letters, vowels, number and order.\n- **Incomplete jinās** (جِنَاسٌ نَاقِصٌ): different in one of these respects.",
+      "examples": {
+        "e1": { "tr": "On the Day the Hour comes, the guilty will swear they stayed but an hour. (Qurʾān 30:55)", "note": "Complete jinās: السَّاعَةُ “the Hour (of Judgement)” and سَاعَةٍ “an hour (of time)”." },
+        "e2": { "tr": "They forbid (others) from it and keep away from it themselves. (Qurʾān 6:26)", "note": "Incomplete jinās: يَنْهَوْنَ / يَنْأَوْنَ differ by one letter." },
+        "e3": { "tr": "Goodness is tied to the forelocks of horses.", "note": "From a ḥadīth: الْخَيْلُ / الْخَيْرُ differ only in the last letter." },
+        "e4": { "tr": "So do not oppress the orphan, and do not drive away the one who asks. (Qurʾān 93:9–10)", "note": "تَقْهَرْ / تَنْهَرْ: incomplete jinās combined with rhyme." }
+      }
+    },
+    "saj": {
+      "title": "Rhymed prose (sajʿ)",
+      "body": "**Sajʿ** is prose in which parallel phrases end in the same consonant, like rhyme in poetry but without metre. It runs through the Qurʾān, ḥadīth, proverbs, sermons and the maqāmāt. Its parallel units are called fawāṣil (فَوَاصِلُ, sing. فَاصِلَةٌ).",
+      "examples": {
+        "e1": { "tr": "Whoever strives, finds; whoever sows, reaps.", "note": "Two short rhyming clauses: جَدَّ / وَجَدَ (itself a jinās) and زَرَعَ / حَصَدَ." },
+        "e2": { "tr": "O God, give the spender a replacement, and give the miser ruin.", "note": "From a ḥadīth: perfectly parallel clauses rhyming in خَلَفًا / تَلَفًا." },
+        "e3": { "tr": "Therein are raised couches and cups set in place. (Qurʾān 88:13–14)", "note": "Matching length, pattern and rhyme: مَرْفُوعَةٌ / مَوْضُوعَةٌ." },
+        "e4": { "tr": "The noble man, when he promises, keeps his word; when he helps, he helps enough.", "note": "A maxim: وَفَى / كَفَى rhyme, with parallel إِذَا clauses." }
+      }
+    },
+    "meaning": {
+      "title": "Antithesis, correspondence and double meaning",
+      "body": "- **Ṭibāq** (antithesis): two opposites in one sentence.\n- **Muqābala** (correspondence): two or more meanings followed by their opposites in the same order.\n- **Tawriya** (double meaning): a word with a near meaning and a far meaning, where the far one is intended.",
+      "examples": {
+        "e1": { "tr": "You would think them awake while they are asleep. (Qurʾān 18:18)", "note": "Ṭibāq: أَيْقَاظًا / رُقُودٌ." },
+        "e2": { "tr": "You honour whom You will and abase whom You will. (Qurʾān 3:26)", "note": "Ṭibāq between the verbs تُعِزُّ / تُذِلُّ." },
+        "e3": { "tr": "Let them laugh a little, and weep much. (Qurʾān 9:82)", "note": "Muqābala: laugh / weep and a little / much, in matching order." },
+        "e4": { "tr": "It is He who takes your souls by night and knows what you have earned by day. (Qurʾān 6:60)", "note": "جَرَحْتُمْ literally evokes “you wounded”, but the intended meaning is “you committed (deeds)”: a classic case of tawriya. Night / day add a ṭibāq." }
+      }
+    }
+  },
+  "takeaways": [
+    "Verbal ornaments: jinās (complete / incomplete) and sajʿ (rhymed prose).",
+    "Semantic ornaments: ṭibāq (opposites), muqābala (opposites in sequence), tawriya (near vs. intended far meaning).",
+    "Ornament is praised only when it serves the meaning; forced ornament is a fault."
+  ]
+}

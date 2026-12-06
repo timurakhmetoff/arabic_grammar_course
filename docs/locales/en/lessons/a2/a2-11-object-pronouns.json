@@ -1,0 +1,60 @@
+{
+  "title": "Object pronouns and suffixes on verbs",
+  "summary": "Object pronouns (me, you, him…) are the same suffixes you already know from possession, attached to the verb. The one exception is “me”, which is ـنِي on verbs.",
+  "intro": "In A1 you attached pronoun suffixes to nouns (كِتَابُهُ “his book”) and prepositions (مَعَهُ “with him”). Attached to a **verb**, the same suffixes are **direct objects**: سَأَلَهُ “he asked him”. The verb keeps its own subject ending, and the object suffix comes after it, so a single word can be a whole sentence: رَأَيْتُكِ “I saw you (f.)”.",
+  "sections": {
+    "on-verbs": {
+      "title": "The object suffixes",
+      "body": "The suffixes are identical to the possessive set, except for the 1st person singular. The table shows them on سَأَلَ “he asked”.",
+      "tables": {
+        "suffixes": {
+          "headers": { "ar": "Form", "tl": "Transliteration", "en": "Meaning" },
+          "rows": [
+            { "en": "he asked me" },
+            { "en": "he asked you (m.)" },
+            { "en": "he asked you (f.)" },
+            { "en": "he asked him" },
+            { "en": "he asked her" },
+            { "en": "he asked us" },
+            { "en": "he asked you (pl.)" },
+            { "en": "he asked them" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "The professor asked me a question.", "note": "Suffix ـنِي “me” on the verb, then the subject الْأُسْتَاذُ, then a second object سُؤَالًا." },
+        "e2": { "tr": "Do you know him?", "note": "تَعْرِفُ + ـهُ. The indicative ḍamma stays before the suffix." },
+        "e3": { "tr": "I saw you (f.) in the market yesterday.", "note": "Subject suffix ـتُ “I”, then object suffix ـكِ “you, f.”: two pronouns in one word." },
+        "e4": { "tr": "The director thanked us.", "note": "ـنَا as object. It looks the same as the subject ending “we”: شَكَرْنَا “we thanked” vs شَكَرَنَا “he thanked us”. Only the vowel on ر differs." },
+        "e5": { "tr": "The letter? I read it.", "note": "رِسَالَةٌ is feminine, so “it” is ـهَا." }
+      }
+    },
+    "ni": {
+      "title": "“Me”: ـنِي on verbs, ـِي on nouns",
+      "body": "On verbs, “me” is **ـنِي**, not ـِي: the extra *n* protects the verb's final vowel. Compare كِتَابِي “my book” with يَعْرِفُنِي “he knows me”.\n\nThe prepositions مِنْ and عَنْ double their *n* before ـِي: مِنِّي “from me”, عَنِّي “about me”.",
+      "examples": {
+        "e1": { "tr": "My friend knows me well.", "note": "Both forms of “me / my” in one sentence: صَدِيقِي (noun, ـِي) and يَعْرِفُنِي (verb, ـنِي)." },
+        "e2": { "tr": "This gift is from me.", "note": "مِنْ + ـِي = مِنِّي with a doubled nūn." },
+        "e3": { "tr": "She asked me about my work.", "note": "سَأَلَتْ + ـنِي; then عَمَلِي with the possessive ـِي." },
+        "e4": { "tr": "You don't understand me.", "note": "تَفْهَمُ + ـنِي after لَا." }
+      }
+    },
+    "spelling": {
+      "title": "Spelling changes before a suffix",
+      "body": "A few verb endings change when an object suffix is added:\n\n- the silent alif of ـُوا disappears: كَتَبُوا → كَتَبُوهُ;\n- ـتُمْ becomes ـتُمُو: رَأَيْتُمْ → رَأَيْتُمُوهُ;\n- verbs ending in a vowel letter keep it: اِشْتَرَيْتُ + ـهَا is regular.",
+      "examples": {
+        "e1": { "tr": "The lesson? They wrote it.", "note": "كَتَبُوا + ـهُ = كَتَبُوهُ: the alif after wāw is dropped." },
+        "e2": { "tr": "Did you (pl.) see him?", "note": "رَأَيْتُمْ + ـهُ = رَأَيْتُمُوهُ: a long ū is inserted." },
+        "e3": { "tr": "The gift? I bought it for my mother.", "note": "اِشْتَرَيْتُ + ـهَا; the verb itself is unchanged." },
+        "e4": { "tr": "We have known them for a long time.", "note": "نَعْرِفُ + ـهُمْ. مُنْذُ “since, for” is used with the present for ongoing situations." },
+        "e5": { "tr": "They asked us about the way.", "note": "سَأَلُوا + ـنَا = سَأَلُونَا. عَنْ takes a helping kasra before the article." }
+      }
+    }
+  },
+  "takeaways": [
+    "Object pronouns are suffixes on the verb: ـكَ ـكِ ـهُ ـهَا ـنَا ـكُمْ ـهُمْ…",
+    "“Me” on a verb is ـنِي; on a noun it is ـِي.",
+    "مِنْ / عَنْ + ـِي → مِنِّي / عَنِّي.",
+    "Before a suffix: ـُوا loses its alif, ـتُمْ becomes ـتُمُو."
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Derived verbs: Forms V–VI",
+  "summary": "Forms V and VI are Forms II and III with a prefix تَـ. The prefix usually turns the action back on the subject: reflexive (V) or reciprocal (VI).",
+  "intro": "Forms V and VI are easy to recognise: they are **Form II and Form III with تَـ in front**. That prefix typically makes the verb **reflexive or intransitive**: the subject undergoes the action or does it to itself. In the imperfect, unlike Forms II–IV, the prefix vowel is **a** and the stem keeps its fatḥa throughout: يَتَعَلَّمُ, يَتَعَاوَنُ.",
+  "sections": {
+    "form-v": {
+      "title": "Form V: tafaʿʿala, reflexive of II",
+      "body": "Form V is often the reflexive or passive-like counterpart of Form II: عَلَّمَ “teach” → تَعَلَّمَ “learn” (teach oneself); ذَكَّرَ “remind” → تَذَكَّرَ “remember”. It also expresses gradual processes and becoming: تَحَسَّنَ “improve, get better”.",
+      "tables": {
+        "overview": {
+          "headers": { "form": "Form", "past": "Past", "pres": "Present", "masdar": "Verbal noun", "sense": "Typical meaning" },
+          "rows": [
+            { "form": "V", "sense": "reflexive of II, becoming" },
+            { "form": "VI", "sense": "reciprocal (each other), pretending" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "I learned Arabic in Cairo.", "note": "تَعَلَّمَ, the reflexive of عَلَّمَ “teach”." },
+        "e2": { "tr": "He speaks three languages.", "note": "تَكَلَّمَ / يَتَكَلَّمُ “speak”: prefix with a, stem with fatḥa throughout." },
+        "e3": { "tr": "My sister graduated this year.", "note": "تَخَرَّجَ “graduate”, related to خَرَجَ “go out”." },
+        "e4": { "tr": "We always remember those days.", "note": "تَذَكَّرَ, the reflexive of ذَكَّرَ “remind”." },
+        "e5": { "tr": "The train was half an hour late.", "note": "تَأَخَّرَ “be late”, the reflexive of أَخَّرَ “delay”." }
+      }
+    },
+    "form-vi": {
+      "title": "Form VI: tafāʿala, “each other”",
+      "body": "Form VI typically expresses **reciprocal** action between two or more parties, so its subject is usually plural or dual: تَعَاوَنَ “cooperate”, تَقَابَلَ “meet each other”. A second meaning is **pretending**: تَظَاهَرَ “pretend”, تَجَاهَلَ “pretend not to know, ignore”.",
+      "examples": {
+        "e1": { "tr": "The students cooperated on the project.", "note": "تَعَاوَنَ: a reciprocal action with a plural subject." },
+        "e2": { "tr": "We met (each other) at the café.", "note": "تَقَابَلَ, the reciprocal of قَابَلَ “meet”." },
+        "e3": { "tr": "Friends exchange gifts at the feast.", "note": "تَبَادَلَ “exchange”. هَدَايَا is the plural of هَدِيَّةٌ." },
+        "e4": { "tr": "We had dinner together.", "note": "تَنَاوَلَ “take, consume (food)”, a formal Form VI verb." },
+        "e5": { "tr": "The boy pretended to be asleep.", "note": "تَظَاهَرَ بِـ “pretend to”: the second meaning of Form VI." }
+      }
+    },
+    "pairs": {
+      "title": "Seeing the system: II ↔ V, III ↔ VI",
+      "body": "Because V and VI are built on II and III, verbs come in families. Learning them in pairs doubles your vocabulary for free:\n\n| Active | Reflexive / reciprocal |\n|---|---|\n| عَلَّمَ teach (II) | تَعَلَّمَ learn (V) |\n| كَسَّرَ smash (II) | تَكَسَّرَ get smashed (V) |\n| قَابَلَ meet (III) | تَقَابَلَ meet each other (VI) |\n| رَاسَلَ write to (III) | تَرَاسَلَ correspond (VI) |",
+      "examples": {
+        "e1": { "tr": "My father taught me to swim, and I learned quickly.", "note": "Form II عَلَّمَ (he taught me) and Form V تَعَلَّمْتُ (I learned) in one sentence." },
+        "e2": { "tr": "The director met the minister, then the two delegations met.", "note": "Form III with an object, then Form VI with a dual subject and no object." },
+        "e3": { "tr": "The boy smashed the glass and it shattered.", "note": "Active كَسَّرَ (II), then intransitive تَكَسَّرَ (V)." },
+        "e4": { "tr": "We wrote to each other for many years.", "note": "تَرَاسَلَ (VI), the reciprocal of رَاسَلَ (III)." }
+      }
+    }
+  },
+  "takeaways": [
+    "Form V تَفَعَّلَ / يَتَفَعَّلُ: reflexive of II, becoming. Verbal noun تَفَعُّلٌ.",
+    "Form VI تَفَاعَلَ / يَتَفَاعَلُ: reciprocal, pretending. Verbal noun تَفَاعُلٌ.",
+    "Imperfect of V–VI: prefix with a, fatḥa kept throughout the stem.",
+    "Learn verbs in families: II ↔ V, III ↔ VI."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Intensive and diminutive patterns",
+  "summary": "Special noun patterns intensify a quality (كَذَّابٌ “inveterate liar”), name professions and instruments (نَجَّارٌ, مِفْتَاحٌ), or make things smaller and more endearing (كُتَيِّبٌ “booklet”, بُنَيَّ “my little son”).",
+  "intro": "The root-and-pattern system (A2.1) also encodes **degree and size**. Recognising these patterns adds a whole layer of meaning to vocabulary you already know:\n\n- **forms of intensity** (صِيَغُ الْمُبَالَغَةِ): doing something a lot, or habitually;\n- **professions and instruments**: people and tools defined by an activity;\n- **the diminutive** (التَّصْغِيرُ): smallness, affection, or slight contempt.",
+  "sections": {
+    "intensive": {
+      "title": "Forms of intensity",
+      "body": "| Pattern | Example | Meaning |\n|---|---|---|\n| فَعَّالٌ | كَذَّابٌ | habitual liar |\n| فَعُولٌ | صَبُورٌ، غَفُورٌ | very patient, all-forgiving |\n| فَعِيلٌ | رَحِيمٌ، عَلِيمٌ | most merciful, all-knowing |\n| مِفْعَالٌ | مِقْدَامٌ | bold, always charging ahead |\n| فَعِلٌ | حَذِرٌ | cautious |\n\nThey act like active participles of high degree. Many of the Divine Names use them. Note that فَعُولٌ describing a woman usually takes no ة: اِمْرَأَةٌ صَبُورٌ.",
+      "examples": {
+        "e1": { "tr": "God is All-Forgiving, Most Merciful.", "note": "A frequent Qurʾānic pairing: غَفُورٌ (فَعُولٌ) and رَحِيمٌ (فَعِيلٌ), both intensives." },
+        "e2": { "tr": "Ibn Baṭṭūṭa was a famous traveller.", "note": "رَحَّالَةٌ: فَعَّالٌ + ة of intensity (not feminine): “a great traveller”." },
+        "e3": { "tr": "My mother is a very patient woman.", "note": "صَبُورٌ: no feminine ending even with a feminine noun." },
+        "e4": { "tr": "Don't believe him: he is a liar.", "note": "كَذَّابٌ: a habitual liar, stronger than كَاذِبٌ “lying”." },
+        "e5": { "tr": "The commander was fearless.", "note": "مِقْدَامٌ from أَقْدَمَ “advance boldly”." }
+      }
+    },
+    "professions-tools": {
+      "title": "Professions, instruments and machines",
+      "body": "- **فَعَّالٌ** also names **professions**: نَجَّارٌ carpenter, خَبَّازٌ baker, طَبَّاخٌ cook.\n- **مِفْعَالٌ، مِفْعَلٌ، مِفْعَلَةٌ** name **instruments**: مِفْتَاحٌ key (“opener”), مِقَصٌّ scissors, مِكْنَسَةٌ broom.\n- **فَعَّالَةٌ** names many modern **machines**: ثَلَّاجَةٌ refrigerator, غَسَّالَةٌ washing machine, سَيَّارَةٌ car.",
+      "examples": {
+        "e1": { "tr": "My father is a skilled carpenter.", "note": "نَجَّارٌ, from نَجَرَ “hew wood”." },
+        "e2": { "tr": "We bought a new fridge.", "note": "ثَلَّاجَةٌ “the thing that makes ice (ثَلْجٌ)”." },
+        "e3": { "tr": "Open the door with the key.", "note": "مِفْتَاحٌ: instrument pattern from فَتَحَ." },
+        "e4": { "tr": "The baker starts his work before dawn.", "note": "خَبَّازٌ, from خُبْزٌ “bread”." },
+        "e5": { "tr": "I cut the paper with the scissors.", "note": "مِقَصٌّ from the doubled root ق ص ص, like the verb قَصَصْتُ." }
+      }
+    },
+    "diminutive": {
+      "title": "The diminutive",
+      "body": "The main diminutive pattern is **فُعَيْلٌ** (four-letter words: **فُعَيْعِلٌ** / **فُعَيْعِيلٌ**): كِتَابٌ → كُتَيِّبٌ, نَهْرٌ → نُهَيْرٌ, اِبْنٌ → بُنَيٌّ. Besides smallness it can express **affection** (يَا بُنَيَّ “my dear son”) or slight **approximation** with adverbs (قُبَيْلَ “shortly before”). Many names are diminutives: حُسَيْنٌ (from حَسَنٌ), زُبَيْرٌ.",
+      "examples": {
+        "e1": { "tr": "I read a booklet about health.", "note": "كُتَيِّبٌ, diminutive of كِتَابٌ, the standard word for “booklet, brochure”." },
+        "e2": { "tr": "My dear son, listen to my advice.", "note": "بُنَيَّ = بُنَيٌّ + ـِي: Luqmān's tender address to his son in the Qurʾān (31:13)." },
+        "e3": { "tr": "We camped near a small stream.", "note": "نُهَيْرٌ, diminutive of نَهْرٌ “river”." },
+        "e4": { "tr": "We arrived shortly before sunset.", "note": "قُبَيْلَ, diminutive of the adverb قَبْلَ: “just before”." },
+        "e5": { "tr": "His name is Ḥusayn.", "note": "حُسَيْنٌ “little Ḥasan”: many classical names are diminutives." }
+      }
+    }
+  },
+  "takeaways": [
+    "Intensives: فَعَّالٌ، فَعُولٌ، فَعِيلٌ، مِفْعَالٌ، فَعِلٌ.",
+    "Professions فَعَّالٌ; instruments مِفْعَالٌ / مِفْعَلٌ / مِفْعَلَةٌ; machines فَعَّالَةٌ.",
+    "Diminutive فُعَيْلٌ / فُعَيْعِلٌ: smallness, affection, approximation."
+  ]
+}

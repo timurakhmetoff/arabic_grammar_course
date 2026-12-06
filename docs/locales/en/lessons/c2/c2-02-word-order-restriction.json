@@ -1,0 +1,42 @@
+{
+  "title": "Word order and restriction (qaṣr)",
+  "summary": "Moving a word out of its normal place (taqdīm) highlights it and often restricts the statement to it: إِيَّاكَ نَعْبُدُ “You alone we worship”. Restriction (qaṣr) has four standard tools.",
+  "intro": "Because case endings show grammatical roles, Arabic word order is free to serve **meaning**. ʿIlm al-maʿānī studies **fronting and delay** (التَّقْدِيمُ وَالتَّأْخِيرُ): a word placed earlier than usual becomes the focus, and frequently implies **exclusivity** (“this and nothing else”). This leads to the study of **restriction** (الْقَصْرُ or الْحَصْرُ), defined as “specifying one thing to another by a particular method”.",
+  "sections": {
+    "fronting": {
+      "title": "Fronting for focus and exclusivity",
+      "body": "Normal order is verb – subject – object, and in nominal sentences subject – predicate. Placing an object, a prepositional phrase or the subject pronoun **first** puts it in focus: it answers an implied question or rejects an alternative.",
+      "examples": {
+        "e1": { "tr": "You alone we worship, and You alone we ask for help. (Qurʾān 1:5)", "note": "The objects are fronted (إِيَّاكَ before the verb instead of نَعْبُدُكَ), which restricts worship to God alone." },
+        "e2": { "tr": "In God (alone) we have put our trust. (Qurʾān 7:89)", "note": "The prepositional phrase precedes the verb: trust in God, not in anyone else." },
+        "e3": { "tr": "It was I who wrote the letter.", "note": "The pronoun is fronted before a verb that already contains the subject: I, not someone else." },
+        "e4": { "tr": "Was it Zayd you saw, or ʿAmr?", "note": "The questioned element comes right after the interrogative أَ: the doubt concerns the person, not the seeing." }
+      }
+    },
+    "tools": {
+      "title": "The four tools of restriction",
+      "body": "1. **negation + إِلَّا**: the strongest and most explicit;\n2. **إِنَّمَا**: the restricted element comes **last**;\n3. **coordination with لَا / بَلْ / لٰكِنْ**;\n4. **fronting** what would normally come later (previous section).",
+      "examples": {
+        "e1": { "tr": "Muḥammad is but a messenger. (Qurʾān 3:144)", "note": "مَا … إِلَّا restricts Muḥammad to the quality of messenger, against the idea that he was immortal." },
+        "e2": { "tr": "Only the knowledgeable among His servants truly fear God. (Qurʾān 35:28)", "note": "إِنَّمَا restricts the last element, الْعُلَمَاءُ. The object اللّٰهَ is fronted so the subject can come last." },
+        "e3": { "tr": "The poet is Zuhayr, not al-Nābigha.", "note": "Coordination with لَا: restriction by negating the alternative." },
+        "e4": { "tr": "There is no poet but Zuhayr.", "note": "The same idea as example 3, expressed with negation + إِلَّا." }
+      }
+    },
+    "types": {
+      "title": "What is restricted to what",
+      "body": "Rhetoricians distinguish **restricting a subject to a quality** (قَصْرُ مَوْصُوفٍ عَلَى صِفَةٍ: he is nothing but a writer, he has no other quality) from **restricting a quality to a subject** (قَصْرُ صِفَةٍ عَلَى مَوْصُوفٍ: no one else is a writer). With مَا … إِلَّا the element after إِلَّا is always the one restricted to.",
+      "examples": {
+        "e1": { "tr": "Zayd is nothing but a writer.", "note": "Subject restricted to a quality: Zayd has no role other than writing." },
+        "e2": { "tr": "No one is a writer but Zayd.", "note": "Quality restricted to a subject: writing belongs to Zayd alone." },
+        "e3": { "tr": "Knowledge comes only through learning.", "note": "إِنَّمَا: the last element بِالتَّعَلُّمِ is the only means." },
+        "e4": { "tr": "There is no young hero but ʿAlī.", "note": "A famous saying: لَا of absolute negation + إِلَّا, restricting heroic youth to ʿAlī." }
+      }
+    }
+  },
+  "takeaways": [
+    "Fronting (taqdīm) puts an element in focus and often implies exclusivity.",
+    "Restriction tools: negation + إِلَّا, إِنَّمَا (restricted element last), لَا / بَلْ / لٰكِنْ, fronting.",
+    "Distinguish restricting a subject to a quality from restricting a quality to a subject."
+  ]
+}

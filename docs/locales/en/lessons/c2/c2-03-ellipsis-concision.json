@@ -1,0 +1,43 @@
+{
+  "title": "Ellipsis, concision and expansion",
+  "summary": "Eloquence lies in saying exactly as much as the situation needs. Rhetoric studies what may be left out (ḥadhf), when brevity is best (ījāz), and when elaboration is justified (iṭnāb).",
+  "intro": "Classical critics weighed every sentence against three options:\n\n- **مُسَاوَاةٌ** (balance): the words exactly match the meaning;\n- **إِيجَازٌ** (concision): fewer words than the meaning, through compression or ellipsis;\n- **إِطْنَابٌ** (expansion): more words than strictly needed, for a purpose.\n\nThe saying “Eloquence is concision” (الْبَلَاغَةُ الْإِيجَازُ) shows which ideal dominated, but expansion is equally praised when it serves emphasis, clarity or emotion. Expansion without a purpose is a fault, called padding (حَشْوٌ).",
+  "sections": {
+    "hadhf": {
+      "title": "Ellipsis (ḥadhf)",
+      "body": "Any element can be omitted if context makes it clear and the omission adds force: the subject, the predicate, a verb, a first term of iḍāfa. Grammar identifies what is missing (التَّقْدِيرُ); rhetoric asks **why** it was left out.",
+      "examples": {
+        "e1": { "tr": "So patience is most fitting. (Qurʾān 12:18)", "note": "Jacob's response to the news of Joseph: the subject is omitted (my course is a beautiful patience). Brevity conveys restrained grief." },
+        "e2": { "tr": "And ask the town. (Qurʾān 12:82)", "note": "The first term of an iḍāfa is omitted: “ask (the people of) the town”, giving a vivid, compressed image." },
+        "e3": { "tr": "Welcome!", "note": "The verbs are omitted: (you have come to) family and (you have alighted on) easy ground, hence the accusatives." },
+        "e4": { "tr": "Who is in the house? Zayd.", "note": "The answer omits the predicate already given in the question: (Zayd is in the house)." }
+      }
+    },
+    "ijaz": {
+      "title": "Concision (ījāz)",
+      "body": "**Concision by compression** (إِيجَازُ قِصَرٍ) packs a large meaning into few words without leaving anything out. **Concision by ellipsis** (إِيجَازُ حَذْفٍ) is the type in the previous section. Maxims and the Qurʾān are the classic models of the first.",
+      "examples": {
+        "e1": { "tr": "In (the law of) retribution there is life for you. (Qurʾān 2:179)", "note": "The model of ījāz qiṣar: a just penalty deters killing and so preserves life, in four words." },
+        "e2": { "tr": "The best speech is that which is brief and to the point.", "note": "A proverb that practises what it preaches: قَلَّ وَدَلَّ also rhyme." },
+        "e3": { "tr": "Eloquence is concision.", "note": "A two-word nominal sentence, itself an example of its claim." },
+        "e4": { "tr": "Hold to forgiveness and enjoin what is right. (Qurʾān 7:199)", "note": "Critics said this verse gathers the whole of good conduct in a few words." }
+      }
+    },
+    "itnab": {
+      "title": "Expansion (iṭnāb)",
+      "body": "Expansion is justified by a purpose. Common types:\n\n- **elaboration** to convey emotion or intensity;\n- **mentioning the specific after the general** (ذِكْرُ الْخَاصِّ بَعْدَ الْعَامِّ) to honour it;\n- **repetition** (التَّكْرَارُ) for warning or emphasis;\n- **the general after the specific** (ذِكْرُ الْعَامِّ بَعْدَ الْخَاصِّ) for inclusiveness.",
+      "examples": {
+        "e1": { "tr": "My Lord, my bones have weakened and my head is aflame with grey hair. (Qurʾān 19:4)", "note": "Zechariah could have said “I am old”. The detailed images express his frailty and his humility in prayer." },
+        "e2": { "tr": "Guard the prayers, and the middle prayer. (Qurʾān 2:238)", "note": "The middle prayer is already included in “the prayers”; naming it separately singles it out for honour." },
+        "e3": { "tr": "No! They will come to know. Again, no! They will come to know. (Qurʾān 78:4–5)", "note": "Repetition, intensified by ثُمَّ, as a solemn warning." },
+        "e4": { "tr": "My Lord, forgive me, my parents, and the believing men and women.", "note": "Shortened from Noah's prayer (Qurʾān 71:28): after the specific (me, my parents) come the general terms, extending the prayer to everyone." }
+      }
+    }
+  },
+  "takeaways": [
+    "Balance, concision and expansion: each is eloquent when it suits the purpose.",
+    "Ḥadhf: omit what context supplies; rhetoric asks why it was omitted.",
+    "Ījāz qiṣar packs meaning; ījāz ḥadhf omits elements.",
+    "Iṭnāb is justified by emotion, honour, warning or inclusiveness; otherwise it is padding."
+  ]
+}

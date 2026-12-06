@@ -1,0 +1,45 @@
+{
+  "title": "Nisba adjectives",
+  "summary": "Adding -iyy to a noun makes an adjective of relation: مِصْرُ “Egypt” → مِصْرِيٌّ “Egyptian”. It is the most productive adjective ending in Arabic.",
+  "intro": "The **nisba** (النِّسْبَةُ, “relation”) ending ـِيٌّ turns a noun into an adjective meaning “related to X”: nationality, origin, field, time. It works like English *-ic*, *-al*, *-an*: تَارِيخٌ “history” → تَارِيخِيٌّ “historical”. The feminine is ـِيَّةٌ.",
+  "sections": {
+    "formation": {
+      "title": "Forming the nisba",
+      "body": "Add **ـِيٌّ** (masculine) or **ـِيَّةٌ** (feminine) to the noun. The ي carries a shadda, so the ending is *-iyyun* in full pronunciation and simply *-ī* in everyday speech. A nisba behaves like any adjective: it follows its noun and agrees in gender, number, definiteness and case.",
+      "examples": {
+        "e1": { "tr": "I am Egyptian.", "note": "مِصْرُ + ـِيٌّ = مِصْرِيٌّ." },
+        "e2": { "tr": "My friend (f.) is Lebanese.", "note": "Feminine ـِيَّةٌ: لُبْنَانِيَّةٌ." },
+        "e3": { "tr": "Arab food is delicious.", "note": "عَرَبٌ “Arabs” → عَرَبِيٌّ “Arab, Arabic”, definite to match الطَّعَامُ." },
+        "e4": { "tr": "This is a history book.", "note": "تَارِيخٌ → تَارِيخِيٌّ: nisbas cover fields of knowledge too." },
+        "e5": { "tr": "Daily life is tiring.", "note": "يَوْمٌ “day” → يَوْمِيٌّ “daily”." }
+      }
+    },
+    "changes": {
+      "title": "Changes to the base noun",
+      "body": "A few adjustments are made before the ending:\n\n- **ة is dropped**: مَكَّةُ → مَكِّيٌّ;\n- **the article is dropped**: الْعِرَاقُ → عِرَاقِيٌّ;\n- **a final -ā is dropped** in most foreign names: أَمْرِيكَا → أَمْرِيكِيٌّ, فَرَنْسَا → فَرَنْسِيٌّ;\n- some words change more: لُغَةٌ → لُغَوِيٌّ, سَنَةٌ → سَنَوِيٌّ. Learn these as vocabulary.",
+      "examples": {
+        "e1": { "tr": "This is a Meccan sura.", "note": "مَكَّةُ loses its ة: مَكِّيٌّ, here feminine مَكِّيَّةٌ to agree with سُورَةٌ." },
+        "e2": { "tr": "My father is Iraqi.", "note": "الْعِرَاقُ loses its article: عِرَاقِيٌّ." },
+        "e3": { "tr": "My friend is American.", "note": "أَمْرِيكَا loses its final ā." },
+        "e4": { "tr": "She studied at the University of Jordan.", "note": "الْأُرْدُنُّ → أُرْدُنِيٌّ, here definite and genitive with its noun: الْجَامِعَةِ الْأُرْدُنِيَّةِ." },
+        "e5": { "tr": "He is a French engineer.", "note": "فَرَنْسَا → فَرَنْسِيٌّ." }
+      }
+    },
+    "plurals": {
+      "title": "Plurals of nisba adjectives",
+      "body": "For people, nisbas usually take the **sound plurals**: ـِيُّونَ (m.) and ـِيَّاتٌ (f.). A few common ones have **broken plurals** instead: عَرَبِيٌّ → عَرَبٌ, أَجْنَبِيٌّ → أَجَانِبُ. For things, use the feminine singular, as with every adjective.",
+      "examples": {
+        "e1": { "tr": "They are Egyptians.", "note": "Masculine plural مِصْرِيُّونَ." },
+        "e2": { "tr": "The (female) students are Syrian.", "note": "Feminine plural سُورِيَّاتٌ." },
+        "e3": { "tr": "We are Arabs.", "note": "The collective noun عَرَبٌ “Arabs” serves as the plural of عَرَبِيٌّ." },
+        "e4": { "tr": "Arab cities are old.", "note": "Non-human plural مُدُنٌ → feminine singular الْعَرَبِيَّةُ." },
+        "e5": { "tr": "Foreign languages are important.", "note": "أَجْنَبِيٌّ “foreign” in the feminine singular to agree with the non-human plural." }
+      }
+    }
+  },
+  "takeaways": [
+    "Nisba: noun + ـِيٌّ / ـِيَّةٌ = “related to X”.",
+    "Drop ة, the article and a foreign final -ā before adding the ending.",
+    "Human plurals: ـِيُّونَ / ـِيَّاتٌ (a few broken plurals). Non-human: feminine singular."
+  ]
+}

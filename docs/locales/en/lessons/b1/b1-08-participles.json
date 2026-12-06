@@ -1,0 +1,57 @@
+{
+  "title": "Active and passive participles",
+  "summary": "Every verb has an active participle (“doing, doer”) and, if it is transitive, a passive participle (“done”). In Form I they are فَاعِلٌ and مَفْعُولٌ; in the derived forms they begin with مُـ.",
+  "intro": "Participles (اِسْمُ الْفَاعِلِ “noun of the doer”, اِسْمُ الْمَفْعُولِ “noun of the one done to”) are adjectives derived from verbs, and they are often used as nouns: كَاتِبٌ is both “writing” and “a writer”. They are among the most useful words in the language, because they let you describe ongoing states without a verb.",
+  "sections": {
+    "active": {
+      "title": "The Form I active participle: fāʿil",
+      "body": "The pattern **فَاعِلٌ** gives the active participle of any Form I verb. As a predicate it often describes a **current state** or an action **in progress or about to happen**, especially with verbs of motion and cognition. Spoken Arabic uses it constantly: ذَاهِبٌ “(I'm) going”, فَاهِمٌ “(I) understand”.",
+      "examples": {
+        "e1": { "tr": "I am going to the market.", "note": "ذَاهِبٌ from ذَهَبَ: an action in progress or imminent, with no verb." },
+        "e2": { "tr": "Do you (f.) understand?", "note": "فَاهِمَةٌ: a state of understanding, inflected for gender like any adjective." },
+        "e3": { "tr": "She lives in this neighbourhood.", "note": "سَاكِنَةٌ “residing” from سَكَنَ." },
+        "e4": { "tr": "All the students are present.", "note": "حَاضِرُونَ, the masculine plural of حَاضِرٌ “present”." },
+        "e5": { "tr": "The writer is famous in the Arab world.", "note": "كَاتِبٌ used as a noun: “one who writes”." }
+      }
+    },
+    "passive": {
+      "title": "The Form I passive participle: mafʿūl",
+      "body": "The pattern **مَفْعُولٌ** gives the passive participle: “done, -ed”. It exists only for verbs that take an object. It is the standard way to describe the result of an action: مَفْتُوحٌ “opened, open”, مَمْنُوعٌ “forbidden”.",
+      "examples": {
+        "e1": { "tr": "The shop is open until ten.", "note": "مَفْتُوحٌ from فَتَحَ “open”." },
+        "e2": { "tr": "Smoking is forbidden.", "note": "مَمْنُوعٌ from مَنَعَ “prevent, forbid”." },
+        "e3": { "tr": "This poet is well known.", "note": "مَعْرُوفٌ from عَرَفَ “know”: literally “known”." },
+        "e4": { "tr": "The letter is written in beautiful handwriting.", "note": "مَكْتُوبَةٌ agrees with the feminine رِسَالَةٌ." },
+        "e5": { "tr": "The food is well cooked.", "note": "مَطْبُوخٌ from طَبَخَ “cook”." }
+      }
+    },
+    "derived": {
+      "title": "Participles of the derived forms",
+      "body": "For Forms II–X, take the imperfect, replace the prefix with **مُـ**, and then:\n\n- **active** participle: kasra before the last root letter (مُدَرِّسٌ);\n- **passive** participle: fatḥa before the last root letter (مُدَرَّسٌ).\n\nOne vowel separates “teacher” from “taught”. Forms V and VI keep fatḥa in both, and intransitive forms have no passive participle.",
+      "tables": {
+        "parts": {
+          "headers": { "form": "Form", "ap": "Active", "pp": "Passive", "en": "Meaning" },
+          "rows": [
+            { "form": "II", "en": "teacher / taught" },
+            { "form": "III", "en": "assistant / helped" },
+            { "form": "IV", "en": "sender / sent" },
+            { "form": "V", "en": "educated person (intransitive: no passive)" },
+            { "form": "X", "en": "user / used" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "My brother is a maths teacher.", "note": "مُدَرِّسٌ (II active) as a noun, first term of an iḍāfa." },
+        "e2": { "tr": "The passengers are waiting at the airport.", "note": "مُسَافِرُونَ, Form III active participle used as a noun: “travellers”." },
+        "e3": { "tr": "She is a professional translator.", "note": "مُتَرْجِمَةٌ (quadriliteral) and مُحْتَرِفَةٌ (VIII active)." },
+        "e4": { "tr": "The hospital is equipped with the latest devices.", "note": "مُجَهَّزٌ: Form II passive, “equipped”." },
+        "e5": { "tr": "The school honoured the top students.", "note": "الْمُتَفَوِّقِينَ (V active) as an adjective, accusative plural to agree with الطُّلَّابَ." }
+      }
+    }
+  },
+  "takeaways": [
+    "Form I: active فَاعِلٌ (doing / doer), passive مَفْعُولٌ (done).",
+    "Derived forms: مُـ + imperfect stem; kasra before the last root letter = active, fatḥa = passive.",
+    "Participles act as adjectives and nouns, and often replace a verb for ongoing states."
+  ]
+}

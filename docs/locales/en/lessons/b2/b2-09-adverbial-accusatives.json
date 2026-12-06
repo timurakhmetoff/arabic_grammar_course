@@ -1,0 +1,45 @@
+{
+  "title": "The adverbial accusatives",
+  "summary": "Classical grammar recognises several “objects” besides the direct object, all in the accusative: the absolute object (how), the object of purpose (why), the object of time and place (when, where), and the object of accompaniment (with).",
+  "intro": "Arab grammarians call the direct object الْمَفْعُولُ بِهِ, “the thing done to”. They identify four more **mafʿūls**, each an accusative noun answering a different question. Together they explain most of the accusatives that are not direct objects, ḥāls or tamyīzes.\n\n| Name | Question | Example |\n|---|---|---|\n| الْمَفْعُولُ الْمُطْلَقُ | how? how much? | نَامَ نَوْمًا عَمِيقًا |\n| الْمَفْعُولُ لِأَجْلِهِ | why? | وَقَفَ احْتِرَامًا |\n| الْمَفْعُولُ فِيهِ | when? where? | سَافَرَ لَيْلًا |\n| الْمَفْعُولُ مَعَهُ | together with what? | سِرْتُ وَالنَّهْرَ |",
+  "sections": {
+    "mutlaq": {
+      "title": "The absolute object: the verb's own maṣdar",
+      "body": "The **mafʿūl muṭlaq** repeats the verb's own **maṣdar** in the accusative. On its own it adds emphasis; with an adjective it describes **how** the action was done; in the dual or with a number it counts **how many times**. It is the standard Arabic equivalent of many English adverbs: “I was very happy” = فَرِحْتُ فَرَحًا كَبِيرًا.",
+      "examples": {
+        "e1": { "tr": "I was very happy.", "note": "The maṣdar فَرَحًا of فَرِحَ + an adjective = degree." },
+        "e2": { "tr": "The students respected him greatly.", "note": "Form VIII verb + its maṣdar اِحْتِرَامًا, alif silent after the preceding vowel." },
+        "e3": { "tr": "I thanked him profusely.", "note": "شُكْرًا جَزِيلًا, also used on its own as “thank you very much”." },
+        "e4": { "tr": "The child slept deeply.", "note": "نَوْمًا عَمِيقًا “a deep sleep” describes the manner." },
+        "e5": { "tr": "He knocked on the door twice.", "note": "Number of times: the dual of the unit noun طَرْقَةٌ “a knock”." }
+      }
+    },
+    "li-ajlihi": {
+      "title": "The object of purpose or cause",
+      "body": "The **mafʿūl li-ajlihi** (“object for whose sake”) is an indefinite accusative **maṣdar** giving the **reason or motive** for the action. It can always be paraphrased with لِـ + maṣdar.",
+      "examples": {
+        "e1": { "tr": "The students stood out of respect for the teacher.", "note": "اِحْتِرَامًا “out of respect” explains why they stood." },
+        "e2": { "tr": "He travelled to Egypt in pursuit of knowledge.", "note": "طَلَبًا لِلْعِلْمِ, a classic phrase." },
+        "e3": { "tr": "The mother wept for joy.", "note": "فَرَحًا here is the cause of weeping, not a manner." },
+        "e4": { "tr": "The boy kept quiet for fear of punishment.", "note": "خَوْفًا مِنْ “for fear of”." }
+      }
+    },
+    "fihi-maahu": {
+      "title": "Time, place and accompaniment",
+      "body": "- The **mafʿūl fīhi** (ظَرْفٌ, “container”) is a noun of **time or place** in the accusative: يَوْمَ, لَيْلًا, تَحْتَ, أَمَامَ.\n- The **mafʿūl maʿahu** is a noun after a **وَ meaning “together with”**, in the accusative. It is mainly literary: سِرْتُ وَالنَّهْرَ “I walked along with the river”.",
+      "examples": {
+        "e1": { "tr": "I fasted on Thursday.", "note": "يَوْمَ الْخَمِيسِ: an accusative of time." },
+        "e2": { "tr": "We sat under the tree.", "note": "تَحْتَ is itself an accusative of place." },
+        "e3": { "tr": "We travelled by night.", "note": "لَيْلًا “at night”." },
+        "e4": { "tr": "I walked along the river.", "note": "The وَ means “with”, so النَّهْرَ is accusative, not nominative: a mafʿūl maʿahu." },
+        "e5": { "tr": "I woke up at sunrise. (lit. together with the rising of the sun)", "note": "Another mafʿūl maʿahu: طُلُوعَ in the accusative." }
+      }
+    }
+  },
+  "takeaways": [
+    "Absolute object: the verb's own maṣdar, for emphasis, manner or number of times.",
+    "Object of purpose: accusative maṣdar answering “why?”.",
+    "Object of time / place: accusative ẓarf (يَوْمَ، لَيْلًا، تَحْتَ).",
+    "Object of accompaniment: وَ “with” + accusative (literary)."
+  ]
+}

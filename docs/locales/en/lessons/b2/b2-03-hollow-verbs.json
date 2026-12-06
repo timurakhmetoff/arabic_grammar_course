@@ -1,0 +1,56 @@
+{
+  "title": "Hollow verbs (middle w / y)",
+  "summary": "Verbs with و or ي as the middle root letter show a long vowel in open syllables (قَالَ، يَقُولُ) and a short vowel in closed ones (قُلْتُ، لَمْ يَقُلْ).",
+  "intro": "**Hollow verbs** (الْأَجْوَفُ) are among the most frequent verbs in Arabic: قَالَ say, كَانَ be, زَارَ visit, بَاعَ sell, نَامَ sleep, أَرَادَ want. Their middle root letter has turned into a long vowel. The single rule that governs them:\n\n> **Long vowel in an open syllable, short vowel in a closed one.**\n\nA syllable is closed when the last root letter has sukūn: before a consonant ending (قُلْتُ) or in the jussive (لَمْ يَقُلْ).",
+  "sections": {
+    "past": {
+      "title": "The past tense",
+      "body": "In the 3rd person (except the feminine plural) the past has a long ā: قَالَ, قَالَتْ, قَالُوا. Before consonant endings the stem shortens, and the short vowel tells you the type:\n\n- **u** for verbs with و: قَالَ → قُلْتُ;\n- **i** for verbs with ي: بَاعَ → بِعْتُ;\n- **i** for verbs with imperfect ā: نَامَ → نِمْتُ (also خَافَ → خِفْتُ).",
+      "tables": {
+        "types": {
+          "headers": { "type": "Type", "he": "He (past)", "i": "I (past)", "pres": "Present", "jus": "Jussive" },
+          "rows": [
+            { "type": "middle و: say" },
+            { "type": "middle ي: sell" },
+            { "type": "imperfect ā: sleep" }
+          ]
+        }
+      },
+      "examples": {
+        "e1": { "tr": "She said that she was busy.", "note": "قَالَتْ: open syllable, long ā." },
+        "e2": { "tr": "I told him the truth.", "note": "قُلْتُ: closed syllable before ـتُ, short u." },
+        "e3": { "tr": "We sold our old car.", "note": "بِعْنَا: short i for a middle-ي verb." },
+        "e4": { "tr": "I went to bed early yesterday.", "note": "نِمْتُ from نَامَ / يَنَامُ." },
+        "e5": { "tr": "They visited us at the feast.", "note": "زَارُوا + ـنَا: long ā in the 3rd person plural." }
+      }
+    },
+    "imperfect": {
+      "title": "Imperfect, jussive and imperative",
+      "body": "The imperfect has a long vowel ū, ī or ā: يَقُولُ, يَبِيعُ, يَنَامُ. In the **jussive**, where the last letter takes sukūn, the vowel shortens: لَمْ يَقُلْ. The **imperative** follows the jussive: قُلْ, بِعْ, نَمْ. But when an ending follows, the syllable opens and the long vowel returns: قُولِي, قُولُوا.",
+      "examples": {
+        "e1": { "tr": "What are you saying?", "note": "تَقُولُ, long ū in the indicative." },
+        "e2": { "tr": "He sells vegetables at the market.", "note": "يَبِيعُ, long ī." },
+        "e3": { "tr": "I didn't sleep well.", "note": "لَمْ أَنَمْ: jussive, short a in a closed syllable." },
+        "e4": { "tr": "Tell me the truth.", "note": "Imperative قُلْ. Its plural قُولُوا restores the long vowel." },
+        "e5": { "tr": "There was no one there.", "note": "لَمْ يَكُنْ, jussive of يَكُونُ: an extremely common form." }
+      }
+    },
+    "derived": {
+      "title": "Derived forms and participles",
+      "body": "- Forms II, III, V, VI treat و / ي as a consonant: قَوَّمَ, حَاوَلَ.\n- Forms IV, VII, VIII, X are hollow: أَرَادَ / يُرِيدُ, اِخْتَارَ / يَخْتَارُ, اِسْتَطَاعَ / يَسْتَطِيعُ, with short stems in closed syllables (أَرَدْتُ, اِخْتَرْتُ).\n- The Form I active participle has hamza: بَائِعٌ seller, قَائِلٌ speaker; the passive participle is مَقُولٌ / مَبِيعٌ.",
+      "examples": {
+        "e1": { "tr": "I want to sleep a little.", "note": "Form IV أُرِيدُ (long ī) + أَنْ + subjunctive أَنَامَ." },
+        "e2": { "tr": "I chose this colour.", "note": "Form VIII اِخْتَارَ: short stem اِخْتَرْـ before ـتُ." },
+        "e3": { "tr": "I can't attend.", "note": "Form X يَسْتَطِيعُ “be able”." },
+        "e4": { "tr": "The university held a big celebration.", "note": "Form IV أَقَامَ “establish, hold (an event)”." },
+        "e5": { "tr": "The seller is nice.", "note": "Active participle بَائِعٌ, with hamza in place of the middle radical." }
+      }
+    }
+  },
+  "takeaways": [
+    "Long vowel in open syllables, short vowel in closed ones.",
+    "Past short stems: u for middle-و verbs (قُلْتُ), i for middle-ي and ā verbs (بِعْتُ، نِمْتُ).",
+    "Jussive and imperative shorten: لَمْ يَقُلْ، قُلْ, but قُولِي، قُولُوا.",
+    "Forms IV, VII, VIII, X are hollow; II, III, V, VI are regular."
+  ]
+}

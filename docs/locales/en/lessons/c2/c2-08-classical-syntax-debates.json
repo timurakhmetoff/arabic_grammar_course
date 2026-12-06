@@ -1,0 +1,43 @@
+{
+  "title": "Classical syntax: hard cases",
+  "summary": "Classical grammar rests on the theory of the governor (ʿāmil). Its most famous puzzles, preoccupation (ishtighāl), contention (tanāzuʿ) and the debates between the Basran and Kufan schools, show how grammarians reasoned about case.",
+  "intro": "Arab grammar explains every case ending by a **governor** (الْعَامِلُ): a verb, particle or noun that “causes” the ending. Each word has exactly one governor, and a governor may be **implied** (مُقَدَّرٌ) when none is visible. This theory, systematised by **Sībawayh** (d. c. 796) in *al-Kitāb*, generates elegant analyses and lively controversy.\n\nTwo schools are traditionally contrasted: the **Basrans** (الْبَصْرِيُّونَ), who favoured analogy and strict rules, and the **Kufans** (الْكُوفِيُّونَ), who gave more weight to attested usage. Most later grammar follows Basra.",
+  "sections": {
+    "ishtighal": {
+      "title": "Preoccupation (ishtighāl)",
+      "body": "In زَيْدًا رَأَيْتُهُ, the verb رَأَيْتُ is “preoccupied” (مُشْتَغِلٌ) with the pronoun ـهُ and cannot govern زَيْدًا as well. Why then is زَيْدًا accusative? The Basran answer: an **implied verb** of the same meaning governs it: (رَأَيْتُ) زَيْدًا رَأَيْتُهُ. The nominative زَيْدٌ رَأَيْتُهُ is also correct, as a nominal sentence. Grammarians discuss when each is preferable: the accusative after interrogatives and before commands, for example.",
+      "examples": {
+        "e1": { "tr": "Zayd, I saw him.", "note": "زَيْدًا: مَفْعُولٌ بِهِ لِفِعْلٍ مَحْذُوفٍ وُجُوبًا يُفَسِّرُهُ الْمَذْكُورُ, the object of an omitted verb explained by the one mentioned." },
+        "e2": { "tr": "The book, I read it yesterday.", "note": "The same structure; with the nominative الْكِتَابُ it would be a simple topic–comment sentence." },
+        "e3": { "tr": "And the moon, We have measured out stations for it. (Qurʾān 36:39)", "note": "The accusative الْقَمَرَ (the majority reading) is explained by ishtighāl: (وَقَدَّرْنَا) الْقَمَرَ قَدَّرْنَاهُ." },
+        "e4": { "tr": "Is it Zayd you passed by?", "note": "After the interrogative أَ the accusative is preferred, governed by an implied verb such as جَاوَزْتَ “you passed”." }
+      }
+    },
+    "tanazu": {
+      "title": "Contention (tanāzuʿ)",
+      "body": "When **two governors precede one noun** and both could govern it, they “contend” for it (تَنَازُعٌ). In قَامَ وَقَعَدَ زَيْدٌ, which verb has زَيْدٌ as subject? The **Basrans** give it to the **nearer** governor (قَعَدَ), the first verb having an implied pronoun subject. The **Kufans** give it to the **first**. The famous Qurʾānic cases are the standard illustrations.",
+      "examples": {
+        "e1": { "tr": "Zayd stood up and sat down.", "note": "Both verbs want زَيْدٌ as subject. Basran view: subject of قَعَدَ; قَامَ has an implied pronoun." },
+        "e2": { "tr": "Bring me molten copper, that I may pour it over it. (Qurʾān 18:96)", "note": "آتُونِي and أُفْرِغْ both want قِطْرًا as object. The Basran analysis gives it to the nearer verb, أُفْرِغْ." },
+        "e3": { "tr": "Here, read my book! (Qurʾān 69:19)", "note": "هَاؤُمُ “take!” and اقْرَءُوا “read!” both govern كِتَابِيَهْ; the nearer verb takes it. The final ـهْ is a pausal hāʾ (هَاءُ السَّكْتِ)." },
+        "e4": { "tr": "I honoured Zayd and he honoured me.", "note": "One verb needs an object and the other a subject; the nearer أَكْرَمَنِي takes زَيْدٌ as its subject." }
+      }
+    },
+    "khilaf": {
+      "title": "Famous debates",
+      "body": "Later scholars collected the disputes, most famously Ibn al-Anbārī (d. 1181) in *al-Inṣāf fī masāʾil al-khilāf*, which records 121 of them. A few classics:\n\n- **The hornet question** (الْمَسْأَلَةُ الزُّنْبُورِيَّةُ), a debate between Sībawayh and al-Kisāʾī: after فَإِذَا, nominative هُوَ هِيَ (Sībawayh) or accusative هُوَ إِيَّاهَا (al-Kisāʾī)?\n- Is **نِعْمَ** a verb (Basra) or a noun (Kufa)?\n- Is the exclamatory **أَفْعَلَ** a verb (Basra) or a noun (Kufa)?\n- Can a coordinated noun follow the **position** of the subject of إِنَّ before the predicate is complete?",
+      "examples": {
+        "e1": { "tr": "I used to think the scorpion stung more painfully than the hornet, and behold, it is (just as painful as) it.", "note": "The disputed ending. Sībawayh upheld هُوَ هِيَ (both nominative); tradition reports that al-Kisāʾī's accusative was preferred by Bedouin arbiters at the court." },
+        "e2": { "tr": "What an excellent man Zayd is!", "note": "Basra: نِعْمَ is a frozen verb (it takes the feminine ـَتْ). Kufa: a noun (it can follow a preposition in some attested phrases)." },
+        "e3": { "tr": "How handsome Zayd is!", "note": "Basra: أَحْسَنَ is a verb (it takes the object pronoun ـنِي: مَا أَحْسَنَنِي). Kufa: a noun (it forms a diminutive in poetry)." },
+        "e4": { "tr": "Zayd is standing, and Bakr (too).", "note": "Coordinating بَكْرٌ in the nominative on the original position of the subject of إِنَّ: allowed by all once the predicate is complete, and the subject of a disputed extension before it." }
+      }
+    }
+  },
+  "takeaways": [
+    "Every case ending has a governor (ʿāmil), visible or implied.",
+    "Ishtighāl: a noun before a verb busy with its pronoun is governed by an implied verb.",
+    "Tanāzuʿ: two governors, one noun; Basrans favour the nearer, Kufans the first.",
+    "Basran–Kufan debates (al-Inṣāf) reveal the logic of the system."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Exception",
+  "summary": "إِلَّا “except” is followed by an accusative in a positive sentence. In a negative sentence the excepted noun takes the case its role demands, which turns the construction into “only”.",
+  "intro": "The **exception** (الِاسْتِثْنَاءُ) has three parts: the general group (الْمُسْتَثْنَى مِنْهُ), the particle, and the excepted item (الْمُسْتَثْنَى). The case of the excepted noun depends on two things: whether the sentence is **positive or negative**, and whether the **general group is mentioned**.",
+  "sections": {
+    "illa": {
+      "title": "illā: except, only",
+      "body": "- **Positive sentence, group mentioned**: the excepted noun is **accusative**: حَضَرَ الطُّلَّابُ إِلَّا طَالِبًا “the students came except one”.\n- **Negative sentence, group not mentioned**: إِلَّا is “transparent”, and the noun takes the case its **role in the sentence** requires. Negation + إِلَّا = “only”: مَا حَضَرَ إِلَّا طَالِبٌ “only one student came” (subject → nominative).",
+      "examples": {
+        "e1": { "tr": "The students came, except one.", "note": "Positive sentence with the group named: accusative طَالِبًا." },
+        "e2": { "tr": "Only one student came.", "note": "Negative, no group named: طَالِبٌ is the subject of حَضَرَ, so nominative." },
+        "e3": { "tr": "I saw only Zayd.", "note": "Here the excepted noun is the object of رَأَيْتُ, so accusative." },
+        "e4": { "tr": "I drink only water.", "note": "لَا … إِلَّا: the standard way to say “only” with a verb." },
+        "e5": { "tr": "There is no god but God.", "note": "The first half of the shahāda: لَا of absolute negation + إِلَّا. اللّٰهُ is nominative." }
+      }
+    },
+    "ghayr": {
+      "title": "ghayr, siwā, mā ʿadā",
+      "body": "**غَيْرُ** and **سِوَى** are nouns meaning “other than”. The excepted item follows them as the **second term of an iḍāfa (genitive)**, while غَيْرُ itself takes the case that the excepted noun would have taken after إِلَّا. سِوَى shows no case. **مَا عَدَا** and **مَا خَلَا** “except” are followed by an accusative.",
+      "examples": {
+        "e1": { "tr": "The students came, except one.", "note": "غَيْرَ takes the accusative (as طَالِبًا would after إِلَّا); its partner طَالِبٍ is genitive." },
+        "e2": { "tr": "I don't know anyone here but you.", "note": "سِوَى + pronoun suffix ـكَ." },
+        "e3": { "tr": "I have nothing but this.", "note": "Negative sentence: غَيْرُ is the subject, so nominative." },
+        "e4": { "tr": "Everyone passed except two.", "note": "مَا عَدَا + accusative اثْنَيْنِ, its alif silent after the preceding vowel." }
+      }
+    },
+    "restriction": {
+      "title": "Restriction: “nothing but, merely”",
+      "body": "Negation + إِلَّا, and the particle **إِنَّمَا**, are used to **restrict** a statement (الْقَصْرُ): “I am only a student”, “actions are only by intentions”. With إِنَّمَا the restricted element comes **last**. Restriction is studied as a rhetorical device at C2.",
+      "examples": {
+        "e1": { "tr": "I am only a student.", "note": "مَا … إِلَّا around a nominal sentence: nothing but a student." },
+        "e2": { "tr": "Actions are judged only by intentions.", "note": "The opening of a famous ḥadīth. إِنَّمَا does not change case endings." },
+        "e3": { "tr": "This is nothing but a dream.", "note": "Restriction with مَا … إِلَّا." },
+        "e4": { "tr": "I have no friend but you.", "note": "لَيْسَ … إِلَّا: the pronoun أَنْتَ follows إِلَّا." }
+      }
+    }
+  },
+  "takeaways": [
+    "Positive sentence + group mentioned: إِلَّا + accusative.",
+    "Negative sentence + group not mentioned: the noun takes its normal case (= “only”).",
+    "غَيْرُ / سِوَى + genitive; مَا عَدَا / مَا خَلَا + accusative.",
+    "مَا … إِلَّا and إِنَّمَا express restriction (“only, merely”)."
+  ]
+}

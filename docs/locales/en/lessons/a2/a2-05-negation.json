@@ -1,0 +1,52 @@
+{
+  "title": "Negation: lā, mā and laysa",
+  "summary": "Each kind of sentence has its own negator: لَا before present verbs, مَا or لَمْ for the past, and لَيْسَ for verbless sentences.",
+  "intro": "English negates almost everything with *not*. Arabic chooses the negator according to the **tense** and the **type of sentence**:\n\n| Sentence | Negator | Example |\n|---|---|---|\n| Present verb | لَا + indicative | لَا أَفْهَمُ |\n| Past verb | مَا + perfect, or لَمْ + jussive | مَا فَهِمْتُ / لَمْ أَفْهَمْ |\n| Nominal sentence | لَيْسَ + accusative predicate | لَسْتُ مُتْعَبًا |\n| Future | لَنْ + subjunctive (Lesson 13) | لَنْ أَذْهَبَ |",
+  "sections": {
+    "la": {
+      "title": "lā + present tense",
+      "body": "Place **لَا** directly before an imperfect verb. Nothing else changes: the verb keeps its indicative ending. لَا also means “no” as an answer, so it can appear twice in a row.",
+      "examples": {
+        "e1": { "tr": "I don't understand this question.", "note": "لَا + أَفْهَمُ: the verb is unchanged." },
+        "e2": { "tr": "My father doesn't drink coffee.", "note": "Verb-first order is normal after لَا: لَا يَشْرَبُ أَبِي." },
+        "e3": { "tr": "My mother doesn't work on Fridays.", "note": "يَوْمَ الْجُمُعَةِ “on Friday” is an accusative of time." },
+        "e4": { "tr": "We don't live here.", "note": "With a pronoun subject first, لَا still comes immediately before the verb." },
+        "e5": { "tr": "No, I don't know the answer.", "note": "The first لَا is the answer “no”; the second negates the verb." }
+      }
+    },
+    "past": {
+      "title": "The past: mā + perfect, or lam + jussive",
+      "body": "There are two ways to negate the past:\n\n- **مَا + perfect**: simple and common, especially in speech: مَا ذَهَبْتُ;\n- **لَمْ + jussive**: the standard written form. لَمْ is followed by the **imperfect** in the jussive mood, which ends in **sukūn** instead of ḍamma, yet the meaning is **past**: لَمْ أَذْهَبْ “I did not go”.\n\nNewspapers and books overwhelmingly use لَمْ. The full jussive (including forms that drop a final nūn) is taught at B1.",
+      "examples": {
+        "e1": { "tr": "I didn't go to work yesterday.", "note": "مَا + the perfect ذَهَبْتُ. أَمْسِ “yesterday” always ends in kasra." },
+        "e2": { "tr": "The student didn't understand the question.", "note": "مَا + فَهِمَ, VSO order." },
+        "e3": { "tr": "I didn't go to work yesterday.", "note": "The same meaning as example 1 in written style: لَمْ + أَذْهَبْ, an imperfect form ending in sukūn." },
+        "e4": { "tr": "Salmā didn't write the letter.", "note": "تَكْتُبْ: jussive, sukūn on the last letter." },
+        "e5": { "tr": "We didn't eat anything.", "note": "نَأْكُلْ: jussive of نَأْكُلُ. شَيْئًا “a thing, anything”." }
+      }
+    },
+    "laysa": {
+      "title": "laysa: “is not”",
+      "body": "**لَيْسَ** negates a nominal sentence. It conjugates like a past-tense verb (note the short stem لَسْـ before consonant endings), but its meaning is **present**. Its predicate goes into the **accusative**: الْبَيْتُ كَبِيرٌ → الْبَيْتُ لَيْسَ كَبِيرًا.",
+      "tables": {
+        "conj": {
+          "headers": { "pron": "Pronoun", "form": "Form", "tl": "Transliteration" }
+        }
+      },
+      "after": "> A prepositional predicate is not affected: لَسْنَا مِنْ هُنَا. Only a noun or adjective predicate shows the accusative.",
+      "examples": {
+        "e1": { "tr": "I am not a student.", "note": "لَسْتُ + accusative predicate طَالِبًا (not طَالِبٌ)." },
+        "e2": { "tr": "The house is not big.", "note": "The subject stays nominative; the predicate becomes accusative: كَبِيرًا." },
+        "e3": { "tr": "This is not my car.", "note": "لَيْسَتْ (feminine) agrees with هٰذِهِ." },
+        "e4": { "tr": "We are not from here.", "note": "The predicate is a prepositional phrase, so no accusative is visible." },
+        "e5": { "tr": "They are not engineers.", "note": "The accusative of the masculine sound plural is ـِينَ: مُهَنْدِسِينَ." }
+      }
+    }
+  },
+  "takeaways": [
+    "Present: لَا + indicative.",
+    "Past: مَا + perfect (simple), or لَمْ + jussive (standard written form).",
+    "Nominal sentences: لَيْسَ, conjugated like a past verb, with an accusative predicate.",
+    "Future: لَنْ + subjunctive (Lesson 13)."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Metaphor, figurative usage and metonymy",
+  "summary": "A metaphor is a simile with one side removed; figurative usage (majāz mursal) shifts a word's meaning through a relation other than resemblance; metonymy (kināya) states one thing to suggest another that follows from it.",
+  "intro": "These three figures complete ʿilm al-bayān. All involve using words beyond their literal meaning (الْمَجَازُ), and the critic asks two questions: **what is the relation** between the literal and the intended meaning, and **what in the context** (الْقَرِينَةُ) prevents a literal reading?\n\n| Figure | Relation | Literal meaning possible? |\n|---|---|---|\n| اِسْتِعَارَةٌ metaphor | resemblance | no |\n| مَجَازٌ مُرْسَلٌ figurative usage | other (cause, part, place…) | no |\n| كِنَايَةٌ metonymy | consequence | yes, but not intended |",
+  "sections": {
+    "istiara": {
+      "title": "Metaphor (istiʿāra)",
+      "body": "A metaphor is a **simile with one side omitted**:\n\n- **explicit metaphor** (اِسْتِعَارَةٌ تَصْرِيحِيَّةٌ): the thing compared is omitted and its image named: “I saw a lion giving a speech” (a brave man);\n- **implicit metaphor** (اِسْتِعَارَةٌ مَكْنِيَّةٌ): the image is omitted, and one of its attributes is attached to the thing compared: “death sank its claws” (death as a beast).",
+      "examples": {
+        "e1": { "tr": "I saw a lion giving a speech.", "note": "Explicit metaphor: “lion” = a brave man. The clue (qarīna) is يَخْطُبُ: lions do not give speeches." },
+        "e2": { "tr": "…to bring people out of the darkness into the light. (Qurʾān 14:1)", "note": "Explicit metaphors: darkness = misguidance, light = guidance." },
+        "e3": { "tr": "And my head is aflame with grey hair. (Qurʾān 19:4)", "note": "Implicit metaphor: grey hair spreading is a fire (unnamed), indicated by its attribute “to blaze”." },
+        "e4": { "tr": "And when Death sinks in its claws…", "note": "Abū Dhuʾayb al-Hudhalī: Death is a predator (unnamed), shown by its claws. An implicit metaphor." },
+        "e5": { "tr": "And lower to them the wing of humility, out of mercy. (Qurʾān 17:24)", "note": "On treating one's parents: humility is a bird lowering its wing over its young." }
+      }
+    },
+    "majaz-mursal": {
+      "title": "Figurative usage (majāz mursal)",
+      "body": "Here the relation between the two meanings is **not resemblance** but some other link (عَلَاقَةٌ): **cause** for effect (rain for grass), **whole** for part (fingers for fingertips), **part** for whole (neck for a person), **instrument** for its product (hand for a favour).",
+      "examples": {
+        "e1": { "tr": "The cattle grazed the rain.", "note": "Rain stands for the grass it causes: a causal relation (سَبَبِيَّةٌ)." },
+        "e2": { "tr": "They put their fingers in their ears. (Qurʾān 2:19)", "note": "The whole (fingers) for the part (fingertips): كُلِّيَّةٌ. It conveys their panic." },
+        "e3": { "tr": "…then the freeing of a believing neck. (Qurʾān 4:92)", "note": "The part (neck) for the whole person (a slave): جُزْئِيَّةٌ." },
+        "e4": { "tr": "This man has done me a favour. (lit. has a hand with me)", "note": "Hand, the instrument of giving, stands for the favour given: آلِيَّةٌ." }
+      }
+    },
+    "kinaya": {
+      "title": "Metonymy (kināya)",
+      "body": "A **kināya** states something whose literal meaning is possible but **not the point**: the point is what it implies. It can point to a **quality** (a long sword-belt implies tallness), to a **person or thing**, or attribute something to a person indirectly (كِنَايَةٌ عَنْ نِسْبَةٍ).",
+      "examples": {
+        "e1": { "tr": "He has a long sword-belt and a lofty tent-pole.", "note": "Al-Khansāʾ on her brother: the long belt implies tallness; the high pole implies a noble, prominent house." },
+        "e2": { "tr": "The fall of her earring is far.", "note": "ʿUmar ibn Abī Rabīʿa: a long distance from earlobe to shoulder implies a long, graceful neck." },
+        "e3": { "tr": "So he began wringing his hands over what he had spent on it. (Qurʾān 18:42)", "note": "Wringing the hands implies regret." },
+        "e4": { "tr": "Glory walks in his stirrups.", "note": "Glory is attributed to him indirectly, through what accompanies him: كِنَايَةٌ عَنْ نِسْبَةٍ." }
+      }
+    }
+  },
+  "takeaways": [
+    "Istiʿāra = simile minus one side: explicit (image named) or implicit (image implied by an attribute).",
+    "Majāz mursal = transfer through a non-resemblance relation: cause, whole, part, instrument.",
+    "Kināya = a statement that is possible literally but intended for what it implies."
+  ]
+}

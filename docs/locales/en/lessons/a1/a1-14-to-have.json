@@ -1,0 +1,56 @@
+{
+  "title": "Expressing “to have”",
+  "summary": "Arabic has no verb “to have”. Instead it says “at me is a book”: عِنْدِي كِتَابٌ. Three prepositions share the job, each with its own nuance.",
+  "intro": "Possession in Arabic is expressed with a **nominal sentence of the “there is” type** (Lesson 12): a preposition with a pronoun suffix comes first, and the thing possessed follows as an indefinite subject in the nominative.\n\n| Arabic | Literally | Meaning |\n|---|---|---|\n| عِنْدِي كِتَابٌ | at me (is) a book | I have a book. |\n| لِي صَدِيقٌ | to me (is) a friend | I have a friend. |\n| مَعِي قَلَمٌ | with me (is) a pen | I have a pen on me. |\n\nBecause the possessed thing is grammatically the **subject**, it is nominative (*-un*), not an object.",
+  "sections": {
+    "inda": {
+      "title": "ʿinda: the everyday “have”",
+      "body": "**عِنْدَ** “at, by” is the most general way to express having: objects, family, appointments, illnesses, plans. It takes the possessive suffixes: عِنْدِي, عِنْدَكَ, عِنْدَكِ, عِنْدَهُ, عِنْدَهَا, عِنْدَنَا, عِنْدَكُمْ, عِنْدَهُمْ… With a noun owner, the noun follows in the genitive: عِنْدَ سَمِيرٍ “Samīr has”.",
+      "examples": {
+        "e1": { "tr": "I have a brother and a sister.", "note": "عِنْدِي + two indefinite nominative nouns joined by وَ." },
+        "e2": { "tr": "She has a red car.", "note": "The possessed noun can have an adjective. حَمْرَاءُ is the feminine of أَحْمَرُ “red”." },
+        "e3": { "tr": "Do you (pl.) have any questions?", "note": "A question is formed with هَلْ as usual. أَسْئِلَةٌ is the plural of سُؤَالٌ “question”." },
+        "e4": { "tr": "Samīr has an appointment today.", "note": "With a noun as owner: عِنْدَ + genitive سَمِيرٍ. Before the article, the tanwīn of مَوْعِدٌ gets a helping vowel: *mawʿiduni l-yawma*." },
+        "e5": { "tr": "We have an exam tomorrow.", "note": "The alif of امْتِحَانٌ is silent after a vowel (waṣl): *ʿindana mtiḥānun*." }
+      }
+    },
+    "li": {
+      "title": "li-: belonging and lasting relationships",
+      "body": "**لِـ** “to, for” expresses belonging. It is preferred for **relatives, friends, and inherent features**, things that are yours rather than things you merely hold. With suffixes: لِي, لَكَ, لَكِ, لَهُ, لَهَا, لَنَا, لَكُمْ, لَهُمْ… Non-human owners (a house, a city) also use لِـ naturally.",
+      "examples": {
+        "e1": { "tr": "I have a friend in Tunis.", "note": "لِي “to me” for a personal relationship." },
+        "e2": { "tr": "He has three children.", "note": "لَهُ + a number phrase. Numbers 3–10 take the opposite gender of the noun, a rule you will learn at A2." },
+        "e3": { "tr": "The house has a big garden.", "note": "A thing as owner: لِلْبَيْتِ (لِـ + الْبَيْتِ, with the alif dropped in writing)." },
+        "e4": { "tr": "We have kind neighbours.", "note": "لَنَا “to us”. جِيرَانٌ and لُطَفَاءُ are plurals of جَارٌ and لَطِيفٌ." },
+        "e5": { "tr": "The city has a long history.", "note": "An inherent feature of the owner: لِلْمَدِينَةِ تَارِيخٌ." }
+      }
+    },
+    "maa": {
+      "title": "maʿa: having something on you",
+      "body": "**مَعَ** “with” expresses what you have **with you right now**: a pen, money, your keys, your passport, or a companion. With suffixes: مَعِي, مَعَكَ, مَعَكِ, مَعَهُ, مَعَهَا, مَعَنَا…",
+      "examples": {
+        "e1": { "tr": "Do you have a pen (on you)?", "note": "مَعَكَ asks about what the person is carrying at the moment, not what they own." },
+        "e2": { "tr": "I have the car key with me.", "note": "The possessed thing can be definite, as here: مِفْتَاحُ السَّيَّارَةِ “the key of the car”." },
+        "e3": { "tr": "She has her passport with her.", "note": "مَعَهَا … سَفَرِهَا: both the preposition and the noun carry “her”." },
+        "e4": { "tr": "We have a guest tonight.", "note": "مَعَنَا for a person who is with us. اللَّيْلَةَ “tonight” is an adverb of time." }
+      }
+    },
+    "negative-past": {
+      "title": "Not having, and having in the past",
+      "body": "Two verbs, previewed here and taught fully later, extend the pattern:\n\n- **لَيْسَ** “is not” negates it: لَيْسَ عِنْدِي وَقْتٌ “I don't have time.”\n- **كَانَ** “was” puts it in the past: كَانَ عِنْدِي وَقْتٌ “I had time.”\n\nIn both cases the rest of the sentence stays exactly as it was.",
+      "examples": {
+        "e1": { "tr": "I don't have time.", "note": "لَيْسَ placed before عِنْدِي. The possessed noun stays nominative." },
+        "e2": { "tr": "He doesn't have a brother.", "note": "Negating لَهُ in the same way." },
+        "e3": { "tr": "I don't have any money on me.", "note": "Negating مَعِي. نُقُودٌ “money” is plural in Arabic." },
+        "e4": { "tr": "We had a dog.", "note": "كَانَ “was” before the preposition phrase moves the sentence into the past." },
+        "e5": { "tr": "I had a friend in Beirut.", "note": "كَانَ لِي: a past relationship. بَيْرُوتَ takes fatḥa after a preposition, like بَغْدَادَ." }
+      }
+    }
+  },
+  "takeaways": [
+    "There is no verb “to have”: use a preposition + suffix, then the possessed noun (nominative, usually indefinite).",
+    "عِنْدَ: general possession; لِـ: relationships and inherent features; مَعَ: what you have on you.",
+    "لَيْسَ negates (“don't have”); كَانَ makes it past (“had”).",
+    "With A1 complete, you can describe people and things, say where they are, what they have, and ask about all of it, without a single verb."
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "title": "The followers (tawābiʿ)",
+  "summary": "Four kinds of words take their case from the word they follow: the adjective (naʿt), the emphasis word (tawkīd), the apposition (badal) and the coordinated noun (ʿaṭf).",
+  "intro": "A **follower** (تَابِعٌ, pl. تَوَابِعُ) has no case of its own: it copies the case of the word it follows (الْمَتْبُوعُ). Identifying followers is essential to iʿrāb, because their case is explained simply by التَّبَعِيَّةُ “following”. There are four:\n\n| Follower | Function | Example |\n|---|---|---|\n| النَّعْتُ | describes | الرَّجُلُ الْكَرِيمُ |\n| التَّوْكِيدُ | emphasises | الْمُدِيرُ نَفْسُهُ |\n| الْبَدَلُ | replaces / specifies | أَخُوكَ زَيْدٌ |\n| الْعَطْفُ | is coordinated | زَيْدٌ وَعَلِيٌّ |",
+  "sections": {
+    "nat": {
+      "title": "The adjective, including the “causal” adjective",
+      "body": "The ordinary adjective (نَعْتٌ حَقِيقِيٌّ) agrees fully with its noun (A1.10). A **causal adjective** (نَعْتٌ سَبَبِيٌّ) describes something belonging to the noun: “a man whose father is generous”. It agrees with the preceding noun in **case and definiteness**, but with the following noun (its real subject) in **gender**, and it stays singular. A clause can also be a naʿt after an indefinite noun.",
+      "examples": {
+        "e1": { "tr": "The generous man came.", "note": "نَعْتٌ حَقِيقِيٌّ: full agreement, nominative." },
+        "e2": { "tr": "I passed by a man whose father is generous.", "note": "كَرِيمٍ: نَعْتٌ سَبَبِيٌّ, genitive and indefinite like رَجُلٍ, but describing أَبُوهُ, which is its subject (nominative)." },
+        "e3": { "tr": "I saw a woman of good character.", "note": "حَسَنًا: accusative and indefinite like امْرَأَةً, masculine to agree with خُلُقُهَا." },
+        "e4": { "tr": "This is a student who loves reading.", "note": "The clause يُحِبُّ الْقِرَاءَةَ is a naʿt: جُمْلَةٌ فِي مَحَلِّ رَفْعٍ نَعْتٌ." }
+      }
+    },
+    "tawkid": {
+      "title": "Emphasis words",
+      "body": "**Lexical emphasis** (تَوْكِيدٌ مَعْنَوِيٌّ) uses نَفْسٌ / عَيْنٌ (“himself, the very”), كُلٌّ / جَمِيعٌ (“all”) and كِلَا / كِلْتَا (“both”), each with a pronoun suffix referring back to the noun. They follow the noun's case.",
+      "examples": {
+        "e1": { "tr": "The director himself came.", "note": "نَفْسُهُ: تَوْكِيدٌ مَرْفُوعٌ, following الْمُدِيرُ." },
+        "e2": { "tr": "I read the whole book.", "note": "كُلَّهُ: accusative, following الْكِتَابَ." },
+        "e3": { "tr": "The students attended, all of them.", "note": "جَمِيعُهُمْ: nominative, plural suffix." },
+        "e4": { "tr": "Both students passed.", "note": "كِلَاهُمَا: with a pronoun suffix, كِلَا declines like a dual (كِلَيْهِمَا in acc./gen.)." },
+        "e5": { "tr": "I met the minister himself.", "note": "عَيْنَهُ “his very self”: accusative." }
+      }
+    },
+    "badal": {
+      "title": "Apposition (badal)",
+      "body": "A **badal** is a second noun that specifies or replaces the first, in the same case. Types:\n\n- **whole for whole** (بَدَلُ كُلٍّ مِنْ كُلٍّ): أَخُوكَ زَيْدٌ;\n- **part for whole** (بَدَلُ بَعْضٍ مِنْ كُلٍّ): الْكِتَابَ نِصْفَهُ;\n- **inclusion** (بَدَلُ اشْتِمَالٍ): a quality of the first: الطَّالِبُ أَدَبُهُ.\n\nThe last two carry a pronoun referring back.",
+      "examples": {
+        "e1": { "tr": "Your brother Zayd came.", "note": "زَيْدٌ: بَدَلٌ مُطَابِقٌ مَرْفُوعٌ, the same person as أَخُوكَ." },
+        "e2": { "tr": "I read half of the book.", "note": "نِصْفَهُ: بَدَلُ بَعْضٍ مِنْ كُلٍّ, accusative like الْكِتَابَ." },
+        "e3": { "tr": "I liked the student's manners. (lit. the student pleased me, his manners)", "note": "أَدَبُهُ: بَدَلُ اشْتِمَالٍ, a quality of the student." },
+        "e4": { "tr": "The Companion Abū Hurayra narrated the ḥadīth.", "note": "أَبُو هُرَيْرَةَ is a badal of الصَّحَابِيُّ, nominative, with the wāw of the five nouns." }
+      }
+    },
+    "atf": {
+      "title": "Coordination (ʿaṭf)",
+      "body": "A noun joined by a **coordinating particle** takes the same case. The particles differ in meaning: وَ and, فَـ and then, ثُمَّ then later, أَوْ or, أَمْ or (in questions), بَلْ rather, لَا not, لٰكِنْ but.",
+      "examples": {
+        "e1": { "tr": "Zayd and ʿAlī came.", "note": "عَلِيٌّ: مَعْطُوفٌ مَرْفُوعٌ, following زَيْدٌ." },
+        "e2": { "tr": "Will you drink tea or coffee?", "note": "أَمْ in an alternative question: قَهْوَةً follows شَايًا in the accusative." },
+        "e3": { "tr": "Take this one or that one.", "note": "أَوْ “or”; both demonstratives are in the accusative position." },
+        "e4": { "tr": "Zayd didn't come; rather, ʿAlī did.", "note": "بَلْ after a negative transfers the statement to the second noun." },
+        "e5": { "tr": "I read the book, not the magazine.", "note": "لَا negates the second item: الْمَجَلَّةَ follows in the accusative." }
+      }
+    }
+  },
+  "takeaways": [
+    "Followers copy the case of the preceding word: naʿt, tawkīd, badal, ʿaṭf.",
+    "Causal adjective: case and definiteness from the preceding noun, gender from the following one.",
+    "Emphasis words نَفْسٌ، عَيْنٌ، كُلٌّ، جَمِيعٌ، كِلَا take a returning suffix.",
+    "Badal: whole, part, or inclusion; ʿaṭf with وَ، فَـ، ثُمَّ، أَوْ، أَمْ، بَلْ، لَا، لٰكِنْ."
+  ]
+}

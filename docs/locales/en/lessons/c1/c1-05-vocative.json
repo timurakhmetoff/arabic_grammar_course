@@ -1,0 +1,44 @@
+{
+  "title": "The vocative",
+  "summary": "Calling someone with يَا follows special case rules: a name or a specific person takes a bare ḍamma (يَا زَيْدُ), while an iḍāfa or an unspecified person is accusative (يَا عَبْدَ اللّٰهِ).",
+  "intro": "The **vocative** (النِّدَاءُ) is most often introduced by **يَا**. The noun called (الْمُنَادَى) is, in theory, the object of an implied verb “I call”, so its basic case is the accusative. But two common types are **mabnī on ḍamma**, a fixed ending without tanwīn. Which one applies depends on the type of noun:\n\n| Type | Ending | Example |\n|---|---|---|\n| proper name / specific person | ḍamma, no tanwīn | يَا زَيْدُ، يَا رَجُلُ |\n| first term of an iḍāfa | accusative | يَا عَبْدَ اللّٰهِ |\n| unspecified person | accusative with tanwīn | يَا رَجُلًا |",
+  "sections": {
+    "single": {
+      "title": "Names and specific persons: fixed ḍamma",
+      "body": "A single (non-iḍāfa) proper name (الْعَلَمُ الْمُفْرَدُ), or a common noun addressed to a **specific** person (النَّكِرَةُ الْمَقْصُودَةُ), is **mabnī on ḍamma** in the position of an accusative. Tanwīn disappears, even on names that normally have it: مُحَمَّدٌ → يَا مُحَمَّدُ.",
+      "examples": {
+        "e1": { "tr": "Muḥammad, come here.", "note": "مُحَمَّدُ: مُنَادًى مَبْنِيٌّ عَلَى الضَّمِّ فِي مَحَلِّ نَصْبٍ. No tanwīn." },
+        "e2": { "tr": "Fāṭima, where are you?", "note": "Diptote or not, the ending is the same fixed ḍamma." },
+        "e3": { "tr": "You there (man), watch out!", "note": "رَجُلُ addresses a particular man, so it is an نَكِرَةٌ مَقْصُودَةٌ: ḍamma, no tanwīn." },
+        "e4": { "tr": "Sir (teacher), I have a question.", "note": "A title used to address someone: يَا أُسْتَاذُ." }
+      }
+    },
+    "mudaf": {
+      "title": "Iḍāfa and unspecified persons: accusative",
+      "body": "If the called noun is the **first term of an iḍāfa** (الْمُضَافُ), or something like it, it is a normal **accusative**. With the suffix ـِي “my” the yāʾ is often shortened to a kasra: يَا رَبِّ = يَا رَبِّي. An **unspecified** person (النَّكِرَةُ غَيْرُ الْمَقْصُودَةِ), as in a blind man calling out to anyone, takes accusative tanwīn.",
+      "examples": {
+        "e1": { "tr": "ʿAbdallāh, listen.", "note": "عَبْدَ: مُنَادًى مَنْصُوبٌ لِأَنَّهُ مُضَافٌ. The imperative اِسْمَعْ loses its initial vowel after the comma in connected speech." },
+        "e2": { "tr": "O seeker of knowledge, be patient.", "note": "طَالِبَ الْعِلْمِ: an accusative iḍāfa." },
+        "e3": { "tr": "My friends, thank you.", "note": "أَصْدِقَائِي: muḍāf to “my”, so accusative (implied)." },
+        "e4": { "tr": "My Lord, forgive me.", "note": "رَبِّ = رَبِّي with the yāʾ shortened to kasra: typical of prayers." },
+        "e5": { "tr": "O (anyone) travelling to Mecca, pray for us.", "note": "No particular person is meant: نَكِرَةٌ غَيْرُ مَقْصُودَةٍ, accusative with tanwīn مُسَافِرًا." }
+      }
+    },
+    "ayyuha": {
+      "title": "ayyuhā, Allāhumma, and lamentation",
+      "body": "- A noun **with the article** cannot follow يَا directly. Insert **أَيُّهَا** (fem. **أَيَّتُهَا**): يَا أَيُّهَا النَّاسُ. أَيُّ is the called noun (ḍamma); the noun after it is nominative.\n- يَا may be omitted, especially with أَيُّهَا.\n- **اللّٰهُمَّ** “O God” replaces يَا اللّٰهُ; the final مَّ stands for the vocative particle.\n- **وَا** is used for lamentation (النُّدْبَةُ), often with a final ـَاهْ.",
+      "examples": {
+        "e1": { "tr": "O people!", "note": "أَيُّ: مُنَادًى مَبْنِيٌّ عَلَى الضَّمِّ. هَا: لِلتَّنْبِيهِ. النَّاسُ: بَدَلٌ مَرْفُوعٌ (or نَعْتٌ)." },
+        "e2": { "tr": "Students (f.), sit down.", "note": "Feminine أَيَّتُهَا before a feminine plural." },
+        "e3": { "tr": "Dear readers,", "note": "يَا omitted: a frequent opening in journalism and letters." },
+        "e4": { "tr": "O God, have mercy on us.", "note": "اللّٰهُمَّ: the مَّ compensates for the omitted يَا." },
+        "e5": { "tr": "Alas, what sorrow!", "note": "Lamentation with وَا + ـَاهْ (pausal hāʾ with sukūn)." }
+      }
+    }
+  },
+  "takeaways": [
+    "Proper names and specific persons after يَا: fixed ḍamma, no tanwīn (يَا زَيْدُ).",
+    "Iḍāfa and unspecified persons: accusative (يَا عَبْدَ اللّٰهِ، يَا رَجُلًا).",
+    "With the article use أَيُّهَا / أَيَّتُهَا; اللّٰهُمَّ = O God; وَا for lamentation."
+  ]
+}

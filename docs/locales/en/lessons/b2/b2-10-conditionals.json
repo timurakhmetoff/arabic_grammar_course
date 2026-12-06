@@ -1,0 +1,44 @@
+{
+  "title": "Conditional sentences",
+  "summary": "إِنْ and إِذَا introduce real conditions, لَوْ hypothetical or impossible ones. The verb forms in each clause follow fixed rules, and the answer clause sometimes needs فَـ.",
+  "intro": "A conditional sentence has two clauses: the **condition** (فِعْلُ الشَّرْطِ, “if…”) and the **answer** (جَوَابُ الشَّرْطِ, “then…”). Arabic tense works differently here: the **past tense** is very often used for a condition about the future, because the verb form marks the condition rather than the time.\n\n| Particle | Type | Verbs |\n|---|---|---|\n| إِنْ | real, possible | jussive or past in both clauses |\n| إِذَا | real, expected (“when, if”) | past in the condition |\n| لَوْ | hypothetical, contrary to fact | past + لَـ in the answer |",
+  "sections": {
+    "in": {
+      "title": "in: possible conditions",
+      "body": "**إِنْ** takes either the **jussive** in both clauses (formal, proverbial) or the **past** in both (meaning is present or future).\n\nThe answer must start with **فَـ** whenever it cannot be a plain verb of the same kind, for example if it is a nominal sentence, a future with سَـ, an imperative, a prohibition, or contains قَدْ or لَنْ.",
+      "examples": {
+        "e1": { "tr": "If you study, you will succeed.", "note": "Jussive in both clauses: تَدْرُسْ / تَنْجَحْ." },
+        "e2": { "tr": "If you visit me, I will honour you.", "note": "Past in both clauses, with future meaning." },
+        "e3": { "tr": "If you don't hurry, you'll be late.", "note": "The answer contains سَـ, so it needs فَـ." },
+        "e4": { "tr": "If you are busy, don't come.", "note": "The answer is a prohibition (لَا + jussive تَأْتِ), so فَـ." },
+        "e5": { "tr": "If you persevere, you will triumph.", "note": "Five verbs in the jussive drop their nūn: تَصْبِرُوا / تَنْتَصِرُوا." }
+      }
+    },
+    "idha": {
+      "title": "idhā: when / if (expected)",
+      "body": "**إِذَا** is the commonest conditional in modern writing. It presents the condition as **likely or expected**, close to “when(ever)”. It is followed by a **past** verb (or a noun subject followed by a verb), and the answer may be past, or introduced by فَـ under the same rules as إِنْ.",
+      "examples": {
+        "e1": { "tr": "When summer comes, we travel to the seaside.", "note": "إِذَا + past, answer in the past: a general or habitual truth." },
+        "e2": { "tr": "If you're late, call me.", "note": "Answer in the imperative, so فَـ (with the waṣl of اِتَّصِلْ)." },
+        "e3": { "tr": "If you study, you succeed.", "note": "Past in both clauses with a general meaning." },
+        "e4": { "tr": "When you arrive, let me know.", "note": "Imperative answer: فَأَخْبِرُونِي (Form IV + ـنِي)." }
+      }
+    },
+    "law": {
+      "title": "law and lawlā: hypothetical conditions",
+      "body": "**لَوْ** introduces an **unreal** condition, either unlikely (“if I had…”) or contrary to fact (“if I had known…”). Both clauses are usually in the **past**, and the answer usually begins with **لَـ**; a negative answer uses لَمَا.\n\n**لَوْلَا** + noun (nominative) means “were it not for…”.",
+      "examples": {
+        "e1": { "tr": "If I had time, I would help you.", "note": "لَوْ + كَانَ, answer with لَـ + past." },
+        "e2": { "tr": "If you had studied, you would have passed.", "note": "Contrary to fact: the time is understood from context." },
+        "e3": { "tr": "If I had known about it, I wouldn't have gone.", "note": "Negative answer: لَمَا + past." },
+        "e4": { "tr": "Were it not for the rain, we would have gone out.", "note": "لَوْلَا + nominative noun, answer with لَـ." }
+      }
+    }
+  },
+  "takeaways": [
+    "إِنْ: jussive or past in both clauses, for possible conditions.",
+    "إِذَا: past verb, for expected conditions (“when, if”).",
+    "لَوْ: past + لَـ in the answer (negative لَمَا), for unreal conditions; لَوْلَا + noun = “were it not for”.",
+    "فَـ introduces an answer that is nominal, future, imperative, prohibitive, or contains قَدْ / لَنْ."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Statement and performative speech",
+  "summary": "Rhetoric divides speech into khabar (statements that can be true or false) and inshāʾ (commands, questions, wishes, calls). The art lies in using each form for something other than its literal purpose.",
+  "intro": "**Khabar** (الْخَبَرُ) is any utterance that can be called true or false: “Zayd came.” **Inshāʾ** (الْإِنْشَاءُ) cannot: “Come!”, “Did he come?”, “If only he would come!”. Requesting inshāʾ (الْإِنْشَاءُ الطَّلَبِيُّ) has five forms: command, prohibition, question, wish and vocative.\n\nThe heart of this chapter of ʿilm al-maʿānī is that each form can **depart from its literal meaning** (خُرُوجٌ عَنْ مُقْتَضَى الظَّاهِرِ) to express prayer, challenge, threat, reproach, longing, and much more. Context reveals the intended meaning.",
+  "sections": {
+    "command": {
+      "title": "Commands that are not commands",
+      "body": "The imperative literally asks a superior's demand of an inferior. Addressed **upward** it is a **prayer** (دُعَاءٌ); addressed to someone unable to comply it is a **challenge** (تَعْجِيزٌ); with an obvious negative consequence it is a **threat** (تَهْدِيدٌ); addressed to a non-person it is a **wish** (تَمَنٍّ).",
+      "examples": {
+        "e1": { "tr": "Our Lord, give us good in this world. (Qurʾān 2:201)", "note": "Imperative آتِ addressed to God: a prayer, not an order." },
+        "e2": { "tr": "Do whatever you wish. (Qurʾān 41:40)", "note": "Followed by a reminder that God sees all deeds: a threat, not permission." },
+        "e3": { "tr": "Then produce a sūra like it. (Qurʾān 2:23)", "note": "A challenge (taʿjīz): the addressees cannot comply." },
+        "e4": { "tr": "O long night, will you not clear away?", "note": "Imruʾ al-Qays addressing the night, which cannot obey: a wish expressing his despair. The final ī of انْجَلِي is a poetic lengthening." }
+      }
+    },
+    "question": {
+      "title": "Rhetorical questions",
+      "body": "A question whose answer is known can express **negation** (النَّفْيُ), **affirmation** (التَّقْرِيرُ), **wonder or disapproval** (التَّعَجُّبُ، الْإِنْكَارُ), **longing** (الِاسْتِبْطَاءُ) and **reproach** (التَّوْبِيخُ).",
+      "examples": {
+        "e1": { "tr": "Is the reward for good anything but good? (Qurʾān 55:60)", "note": "Negation: “the reward for good is nothing but good”. The إِلَّا confirms it." },
+        "e2": { "tr": "Did We not expand your breast for you? (Qurʾān 94:1)", "note": "Affirmation (taqrīr): “We did expand it”. The answer “yes” is presupposed." },
+        "e3": { "tr": "How can you disbelieve in God? (Qurʾān 2:28)", "note": "Wonder and disapproval, followed in the verse by the reasons why disbelief is unthinkable." },
+        "e4": { "tr": "When will God's help come? (Qurʾān 2:214)", "note": "Not a request for a date: an expression of longing under hardship." },
+        "e5": { "tr": "Do you command people to righteousness and forget yourselves? (Qurʾān 2:44)", "note": "Reproach: the question exposes the contradiction." }
+      }
+    },
+    "khabar-as-insha": {
+      "title": "Statements used as requests, and wishes",
+      "body": "Conversely, a **statement form** can carry a request: past-tense verbs for prayers (“may God have mercy on him”), or a present-tense statement for a binding rule, which sounds more certain than a command. Wishes use **لَيْتَ** for the impossible and **لَعَلَّ** for the hoped-for.",
+      "examples": {
+        "e1": { "tr": "May God have mercy on him.", "note": "A past verb used as a prayer, as if the mercy were already granted: the strongest form of hope." },
+        "e2": { "tr": "May God have mercy on you. (said to someone who sneezes)", "note": "Imperfect statement with the force of a prayer." },
+        "e3": { "tr": "Ah, if only youth would return one day!", "note": "Abū l-ʿAtāhiya: لَيْتَ for an impossible wish (tamannī)." },
+        "e4": { "tr": "Perhaps I may reach the pathways. (Qurʾān 40:36)", "note": "Pharaoh's words: لَعَلَّ for hope (tarajjī), here ironic in context." },
+        "e5": { "tr": "Divorced women shall wait (concerning) themselves. (Qurʾān 2:228)", "note": "A statement (khabar) with the force of a command, presented as an established fact." }
+      }
+    }
+  },
+  "takeaways": [
+    "Khabar can be true or false; inshāʾ (command, prohibition, question, wish, vocative) cannot.",
+    "Commands can mean prayer, challenge, threat or wish; questions can mean negation, affirmation, disapproval, longing or reproach.",
+    "Statements can carry prayers and binding rules; لَيْتَ for impossible wishes, لَعَلَّ for hopes."
+  ]
+}
